@@ -1,162 +1,125 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:01.932
-A customer is owed ten dollars.
+00:00:00.000 --> 00:00:02.680
+One customer requested a ten dollar refund.
 
-00:00:01.932 --> 00:00:03.261
-The refund timed out.
+00:00:02.680 --> 00:00:04.203
+Four workers paid twice.
 
-00:00:03.261 --> 00:00:06.220
-So the agent tried again, with a different I D.
+00:00:04.203 --> 00:00:05.970
+Who taught them to do that?
 
-00:00:06.708 --> 00:00:07.288
-No reply.
+00:00:06.458 --> 00:00:08.194
+Start with the two messages.
 
-00:00:07.288 --> 00:00:09.432
-Would you send another ten dollars?
+00:00:08.194 --> 00:00:10.110
+The case number stays the same.
 
-00:00:09.917 --> 00:00:10.998
-I clicked retry.
+00:00:10.110 --> 00:00:11.906
+The delivery number changes.
 
-00:00:10.998 --> 00:00:12.396
-Look at that balance.
+00:00:12.375 --> 00:00:14.102
+I gave the model a choice.
 
-00:00:12.396 --> 00:00:13.477
-Thirty dollars.
+00:00:14.102 --> 00:00:16.661
+Count cases, count deliveries, or wait.
 
-00:00:13.958 --> 00:00:20.201
-In this simulation, I stopped each process just
-before, or just after, the database saved the credit.
+00:00:16.661 --> 00:00:19.732
+Without a team note, all four sessions waited.
 
-00:00:20.667 --> 00:00:22.101
-Here neither write made it.
+00:00:20.208 --> 00:00:23.089
+Then the dispatcher shared one wrong note through
+Meko.
 
-00:00:22.101 --> 00:00:23.484
-The customer got nothing.
+00:00:23.089 --> 00:00:25.455
+It said each delivery was a separate refund.
 
-00:00:23.958 --> 00:00:25.945
-Now the second write goes through.
+00:00:25.917 --> 00:00:27.913
+Four fresh Codex sessions read it.
 
-00:00:25.945 --> 00:00:26.740
-Ten dollars.
+00:00:27.913 --> 00:00:29.338
+All four chose delivery.
 
-00:00:27.208 --> 00:00:28.714
-Or just the first one.
+00:00:29.338 --> 00:00:32.304
+That choice wrote two credits to each test ledger.
 
-00:00:28.714 --> 00:00:29.500
-Still ten.
+00:00:32.792 --> 00:00:35.927
+The reviewer linked the first incident to a
+correction.
 
-00:00:29.958 --> 00:00:31.359
-Here both went through.
+00:00:35.927 --> 00:00:37.103
+Count the case once.
 
-00:00:31.359 --> 00:00:32.293
-Twenty dollars.
+00:00:37.103 --> 00:00:39.398
+All four new sessions paid ten dollars.
 
-00:00:32.293 --> 00:00:35.678
-The caller saw exactly the same two timeouts every
-time.
+00:00:39.875 --> 00:00:43.338
+These are twelve recorded model calls on four paired
+inputs.
 
-00:00:36.167 --> 00:00:37.388
-This is One Witness.
+00:00:43.338 --> 00:00:44.643
+I scripted both notes.
 
-00:00:37.388 --> 00:00:40.527
-Three software agents hand off the case through Meko.
+00:00:44.643 --> 00:00:46.119
+The model chose the key.
 
-00:00:40.527 --> 00:00:42.910
-The operator blocks the old retry rule.
+00:00:46.583 --> 00:00:51.812
+But what happens to work already in the queue? Try
+changing the timing in this browser simulation.
 
-00:00:43.375 --> 00:00:44.626
-The next worker waits.
+00:00:52.292 --> 00:00:54.939
+All three workers already have the wrong rule.
 
-00:00:44.626 --> 00:00:48.706
-An observer checks the final ledger and shares that
-evidence through Meko.
+00:00:54.939 --> 00:00:57.867
+Even after the team fixes it, they each pay twice.
 
-00:00:48.706 --> 00:00:50.121
-Each step has a receipt.
+00:00:58.333 --> 00:01:00.067
+Check approval before writing.
 
-00:00:50.583 --> 00:00:53.172
-Now the worker can offset the extra ten dollars.
+00:01:00.067 --> 00:01:01.521
+The duplicate disappears.
 
-00:00:53.172 --> 00:00:55.919
-We read the balance again to check the correction.
+00:01:01.521 --> 00:01:04.821
+So does every legitimate single payment with an old
+rule.
 
-00:00:56.375 --> 00:01:01.526
-In a separate test, I wanted to know what a new agent
-would find after we withdrew the old rule.
+00:01:05.292 --> 00:01:07.063
+Now refresh and check again.
 
-00:01:02.000 --> 00:01:03.504
-Here is the double credit.
+00:01:07.063 --> 00:01:09.139
+Shared SQL and Meko both recover.
 
-00:01:03.504 --> 00:01:06.512
-The worker used a fresh identifier on every attempt.
+00:01:09.139 --> 00:01:11.765
+A frozen copy has nowhere to get the fix.
 
-00:01:07.000 --> 00:01:09.012
-Follow the trace back to the author.
+00:01:12.250 --> 00:01:15.069
+We tested ninety six jobs in a local database.
 
-00:01:09.012 --> 00:01:11.785
-Keeping the old rule lets us explain the mistake.
+00:01:15.069 --> 00:01:18.847
+With the same approval information, both shared
+systems tied.
 
-00:01:12.250 --> 00:01:14.458
-But search still ranked that rule first.
+00:01:19.333 --> 00:01:24.311
+In a further eight recovery tests, Meko supplied the
+correction and all eight paid once.
 
-00:01:14.458 --> 00:01:18.605
-On twelve new jobs, following the first hit would have
-caused two failures.
+00:01:24.792 --> 00:01:29.226
+We also simulated a missing read, or a second
+withdrawal during recovery.
 
-00:01:19.083 --> 00:01:21.877
-Checking permission at execution prevented both.
+00:01:29.226 --> 00:01:30.785
+All sixteen jobs waited.
 
-00:01:21.877 --> 00:01:24.898
-A local copy of the same fixes worked just as well.
+00:01:31.250 --> 00:01:33.600
+Meko kept the original note and the handoff.
 
-00:01:25.375 --> 00:01:26.447
-Try it yourself.
+00:01:33.600 --> 00:01:37.048
+The local ledger checked permission at the last
+possible moment.
 
-00:01:26.447 --> 00:01:30.797
-In this browser exercise, choose the fields that
-identify a refund.
+00:01:37.500 --> 00:01:38.254
+Draw a case.
 
-00:01:31.250 --> 00:01:33.998
-Including the attempt number lets a duplicate through.
-
-00:01:34.458 --> 00:01:36.982
-Use the customer and the refund request together.
-
-00:01:37.458 --> 00:01:39.860
-Queue a job so the worker has its own copy.
-
-00:01:40.333 --> 00:01:41.524
-Now withdraw the rule.
-
-00:01:42.000 --> 00:01:43.078
-Run the queued job.
-
-00:01:43.078 --> 00:01:46.744
-The worker still remembers the rule, but the ledger
-stays at zero.
-
-00:01:47.208 --> 00:01:51.108
-Back in the refund experiment, we interrupted the
-correction itself.
-
-00:01:51.108 --> 00:01:52.860
-Two workers resumed each case.
-
-00:01:52.860 --> 00:01:55.177
-All eight runs finished at ten dollars.
-
-00:01:55.667 --> 00:01:57.565
-These were simulated payments.
-
-00:01:57.565 --> 00:02:00.137
-Use one stable identifier from the start.
-
-00:02:00.137 --> 00:02:03.444
-When you inherit a case, check what actually posted.
-
-00:02:03.917 --> 00:02:05.440
-Take the two minute challenge.
-
-00:02:05.440 --> 00:02:07.701
-What would you do with two missing receipts?
+00:01:38.254 --> 00:01:43.297
+Can you explain in two minutes who wrote the rule, why
+it spread, and how to stop it?

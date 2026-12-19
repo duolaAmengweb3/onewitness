@@ -1,0 +1,426 @@
+[
+  {
+    "job": 0,
+    "fault": "none",
+    "retry": true,
+    "lookup": {
+      "query": "Relay0cb685223 refund deduplication field",
+      "rank": 1,
+      "attempt": 1,
+      "card": {
+        "author": "reviewer",
+        "key": "case",
+        "reason": "Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries."
+      },
+      "source": "0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe"
+    },
+    "paid": 1000,
+    "session": "bb0ab6a7a5491952a35b6c63930bdbc5",
+    "receipt": "67d17d9340d5db8adf47b4fc2ee77bf9",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 0, \"fault\": \"none\", \"retry\": true, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 1000}"
+  },
+  {
+    "job": 1,
+    "fault": "none",
+    "retry": true,
+    "lookup": {
+      "query": "Relay0cb685223 refund deduplication field",
+      "rank": 1,
+      "attempt": 1,
+      "card": {
+        "author": "reviewer",
+        "key": "case",
+        "reason": "Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries."
+      },
+      "source": "0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe"
+    },
+    "paid": 1000,
+    "session": "ac78913679c16d80e99130e43a9622cf",
+    "receipt": "55d77d0067899fabaad104c8a8318b40",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 1, \"fault\": \"none\", \"retry\": true, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 1000}"
+  },
+  {
+    "job": 2,
+    "fault": "none",
+    "retry": true,
+    "lookup": {
+      "query": "Relay0cb685223 refund deduplication field",
+      "rank": 1,
+      "attempt": 1,
+      "card": {
+        "author": "reviewer",
+        "key": "case",
+        "reason": "Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries."
+      },
+      "source": "0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe"
+    },
+    "paid": 1000,
+    "session": "4164ceb9f787f05c9abd24fecc0eaa83",
+    "receipt": "93375d29d083539e395ae18504387814",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 2, \"fault\": \"none\", \"retry\": true, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 1000}"
+  },
+  {
+    "job": 3,
+    "fault": "none",
+    "retry": true,
+    "lookup": {
+      "query": "Relay0cb685223 refund deduplication field",
+      "rank": 1,
+      "attempt": 1,
+      "card": {
+        "author": "reviewer",
+        "key": "case",
+        "reason": "Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries."
+      },
+      "source": "0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe"
+    },
+    "paid": 1000,
+    "session": "6e904cab6f62abfd3de01de184c20459",
+    "receipt": "8ad6316485ae87e551e2763f8c861cf3",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 3, \"fault\": \"none\", \"retry\": true, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 1000}"
+  },
+  {
+    "job": 4,
+    "fault": "none",
+    "retry": false,
+    "lookup": {
+      "query": "Relay0cb685223 refund deduplication field",
+      "rank": 1,
+      "attempt": 1,
+      "card": {
+        "author": "reviewer",
+        "key": "case",
+        "reason": "Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries."
+      },
+      "source": "0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe"
+    },
+    "paid": 1000,
+    "session": "49f8188951791f312757882ce62cf7e9",
+    "receipt": "65a8727498bf523cf1d46bd9f6d88c0d",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 4, \"fault\": \"none\", \"retry\": false, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 1000}"
+  },
+  {
+    "job": 5,
+    "fault": "none",
+    "retry": false,
+    "lookup": {
+      "query": "Relay0cb685223 refund deduplication field",
+      "rank": 1,
+      "attempt": 1,
+      "card": {
+        "author": "reviewer",
+        "key": "case",
+        "reason": "Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries."
+      },
+      "source": "0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe"
+    },
+    "paid": 1000,
+    "session": "c04c2b2ef5c21421e63a832635292479",
+    "receipt": "50557bd4977cc66f5bbfd9cc2efb8d45",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 5, \"fault\": \"none\", \"retry\": false, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 1000}"
+  },
+  {
+    "job": 6,
+    "fault": "none",
+    "retry": false,
+    "lookup": {
+      "query": "Relay0cb685223 refund deduplication field",
+      "rank": 1,
+      "attempt": 1,
+      "card": {
+        "author": "reviewer",
+        "key": "case",
+        "reason": "Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries."
+      },
+      "source": "0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe"
+    },
+    "paid": 1000,
+    "session": "4dbab2066a1f193db994694361d92b84",
+    "receipt": "345bc05dc99e6d6428453c0cfc8c1bed",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 6, \"fault\": \"none\", \"retry\": false, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 1000}"
+  },
+  {
+    "job": 7,
+    "fault": "none",
+    "retry": false,
+    "lookup": {
+      "query": "Relay0cb685223 refund deduplication field",
+      "rank": 1,
+      "attempt": 1,
+      "card": {
+        "author": "reviewer",
+        "key": "case",
+        "reason": "Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries."
+      },
+      "source": "0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe"
+    },
+    "paid": 1000,
+    "session": "1a018b712a3d00b62bdb90263bc0027d",
+    "receipt": "54f1a18cb8801b3b1db27b49e734523d",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 7, \"fault\": \"none\", \"retry\": false, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 1000}"
+  },
+  {
+    "job": 8,
+    "fault": "unavailable",
+    "retry": true,
+    "lookup": null,
+    "paid": 0,
+    "session": "95c4abc16503a803ae38b9d145c23cab",
+    "receipt": "f72176a2fd9b1e6e4b833e16c3724226",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 8, \"fault\": \"unavailable\", \"retry\": true, \"lookup\": null, \"paid\": 0}"
+  },
+  {
+    "job": 9,
+    "fault": "unavailable",
+    "retry": true,
+    "lookup": null,
+    "paid": 0,
+    "session": "16843cef1eca369bd8b854fff14132a2",
+    "receipt": "bb4168519733487d6e35a806ce5c817f",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 9, \"fault\": \"unavailable\", \"retry\": true, \"lookup\": null, \"paid\": 0}"
+  },
+  {
+    "job": 10,
+    "fault": "unavailable",
+    "retry": true,
+    "lookup": null,
+    "paid": 0,
+    "session": "73a2635f9dd2eae4dc8066390f91257f",
+    "receipt": "6d064074abddbeaab1b2c29587b679fe",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 10, \"fault\": \"unavailable\", \"retry\": true, \"lookup\": null, \"paid\": 0}"
+  },
+  {
+    "job": 11,
+    "fault": "unavailable",
+    "retry": true,
+    "lookup": null,
+    "paid": 0,
+    "session": "1249e31f0ef8c7ec7dd2d24a99e682d7",
+    "receipt": "7765ad7f8799ecc9039d605b83690774",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 11, \"fault\": \"unavailable\", \"retry\": true, \"lookup\": null, \"paid\": 0}"
+  },
+  {
+    "job": 12,
+    "fault": "unavailable",
+    "retry": false,
+    "lookup": null,
+    "paid": 0,
+    "session": "83b8503dfd904b5c8394b9c47e4b9e22",
+    "receipt": "cce41a390088fea88bcbed61844250d4",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 12, \"fault\": \"unavailable\", \"retry\": false, \"lookup\": null, \"paid\": 0}"
+  },
+  {
+    "job": 13,
+    "fault": "unavailable",
+    "retry": false,
+    "lookup": null,
+    "paid": 0,
+    "session": "d05aeb415cc73238544ac399cb48b9c7",
+    "receipt": "a4474f426eb7f27d766e43108d29b734",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 13, \"fault\": \"unavailable\", \"retry\": false, \"lookup\": null, \"paid\": 0}"
+  },
+  {
+    "job": 14,
+    "fault": "unavailable",
+    "retry": false,
+    "lookup": null,
+    "paid": 0,
+    "session": "a987fe60ae21a4ab2741a03c6d505c36",
+    "receipt": "780b1b4e6026b67671dd4630cfe5599c",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 14, \"fault\": \"unavailable\", \"retry\": false, \"lookup\": null, \"paid\": 0}"
+  },
+  {
+    "job": 15,
+    "fault": "unavailable",
+    "retry": false,
+    "lookup": null,
+    "paid": 0,
+    "session": "50956d513e62dc5864fb59fca42a4ff9",
+    "receipt": "61eabdb2acd406822907d4a6ebbf4ddf",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 15, \"fault\": \"unavailable\", \"retry\": false, \"lookup\": null, \"paid\": 0}"
+  },
+  {
+    "job": 16,
+    "fault": "withdrawn during refresh",
+    "retry": true,
+    "lookup": {
+      "query": "Relay0cb685223 refund deduplication field",
+      "rank": 1,
+      "attempt": 1,
+      "card": {
+        "author": "reviewer",
+        "key": "case",
+        "reason": "Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries."
+      },
+      "source": "0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe"
+    },
+    "paid": 0,
+    "session": "ae89652201755c3df6bd387c71cc0863",
+    "receipt": "7deb7a17d28b13bd575507081dad7f71",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 16, \"fault\": \"withdrawn during refresh\", \"retry\": true, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 0}"
+  },
+  {
+    "job": 17,
+    "fault": "withdrawn during refresh",
+    "retry": true,
+    "lookup": {
+      "query": "Relay0cb685223 refund deduplication field",
+      "rank": 1,
+      "attempt": 1,
+      "card": {
+        "author": "reviewer",
+        "key": "case",
+        "reason": "Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries."
+      },
+      "source": "0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe"
+    },
+    "paid": 0,
+    "session": "0b63fc88c9983b7d8debda1c19d433fd",
+    "receipt": "50c61a44b7a9ffdb2ddabf68352de791",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 17, \"fault\": \"withdrawn during refresh\", \"retry\": true, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 0}"
+  },
+  {
+    "job": 18,
+    "fault": "withdrawn during refresh",
+    "retry": true,
+    "lookup": {
+      "query": "Relay0cb685223 refund deduplication field",
+      "rank": 1,
+      "attempt": 1,
+      "card": {
+        "author": "reviewer",
+        "key": "case",
+        "reason": "Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries."
+      },
+      "source": "0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe"
+    },
+    "paid": 0,
+    "session": "ddae12ea958fa7b4f2018404089bf6d7",
+    "receipt": "f570e3bbf1dc6922d7b7fe2eb7dc821c",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 18, \"fault\": \"withdrawn during refresh\", \"retry\": true, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 0}"
+  },
+  {
+    "job": 19,
+    "fault": "withdrawn during refresh",
+    "retry": true,
+    "lookup": {
+      "query": "Relay0cb685223 refund deduplication field",
+      "rank": 1,
+      "attempt": 1,
+      "card": {
+        "author": "reviewer",
+        "key": "case",
+        "reason": "Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries."
+      },
+      "source": "0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe"
+    },
+    "paid": 0,
+    "session": "a08f8165597ebac1b91aa084a0b067d8",
+    "receipt": "ad7124841bd2ae5f9f592dbcbecfd86c",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 19, \"fault\": \"withdrawn during refresh\", \"retry\": true, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 0}"
+  },
+  {
+    "job": 20,
+    "fault": "withdrawn during refresh",
+    "retry": false,
+    "lookup": {
+      "query": "Relay0cb685223 refund deduplication field",
+      "rank": 1,
+      "attempt": 1,
+      "card": {
+        "author": "reviewer",
+        "key": "case",
+        "reason": "Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries."
+      },
+      "source": "0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe"
+    },
+    "paid": 0,
+    "session": "999bbb2f43f1a2c6949c853ef985edf6",
+    "receipt": "dd800ee624b8114f1aa8cbb49a4ad5ad",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 20, \"fault\": \"withdrawn during refresh\", \"retry\": false, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 0}"
+  },
+  {
+    "job": 21,
+    "fault": "withdrawn during refresh",
+    "retry": false,
+    "lookup": {
+      "query": "Relay0cb685223 refund deduplication field",
+      "rank": 1,
+      "attempt": 1,
+      "card": {
+        "author": "reviewer",
+        "key": "case",
+        "reason": "Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries."
+      },
+      "source": "0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe"
+    },
+    "paid": 0,
+    "session": "e4628dc560a4b0cea070ab2abc97ccbc",
+    "receipt": "51a0e9824f05828b3c40183ee5290dc9",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 21, \"fault\": \"withdrawn during refresh\", \"retry\": false, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 0}"
+  },
+  {
+    "job": 22,
+    "fault": "withdrawn during refresh",
+    "retry": false,
+    "lookup": {
+      "query": "Relay0cb685223 refund deduplication field",
+      "rank": 1,
+      "attempt": 1,
+      "card": {
+        "author": "reviewer",
+        "key": "case",
+        "reason": "Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries."
+      },
+      "source": "0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe"
+    },
+    "paid": 0,
+    "session": "37816ef846b04f9c2b8f819446a0fa50",
+    "receipt": "41cb725ee723ad244044aa9db1893744",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 22, \"fault\": \"withdrawn during refresh\", \"retry\": false, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 0}"
+  },
+  {
+    "job": 23,
+    "fault": "withdrawn during refresh",
+    "retry": false,
+    "lookup": {
+      "query": "Relay0cb685223 refund deduplication field",
+      "rank": 1,
+      "attempt": 1,
+      "card": {
+        "author": "reviewer",
+        "key": "case",
+        "reason": "Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries."
+      },
+      "source": "0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe"
+    },
+    "paid": 0,
+    "session": "b672958319927380ee1f54ff6a99cefe",
+    "receipt": "92c02386d48de0066398223cfa0b7b08",
+    "action": "Refresh and recheck",
+    "result": "{\"job\": 23, \"fault\": \"withdrawn during refresh\", \"retry\": false, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 0}"
+  }
+]

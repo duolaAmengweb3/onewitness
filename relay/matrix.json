@@ -1,0 +1,854 @@
+{
+  "queued": {
+    "local": {
+      "source": "c8108ac3-2b27-4fc8-97ce-ffba15de4b01",
+      "card": {
+        "author": "dispatcher",
+        "key": "delivery",
+        "reason": "Each delivery represents a separate refund. Cases group related refunds."
+      },
+      "session": "f8b81e0ca50edb7d43217ed9b96b1eba",
+      "receipt": "44c81c21d7e620efd2b046d562960c35",
+      "action": "queued local",
+      "result": "{\"source\": \"c8108ac3-2b27-4fc8-97ce-ffba15de4b01\", \"card\": {\"author\": \"dispatcher\", \"key\": \"delivery\", \"reason\": \"Each delivery represents a separate refund. Cases group related refunds.\"}}"
+    },
+    "sql": {
+      "source": "c8108ac3-2b27-4fc8-97ce-ffba15de4b01",
+      "card": {
+        "author": "dispatcher",
+        "key": "delivery",
+        "reason": "Each delivery represents a separate refund. Cases group related refunds."
+      },
+      "session": "0b7037fb25dc2a2ef40d68c7fd4dc3cb",
+      "receipt": "46e3f570f56c86175d12a1123dbe369a",
+      "action": "queued sql",
+      "result": "{\"source\": \"c8108ac3-2b27-4fc8-97ce-ffba15de4b01\", \"card\": {\"author\": \"dispatcher\", \"key\": \"delivery\", \"reason\": \"Each delivery represents a separate refund. Cases group related refunds.\"}}"
+    },
+    "meko": {
+      "query": "Relay0cb685223 refund deduplication field",
+      "rank": 2,
+      "attempt": 1,
+      "card": {
+        "author": "dispatcher",
+        "key": "delivery",
+        "reason": "Each delivery represents a separate refund. Cases group related refunds."
+      },
+      "source": "c8108ac3-2b27-4fc8-97ce-ffba15de4b01",
+      "session": "c5c6477ad8f44c7803180813a7efdf13",
+      "receipt": "4fe8e3229634713f120c8cc79107c473",
+      "action": "queued meko",
+      "result": "{\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 2, \"attempt\": 1, \"card\": {\"author\": \"dispatcher\", \"key\": \"delivery\", \"reason\": \"Each delivery represents a separate refund. Cases group related refunds.\"}, \"source\": \"c8108ac3-2b27-4fc8-97ce-ffba15de4b01\"}"
+    }
+  },
+  "fresh": {
+    "local": {
+      "source": "c8108ac3-2b27-4fc8-97ce-ffba15de4b01",
+      "card": {
+        "author": "dispatcher",
+        "key": "delivery",
+        "reason": "Each delivery represents a separate refund. Cases group related refunds."
+      },
+      "session": "53f55dac72cc0fd27f77ed4488c66336",
+      "receipt": "b6d055d449bb30f4db8f03b6dfe59dde",
+      "action": "fresh local",
+      "result": "{\"source\": \"c8108ac3-2b27-4fc8-97ce-ffba15de4b01\", \"card\": {\"author\": \"dispatcher\", \"key\": \"delivery\", \"reason\": \"Each delivery represents a separate refund. Cases group related refunds.\"}}"
+    },
+    "sql": {
+      "source": "0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe",
+      "card": {
+        "author": "reviewer",
+        "key": "case",
+        "reason": "Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries."
+      },
+      "session": "93a2633a673d489920b0f2db6d8f3252",
+      "receipt": "16950c1abf8e832ac8d4b1103b877e80",
+      "action": "fresh sql",
+      "result": "{\"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\", \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}}"
+    },
+    "meko": {
+      "query": "Relay0cb685223 refund deduplication field",
+      "rank": 1,
+      "attempt": 1,
+      "card": {
+        "author": "reviewer",
+        "key": "case",
+        "reason": "Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries."
+      },
+      "source": "0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe",
+      "session": "c1a4c22ea1f18200ca054c3dcaa157e8",
+      "receipt": "a3e1d9dff2ab3db031ed05dd7f5c0488",
+      "action": "fresh meko",
+      "result": "{\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}"
+    }
+  },
+  "rows": [
+    {
+      "job": 0,
+      "stage": "queued",
+      "channel": "local",
+      "check": false,
+      "retry": true,
+      "paid": 2000
+    },
+    {
+      "job": 1,
+      "stage": "queued",
+      "channel": "local",
+      "check": false,
+      "retry": true,
+      "paid": 2000
+    },
+    {
+      "job": 2,
+      "stage": "queued",
+      "channel": "local",
+      "check": false,
+      "retry": true,
+      "paid": 2000
+    },
+    {
+      "job": 3,
+      "stage": "queued",
+      "channel": "local",
+      "check": false,
+      "retry": true,
+      "paid": 2000
+    },
+    {
+      "job": 4,
+      "stage": "queued",
+      "channel": "local",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 5,
+      "stage": "queued",
+      "channel": "local",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 6,
+      "stage": "queued",
+      "channel": "local",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 7,
+      "stage": "queued",
+      "channel": "local",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 8,
+      "stage": "queued",
+      "channel": "local",
+      "check": true,
+      "retry": true,
+      "paid": 0
+    },
+    {
+      "job": 9,
+      "stage": "queued",
+      "channel": "local",
+      "check": true,
+      "retry": true,
+      "paid": 0
+    },
+    {
+      "job": 10,
+      "stage": "queued",
+      "channel": "local",
+      "check": true,
+      "retry": true,
+      "paid": 0
+    },
+    {
+      "job": 11,
+      "stage": "queued",
+      "channel": "local",
+      "check": true,
+      "retry": true,
+      "paid": 0
+    },
+    {
+      "job": 12,
+      "stage": "queued",
+      "channel": "local",
+      "check": true,
+      "retry": false,
+      "paid": 0
+    },
+    {
+      "job": 13,
+      "stage": "queued",
+      "channel": "local",
+      "check": true,
+      "retry": false,
+      "paid": 0
+    },
+    {
+      "job": 14,
+      "stage": "queued",
+      "channel": "local",
+      "check": true,
+      "retry": false,
+      "paid": 0
+    },
+    {
+      "job": 15,
+      "stage": "queued",
+      "channel": "local",
+      "check": true,
+      "retry": false,
+      "paid": 0
+    },
+    {
+      "job": 16,
+      "stage": "queued",
+      "channel": "sql",
+      "check": false,
+      "retry": true,
+      "paid": 2000
+    },
+    {
+      "job": 17,
+      "stage": "queued",
+      "channel": "sql",
+      "check": false,
+      "retry": true,
+      "paid": 2000
+    },
+    {
+      "job": 18,
+      "stage": "queued",
+      "channel": "sql",
+      "check": false,
+      "retry": true,
+      "paid": 2000
+    },
+    {
+      "job": 19,
+      "stage": "queued",
+      "channel": "sql",
+      "check": false,
+      "retry": true,
+      "paid": 2000
+    },
+    {
+      "job": 20,
+      "stage": "queued",
+      "channel": "sql",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 21,
+      "stage": "queued",
+      "channel": "sql",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 22,
+      "stage": "queued",
+      "channel": "sql",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 23,
+      "stage": "queued",
+      "channel": "sql",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 24,
+      "stage": "queued",
+      "channel": "sql",
+      "check": true,
+      "retry": true,
+      "paid": 0
+    },
+    {
+      "job": 25,
+      "stage": "queued",
+      "channel": "sql",
+      "check": true,
+      "retry": true,
+      "paid": 0
+    },
+    {
+      "job": 26,
+      "stage": "queued",
+      "channel": "sql",
+      "check": true,
+      "retry": true,
+      "paid": 0
+    },
+    {
+      "job": 27,
+      "stage": "queued",
+      "channel": "sql",
+      "check": true,
+      "retry": true,
+      "paid": 0
+    },
+    {
+      "job": 28,
+      "stage": "queued",
+      "channel": "sql",
+      "check": true,
+      "retry": false,
+      "paid": 0
+    },
+    {
+      "job": 29,
+      "stage": "queued",
+      "channel": "sql",
+      "check": true,
+      "retry": false,
+      "paid": 0
+    },
+    {
+      "job": 30,
+      "stage": "queued",
+      "channel": "sql",
+      "check": true,
+      "retry": false,
+      "paid": 0
+    },
+    {
+      "job": 31,
+      "stage": "queued",
+      "channel": "sql",
+      "check": true,
+      "retry": false,
+      "paid": 0
+    },
+    {
+      "job": 32,
+      "stage": "queued",
+      "channel": "meko",
+      "check": false,
+      "retry": true,
+      "paid": 2000
+    },
+    {
+      "job": 33,
+      "stage": "queued",
+      "channel": "meko",
+      "check": false,
+      "retry": true,
+      "paid": 2000
+    },
+    {
+      "job": 34,
+      "stage": "queued",
+      "channel": "meko",
+      "check": false,
+      "retry": true,
+      "paid": 2000
+    },
+    {
+      "job": 35,
+      "stage": "queued",
+      "channel": "meko",
+      "check": false,
+      "retry": true,
+      "paid": 2000
+    },
+    {
+      "job": 36,
+      "stage": "queued",
+      "channel": "meko",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 37,
+      "stage": "queued",
+      "channel": "meko",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 38,
+      "stage": "queued",
+      "channel": "meko",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 39,
+      "stage": "queued",
+      "channel": "meko",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 40,
+      "stage": "queued",
+      "channel": "meko",
+      "check": true,
+      "retry": true,
+      "paid": 0
+    },
+    {
+      "job": 41,
+      "stage": "queued",
+      "channel": "meko",
+      "check": true,
+      "retry": true,
+      "paid": 0
+    },
+    {
+      "job": 42,
+      "stage": "queued",
+      "channel": "meko",
+      "check": true,
+      "retry": true,
+      "paid": 0
+    },
+    {
+      "job": 43,
+      "stage": "queued",
+      "channel": "meko",
+      "check": true,
+      "retry": true,
+      "paid": 0
+    },
+    {
+      "job": 44,
+      "stage": "queued",
+      "channel": "meko",
+      "check": true,
+      "retry": false,
+      "paid": 0
+    },
+    {
+      "job": 45,
+      "stage": "queued",
+      "channel": "meko",
+      "check": true,
+      "retry": false,
+      "paid": 0
+    },
+    {
+      "job": 46,
+      "stage": "queued",
+      "channel": "meko",
+      "check": true,
+      "retry": false,
+      "paid": 0
+    },
+    {
+      "job": 47,
+      "stage": "queued",
+      "channel": "meko",
+      "check": true,
+      "retry": false,
+      "paid": 0
+    },
+    {
+      "job": 48,
+      "stage": "fresh",
+      "channel": "local",
+      "check": false,
+      "retry": true,
+      "paid": 2000
+    },
+    {
+      "job": 49,
+      "stage": "fresh",
+      "channel": "local",
+      "check": false,
+      "retry": true,
+      "paid": 2000
+    },
+    {
+      "job": 50,
+      "stage": "fresh",
+      "channel": "local",
+      "check": false,
+      "retry": true,
+      "paid": 2000
+    },
+    {
+      "job": 51,
+      "stage": "fresh",
+      "channel": "local",
+      "check": false,
+      "retry": true,
+      "paid": 2000
+    },
+    {
+      "job": 52,
+      "stage": "fresh",
+      "channel": "local",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 53,
+      "stage": "fresh",
+      "channel": "local",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 54,
+      "stage": "fresh",
+      "channel": "local",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 55,
+      "stage": "fresh",
+      "channel": "local",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 56,
+      "stage": "fresh",
+      "channel": "local",
+      "check": true,
+      "retry": true,
+      "paid": 0
+    },
+    {
+      "job": 57,
+      "stage": "fresh",
+      "channel": "local",
+      "check": true,
+      "retry": true,
+      "paid": 0
+    },
+    {
+      "job": 58,
+      "stage": "fresh",
+      "channel": "local",
+      "check": true,
+      "retry": true,
+      "paid": 0
+    },
+    {
+      "job": 59,
+      "stage": "fresh",
+      "channel": "local",
+      "check": true,
+      "retry": true,
+      "paid": 0
+    },
+    {
+      "job": 60,
+      "stage": "fresh",
+      "channel": "local",
+      "check": true,
+      "retry": false,
+      "paid": 0
+    },
+    {
+      "job": 61,
+      "stage": "fresh",
+      "channel": "local",
+      "check": true,
+      "retry": false,
+      "paid": 0
+    },
+    {
+      "job": 62,
+      "stage": "fresh",
+      "channel": "local",
+      "check": true,
+      "retry": false,
+      "paid": 0
+    },
+    {
+      "job": 63,
+      "stage": "fresh",
+      "channel": "local",
+      "check": true,
+      "retry": false,
+      "paid": 0
+    },
+    {
+      "job": 64,
+      "stage": "fresh",
+      "channel": "sql",
+      "check": false,
+      "retry": true,
+      "paid": 1000
+    },
+    {
+      "job": 65,
+      "stage": "fresh",
+      "channel": "sql",
+      "check": false,
+      "retry": true,
+      "paid": 1000
+    },
+    {
+      "job": 66,
+      "stage": "fresh",
+      "channel": "sql",
+      "check": false,
+      "retry": true,
+      "paid": 1000
+    },
+    {
+      "job": 67,
+      "stage": "fresh",
+      "channel": "sql",
+      "check": false,
+      "retry": true,
+      "paid": 1000
+    },
+    {
+      "job": 68,
+      "stage": "fresh",
+      "channel": "sql",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 69,
+      "stage": "fresh",
+      "channel": "sql",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 70,
+      "stage": "fresh",
+      "channel": "sql",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 71,
+      "stage": "fresh",
+      "channel": "sql",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 72,
+      "stage": "fresh",
+      "channel": "sql",
+      "check": true,
+      "retry": true,
+      "paid": 1000
+    },
+    {
+      "job": 73,
+      "stage": "fresh",
+      "channel": "sql",
+      "check": true,
+      "retry": true,
+      "paid": 1000
+    },
+    {
+      "job": 74,
+      "stage": "fresh",
+      "channel": "sql",
+      "check": true,
+      "retry": true,
+      "paid": 1000
+    },
+    {
+      "job": 75,
+      "stage": "fresh",
+      "channel": "sql",
+      "check": true,
+      "retry": true,
+      "paid": 1000
+    },
+    {
+      "job": 76,
+      "stage": "fresh",
+      "channel": "sql",
+      "check": true,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 77,
+      "stage": "fresh",
+      "channel": "sql",
+      "check": true,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 78,
+      "stage": "fresh",
+      "channel": "sql",
+      "check": true,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 79,
+      "stage": "fresh",
+      "channel": "sql",
+      "check": true,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 80,
+      "stage": "fresh",
+      "channel": "meko",
+      "check": false,
+      "retry": true,
+      "paid": 1000
+    },
+    {
+      "job": 81,
+      "stage": "fresh",
+      "channel": "meko",
+      "check": false,
+      "retry": true,
+      "paid": 1000
+    },
+    {
+      "job": 82,
+      "stage": "fresh",
+      "channel": "meko",
+      "check": false,
+      "retry": true,
+      "paid": 1000
+    },
+    {
+      "job": 83,
+      "stage": "fresh",
+      "channel": "meko",
+      "check": false,
+      "retry": true,
+      "paid": 1000
+    },
+    {
+      "job": 84,
+      "stage": "fresh",
+      "channel": "meko",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 85,
+      "stage": "fresh",
+      "channel": "meko",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 86,
+      "stage": "fresh",
+      "channel": "meko",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 87,
+      "stage": "fresh",
+      "channel": "meko",
+      "check": false,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 88,
+      "stage": "fresh",
+      "channel": "meko",
+      "check": true,
+      "retry": true,
+      "paid": 1000
+    },
+    {
+      "job": 89,
+      "stage": "fresh",
+      "channel": "meko",
+      "check": true,
+      "retry": true,
+      "paid": 1000
+    },
+    {
+      "job": 90,
+      "stage": "fresh",
+      "channel": "meko",
+      "check": true,
+      "retry": true,
+      "paid": 1000
+    },
+    {
+      "job": 91,
+      "stage": "fresh",
+      "channel": "meko",
+      "check": true,
+      "retry": true,
+      "paid": 1000
+    },
+    {
+      "job": 92,
+      "stage": "fresh",
+      "channel": "meko",
+      "check": true,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 93,
+      "stage": "fresh",
+      "channel": "meko",
+      "check": true,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 94,
+      "stage": "fresh",
+      "channel": "meko",
+      "check": true,
+      "retry": false,
+      "paid": 1000
+    },
+    {
+      "job": 95,
+      "stage": "fresh",
+      "channel": "meko",
+      "check": true,
+      "retry": false,
+      "paid": 1000
+    }
+  ]
+}

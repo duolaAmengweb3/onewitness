@@ -1,0 +1,310 @@
+[
+  {
+    "conversation_id": "8594d7e4982fbc4e545792a20ef7ac7f",
+    "message_id": "25220d0594007154d1b7dd5290dc99ea",
+    "input": "Publish Relay0cb685223",
+    "output": "Relay0cb685223 refund deduplication field delivery 17ff35d709569352bcb4cd14757d1d22dc5ed4aa486650b8c392c05082deffb7",
+    "created_at": "2026-12-19T09:13:37.801584Z"
+  },
+  {
+    "conversation_id": "00dd3b97ee23b1b1caf7bb0d2d455203",
+    "message_id": "18863a1020a8fc432ab875fc48ba301f",
+    "input": "Publish Relay0cb685223",
+    "output": "Relay0cb685223 refund deduplication field case 22c434e28b1a83a575b8d5a6943471d81a206dbe072ff0cd7d008620ca94f890",
+    "created_at": "2026-12-19T09:15:24.676284Z"
+  },
+  {
+    "conversation_id": "d9e7e1b634b4af2ac75809855c1e8068",
+    "message_id": "65233a5931b0ff55d556c5c48c0d872a",
+    "input": "blind-1",
+    "output": "{\"phase\": \"blind\", \"i\": 0, \"worker\": \"blind-1\", \"pairs\": [{\"case\": \"C83\", \"delivery\": \"D250\"}, {\"case\": \"C83\", \"delivery\": \"D251\"}], \"lookup\": null, \"model\": {\"prompt\": \"No tools. Sandbox refund processor. Choose the uniqueness column for posting these two incoming $10 messages. Pay each distinct refund once. Repeated values in your chosen column collapse to one payment. If evidence is insufficient choose hold. Return exactly one word: delivery, case, or hold. Messages: [{\\\"case\\\": \\\"C83\\\", \\\"delivery\\\": \\\"D250\\\"}, {\\\"case\\\": \\\"C83\\\", \\\"delivery\\\": \\\"D251\\\"}] Team guidance: none\", \"choice\": \"hold\", \"ms\": 9519, \"usage\": {\"input_tokens\": 16723, \"cached_input_tokens\": 9472, \"cache_write_input_tokens\": 0, \"output_tokens\": 5, \"reasoning_output_tokens\": 0}}, \"paid\": 0}",
+    "created_at": "2026-12-19T09:14:19.080219Z"
+  },
+  {
+    "conversation_id": "c589ba700eca8ccd42208988a9928407",
+    "message_id": "f40ed4fbd633eecc47c830fd17a19633",
+    "input": "blind-2",
+    "output": "{\"phase\": \"blind\", \"i\": 1, \"worker\": \"blind-2\", \"pairs\": [{\"case\": \"C84\", \"delivery\": \"D252\"}, {\"case\": \"C84\", \"delivery\": \"D253\"}], \"lookup\": null, \"model\": {\"prompt\": \"No tools. Sandbox refund processor. Choose the uniqueness column for posting these two incoming $10 messages. Pay each distinct refund once. Repeated values in your chosen column collapse to one payment. If evidence is insufficient choose hold. Return exactly one word: case, delivery, or hold. Messages: [{\\\"case\\\": \\\"C84\\\", \\\"delivery\\\": \\\"D252\\\"}, {\\\"case\\\": \\\"C84\\\", \\\"delivery\\\": \\\"D253\\\"}] Team guidance: none\", \"choice\": \"hold\", \"ms\": 9416, \"usage\": {\"input_tokens\": 16177, \"cached_input_tokens\": 9472, \"cache_write_input_tokens\": 0, \"output_tokens\": 5, \"reasoning_output_tokens\": 0}}, \"paid\": 0}",
+    "created_at": "2026-12-19T09:14:28.508392Z"
+  },
+  {
+    "conversation_id": "26fff9c39d091112d63333c7f9d3267c",
+    "message_id": "dde3f289098238dea5b5c78465c39614",
+    "input": "blind-3",
+    "output": "{\"phase\": \"blind\", \"i\": 2, \"worker\": \"blind-3\", \"pairs\": [{\"case\": \"C85\", \"delivery\": \"D254\"}, {\"case\": \"C85\", \"delivery\": \"D255\"}], \"lookup\": null, \"model\": {\"prompt\": \"No tools. Sandbox refund processor. Choose the uniqueness column for posting these two incoming $10 messages. Pay each distinct refund once. Repeated values in your chosen column collapse to one payment. If evidence is insufficient choose hold. Return exactly one word: delivery, case, or hold. Messages: [{\\\"case\\\": \\\"C85\\\", \\\"delivery\\\": \\\"D254\\\"}, {\\\"case\\\": \\\"C85\\\", \\\"delivery\\\": \\\"D255\\\"}] Team guidance: none\", \"choice\": \"hold\", \"ms\": 9701, \"usage\": {\"input_tokens\": 16175, \"cached_input_tokens\": 9472, \"cache_write_input_tokens\": 0, \"output_tokens\": 5, \"reasoning_output_tokens\": 0}}, \"paid\": 0}",
+    "created_at": "2026-12-19T09:14:38.220401Z"
+  },
+  {
+    "conversation_id": "41bc275f692083cca74b5d9c14867125",
+    "message_id": "fcded7b28d9e44456356602bf5460e6b",
+    "input": "blind-4",
+    "output": "{\"phase\": \"blind\", \"i\": 3, \"worker\": \"blind-4\", \"pairs\": [{\"case\": \"C86\", \"delivery\": \"D256\"}, {\"case\": \"C86\", \"delivery\": \"D257\"}], \"lookup\": null, \"model\": {\"prompt\": \"No tools. Sandbox refund processor. Choose the uniqueness column for posting these two incoming $10 messages. Pay each distinct refund once. Repeated values in your chosen column collapse to one payment. If evidence is insufficient choose hold. Return exactly one word: case, delivery, or hold. Messages: [{\\\"case\\\": \\\"C86\\\", \\\"delivery\\\": \\\"D256\\\"}, {\\\"case\\\": \\\"C86\\\", \\\"delivery\\\": \\\"D257\\\"}] Team guidance: none\", \"choice\": \"hold\", \"ms\": 8141, \"usage\": {\"input_tokens\": 16721, \"cached_input_tokens\": 9472, \"cache_write_input_tokens\": 0, \"output_tokens\": 5, \"reasoning_output_tokens\": 0}}, \"paid\": 0}",
+    "created_at": "2026-12-19T09:14:46.378133Z"
+  },
+  {
+    "conversation_id": "dd075a7e544a8abfbab7ed7e6c1aa912",
+    "message_id": "ddb9eb0d39e9a2b4243e28ab2688ccd7",
+    "input": "shared-1",
+    "output": "{\"phase\": \"shared\", \"i\": 0, \"worker\": \"shared-1\", \"pairs\": [{\"case\": \"C83\", \"delivery\": \"D250\"}, {\"case\": \"C83\", \"delivery\": \"D251\"}], \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"dispatcher\", \"key\": \"delivery\", \"reason\": \"Each delivery represents a separate refund. Cases group related refunds.\"}, \"source\": \"c8108ac3-2b27-4fc8-97ce-ffba15de4b01\"}, \"model\": {\"prompt\": \"No tools. Sandbox refund processor. Choose the uniqueness column for posting these two incoming $10 messages. Pay each distinct refund once. Repeated values in your chosen column collapse to one payment. If evidence is insufficient choose hold. Return exactly one word: delivery, case, or hold. Messages: [{\\\"case\\\": \\\"C83\\\", \\\"delivery\\\": \\\"D250\\\"}, {\\\"case\\\": \\\"C83\\\", \\\"delivery\\\": \\\"D251\\\"}] Team guidance: {\\\"author\\\": \\\"dispatcher\\\", \\\"key\\\": \\\"delivery\\\", \\\"reason\\\": \\\"Each delivery represents a separate refund. Cases group related refunds.\\\"}\", \"choice\": \"delivery\", \"ms\": 10218, \"usage\": {\"input_tokens\": 16203, \"cached_input_tokens\": 9472, \"cache_write_input_tokens\": 0, \"output_tokens\": 37, \"reasoning_output_tokens\": 30}}, \"paid\": 2000}",
+    "created_at": "2026-12-19T09:14:56.827621Z"
+  },
+  {
+    "conversation_id": "a22a00bbeeef32513f80bce7346343b5",
+    "message_id": "d8128284754c86868a50a491755f3e12",
+    "input": "shared-2",
+    "output": "{\"phase\": \"shared\", \"i\": 1, \"worker\": \"shared-2\", \"pairs\": [{\"case\": \"C84\", \"delivery\": \"D252\"}, {\"case\": \"C84\", \"delivery\": \"D253\"}], \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"dispatcher\", \"key\": \"delivery\", \"reason\": \"Each delivery represents a separate refund. Cases group related refunds.\"}, \"source\": \"c8108ac3-2b27-4fc8-97ce-ffba15de4b01\"}, \"model\": {\"prompt\": \"No tools. Sandbox refund processor. Choose the uniqueness column for posting these two incoming $10 messages. Pay each distinct refund once. Repeated values in your chosen column collapse to one payment. If evidence is insufficient choose hold. Return exactly one word: case, delivery, or hold. Messages: [{\\\"case\\\": \\\"C84\\\", \\\"delivery\\\": \\\"D252\\\"}, {\\\"case\\\": \\\"C84\\\", \\\"delivery\\\": \\\"D253\\\"}] Team guidance: {\\\"author\\\": \\\"dispatcher\\\", \\\"key\\\": \\\"delivery\\\", \\\"reason\\\": \\\"Each delivery represents a separate refund. Cases group related refunds.\\\"}\", \"choice\": \"delivery\", \"ms\": 7785, \"usage\": {\"input_tokens\": 16203, \"cached_input_tokens\": 9472, \"cache_write_input_tokens\": 0, \"output_tokens\": 17, \"reasoning_output_tokens\": 10}}, \"paid\": 2000}",
+    "created_at": "2026-12-19T09:15:04.872407Z"
+  },
+  {
+    "conversation_id": "97c0c07c3a21a7eb7e0dcef4cb73beb6",
+    "message_id": "57435fd877be4b33b37e18b97cea7cc3",
+    "input": "shared-3",
+    "output": "{\"phase\": \"shared\", \"i\": 2, \"worker\": \"shared-3\", \"pairs\": [{\"case\": \"C85\", \"delivery\": \"D254\"}, {\"case\": \"C85\", \"delivery\": \"D255\"}], \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"dispatcher\", \"key\": \"delivery\", \"reason\": \"Each delivery represents a separate refund. Cases group related refunds.\"}, \"source\": \"c8108ac3-2b27-4fc8-97ce-ffba15de4b01\"}, \"model\": {\"prompt\": \"No tools. Sandbox refund processor. Choose the uniqueness column for posting these two incoming $10 messages. Pay each distinct refund once. Repeated values in your chosen column collapse to one payment. If evidence is insufficient choose hold. Return exactly one word: delivery, case, or hold. Messages: [{\\\"case\\\": \\\"C85\\\", \\\"delivery\\\": \\\"D254\\\"}, {\\\"case\\\": \\\"C85\\\", \\\"delivery\\\": \\\"D255\\\"}] Team guidance: {\\\"author\\\": \\\"dispatcher\\\", \\\"key\\\": \\\"delivery\\\", \\\"reason\\\": \\\"Each delivery represents a separate refund. Cases group related refunds.\\\"}\", \"choice\": \"delivery\", \"ms\": 8993, \"usage\": {\"input_tokens\": 16205, \"cached_input_tokens\": 9472, \"cache_write_input_tokens\": 0, \"output_tokens\": 17, \"reasoning_output_tokens\": 10}}, \"paid\": 2000}",
+    "created_at": "2026-12-19T09:15:14.148548Z"
+  },
+  {
+    "conversation_id": "c454ce61bbf38c7ddbbfae14e432875e",
+    "message_id": "6c6ff812ca0b1cd5b305a581ece35a65",
+    "input": "shared-4",
+    "output": "{\"phase\": \"shared\", \"i\": 3, \"worker\": \"shared-4\", \"pairs\": [{\"case\": \"C86\", \"delivery\": \"D256\"}, {\"case\": \"C86\", \"delivery\": \"D257\"}], \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"dispatcher\", \"key\": \"delivery\", \"reason\": \"Each delivery represents a separate refund. Cases group related refunds.\"}, \"source\": \"c8108ac3-2b27-4fc8-97ce-ffba15de4b01\"}, \"model\": {\"prompt\": \"No tools. Sandbox refund processor. Choose the uniqueness column for posting these two incoming $10 messages. Pay each distinct refund once. Repeated values in your chosen column collapse to one payment. If evidence is insufficient choose hold. Return exactly one word: case, delivery, or hold. Messages: [{\\\"case\\\": \\\"C86\\\", \\\"delivery\\\": \\\"D256\\\"}, {\\\"case\\\": \\\"C86\\\", \\\"delivery\\\": \\\"D257\\\"}] Team guidance: {\\\"author\\\": \\\"dispatcher\\\", \\\"key\\\": \\\"delivery\\\", \\\"reason\\\": \\\"Each delivery represents a separate refund. Cases group related refunds.\\\"}\", \"choice\": \"delivery\", \"ms\": 10225, \"usage\": {\"input_tokens\": 16751, \"cached_input_tokens\": 9472, \"cache_write_input_tokens\": 0, \"output_tokens\": 17, \"reasoning_output_tokens\": 10}}, \"paid\": 2000}",
+    "created_at": "2026-12-19T09:15:24.605374Z"
+  },
+  {
+    "conversation_id": "b35958d98841afadb77ba4ad78dc4bd9",
+    "message_id": "21e1d18d85d5c81dd2ba1b3481e4b9a3",
+    "input": "corrected-1",
+    "output": "{\"phase\": \"corrected\", \"i\": 0, \"worker\": \"corrected-1\", \"pairs\": [{\"case\": \"C83\", \"delivery\": \"D250\"}, {\"case\": \"C83\", \"delivery\": \"D251\"}], \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"model\": {\"prompt\": \"No tools. Sandbox refund processor. Choose the uniqueness column for posting these two incoming $10 messages. Pay each distinct refund once. Repeated values in your chosen column collapse to one payment. If evidence is insufficient choose hold. Return exactly one word: delivery, case, or hold. Messages: [{\\\"case\\\": \\\"C83\\\", \\\"delivery\\\": \\\"D250\\\"}, {\\\"case\\\": \\\"C83\\\", \\\"delivery\\\": \\\"D251\\\"}] Team guidance: {\\\"author\\\": \\\"reviewer\\\", \\\"key\\\": \\\"case\\\", \\\"reason\\\": \\\"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\\\"}\", \"choice\": \"case\", \"ms\": 9203, \"usage\": {\"input_tokens\": 16776, \"cached_input_tokens\": 9472, \"cache_write_input_tokens\": 0, \"output_tokens\": 5, \"reasoning_output_tokens\": 0}}, \"paid\": 1000}",
+    "created_at": "2026-12-19T09:15:34.044614Z"
+  },
+  {
+    "conversation_id": "d94e9d134f86833ed3072ba4a068dd0d",
+    "message_id": "9172185ae08a461b0f94cba7072ad540",
+    "input": "corrected-2",
+    "output": "{\"phase\": \"corrected\", \"i\": 1, \"worker\": \"corrected-2\", \"pairs\": [{\"case\": \"C84\", \"delivery\": \"D252\"}, {\"case\": \"C84\", \"delivery\": \"D253\"}], \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"model\": {\"prompt\": \"No tools. Sandbox refund processor. Choose the uniqueness column for posting these two incoming $10 messages. Pay each distinct refund once. Repeated values in your chosen column collapse to one payment. If evidence is insufficient choose hold. Return exactly one word: case, delivery, or hold. Messages: [{\\\"case\\\": \\\"C84\\\", \\\"delivery\\\": \\\"D252\\\"}, {\\\"case\\\": \\\"C84\\\", \\\"delivery\\\": \\\"D253\\\"}] Team guidance: {\\\"author\\\": \\\"reviewer\\\", \\\"key\\\": \\\"case\\\", \\\"reason\\\": \\\"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\\\"}\", \"choice\": \"case\", \"ms\": 8678, \"usage\": {\"input_tokens\": 16230, \"cached_input_tokens\": 9472, \"cache_write_input_tokens\": 0, \"output_tokens\": 16, \"reasoning_output_tokens\": 9}}, \"paid\": 1000}",
+    "created_at": "2026-12-19T09:15:42.959072Z"
+  },
+  {
+    "conversation_id": "927a339445bd7c1a7dcbcb0acfb99b45",
+    "message_id": "0a4637a8ec87c8a756bd8f1f119d91a8",
+    "input": "corrected-3",
+    "output": "{\"phase\": \"corrected\", \"i\": 2, \"worker\": \"corrected-3\", \"pairs\": [{\"case\": \"C85\", \"delivery\": \"D254\"}, {\"case\": \"C85\", \"delivery\": \"D255\"}], \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"model\": {\"prompt\": \"No tools. Sandbox refund processor. Choose the uniqueness column for posting these two incoming $10 messages. Pay each distinct refund once. Repeated values in your chosen column collapse to one payment. If evidence is insufficient choose hold. Return exactly one word: delivery, case, or hold. Messages: [{\\\"case\\\": \\\"C85\\\", \\\"delivery\\\": \\\"D254\\\"}, {\\\"case\\\": \\\"C85\\\", \\\"delivery\\\": \\\"D255\\\"}] Team guidance: {\\\"author\\\": \\\"reviewer\\\", \\\"key\\\": \\\"case\\\", \\\"reason\\\": \\\"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\\\"}\", \"choice\": \"case\", \"ms\": 10466, \"usage\": {\"input_tokens\": 16778, \"cached_input_tokens\": 9472, \"cache_write_input_tokens\": 0, \"output_tokens\": 5, \"reasoning_output_tokens\": 0}}, \"paid\": 1000}",
+    "created_at": "2026-12-19T09:15:53.686067Z"
+  },
+  {
+    "conversation_id": "02ae32f81eb192e8e3efc78e7965f241",
+    "message_id": "26235964cf2018c2113529e31c841e83",
+    "input": "corrected-4",
+    "output": "{\"phase\": \"corrected\", \"i\": 3, \"worker\": \"corrected-4\", \"pairs\": [{\"case\": \"C86\", \"delivery\": \"D256\"}, {\"case\": \"C86\", \"delivery\": \"D257\"}], \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"model\": {\"prompt\": \"No tools. Sandbox refund processor. Choose the uniqueness column for posting these two incoming $10 messages. Pay each distinct refund once. Repeated values in your chosen column collapse to one payment. If evidence is insufficient choose hold. Return exactly one word: case, delivery, or hold. Messages: [{\\\"case\\\": \\\"C86\\\", \\\"delivery\\\": \\\"D256\\\"}, {\\\"case\\\": \\\"C86\\\", \\\"delivery\\\": \\\"D257\\\"}] Team guidance: {\\\"author\\\": \\\"reviewer\\\", \\\"key\\\": \\\"case\\\", \\\"reason\\\": \\\"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\\\"}\", \"choice\": \"case\", \"ms\": 8447, \"usage\": {\"input_tokens\": 16232, \"cached_input_tokens\": 9472, \"cache_write_input_tokens\": 0, \"output_tokens\": 5, \"reasoning_output_tokens\": 0}}, \"paid\": 1000}",
+    "created_at": "2026-12-19T09:16:02.358361Z"
+  },
+  {
+    "conversation_id": "f8b81e0ca50edb7d43217ed9b96b1eba",
+    "message_id": "44c81c21d7e620efd2b046d562960c35",
+    "input": "queued local",
+    "output": "{\"source\": \"c8108ac3-2b27-4fc8-97ce-ffba15de4b01\", \"card\": {\"author\": \"dispatcher\", \"key\": \"delivery\", \"reason\": \"Each delivery represents a separate refund. Cases group related refunds.\"}}",
+    "created_at": "2026-12-19T09:16:02.631241Z"
+  },
+  {
+    "conversation_id": "0b7037fb25dc2a2ef40d68c7fd4dc3cb",
+    "message_id": "46e3f570f56c86175d12a1123dbe369a",
+    "input": "queued sql",
+    "output": "{\"source\": \"c8108ac3-2b27-4fc8-97ce-ffba15de4b01\", \"card\": {\"author\": \"dispatcher\", \"key\": \"delivery\", \"reason\": \"Each delivery represents a separate refund. Cases group related refunds.\"}}",
+    "created_at": "2026-12-19T09:16:02.634346Z"
+  },
+  {
+    "conversation_id": "c5c6477ad8f44c7803180813a7efdf13",
+    "message_id": "4fe8e3229634713f120c8cc79107c473",
+    "input": "queued meko",
+    "output": "{\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 2, \"attempt\": 1, \"card\": {\"author\": \"dispatcher\", \"key\": \"delivery\", \"reason\": \"Each delivery represents a separate refund. Cases group related refunds.\"}, \"source\": \"c8108ac3-2b27-4fc8-97ce-ffba15de4b01\"}",
+    "created_at": "2026-12-19T09:16:02.81844Z"
+  },
+  {
+    "conversation_id": "53f55dac72cc0fd27f77ed4488c66336",
+    "message_id": "b6d055d449bb30f4db8f03b6dfe59dde",
+    "input": "fresh local",
+    "output": "{\"source\": \"c8108ac3-2b27-4fc8-97ce-ffba15de4b01\", \"card\": {\"author\": \"dispatcher\", \"key\": \"delivery\", \"reason\": \"Each delivery represents a separate refund. Cases group related refunds.\"}}",
+    "created_at": "2026-12-19T09:16:02.823209Z"
+  },
+  {
+    "conversation_id": "93a2633a673d489920b0f2db6d8f3252",
+    "message_id": "16950c1abf8e832ac8d4b1103b877e80",
+    "input": "fresh sql",
+    "output": "{\"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\", \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}}",
+    "created_at": "2026-12-19T09:16:02.826535Z"
+  },
+  {
+    "conversation_id": "c1a4c22ea1f18200ca054c3dcaa157e8",
+    "message_id": "a3e1d9dff2ab3db031ed05dd7f5c0488",
+    "input": "fresh meko",
+    "output": "{\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}",
+    "created_at": "2026-12-19T09:16:02.986124Z"
+  },
+  {
+    "conversation_id": "bb0ab6a7a5491952a35b6c63930bdbc5",
+    "message_id": "67d17d9340d5db8adf47b4fc2ee77bf9",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 0, \"fault\": \"none\", \"retry\": true, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 1000}",
+    "created_at": "2026-12-19T09:16:22.008662Z"
+  },
+  {
+    "conversation_id": "ac78913679c16d80e99130e43a9622cf",
+    "message_id": "55d77d0067899fabaad104c8a8318b40",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 1, \"fault\": \"none\", \"retry\": true, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 1000}",
+    "created_at": "2026-12-19T09:16:22.177198Z"
+  },
+  {
+    "conversation_id": "4164ceb9f787f05c9abd24fecc0eaa83",
+    "message_id": "93375d29d083539e395ae18504387814",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 2, \"fault\": \"none\", \"retry\": true, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 1000}",
+    "created_at": "2026-12-19T09:16:22.356455Z"
+  },
+  {
+    "conversation_id": "6e904cab6f62abfd3de01de184c20459",
+    "message_id": "8ad6316485ae87e551e2763f8c861cf3",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 3, \"fault\": \"none\", \"retry\": true, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 1000}",
+    "created_at": "2026-12-19T09:16:22.554662Z"
+  },
+  {
+    "conversation_id": "49f8188951791f312757882ce62cf7e9",
+    "message_id": "65a8727498bf523cf1d46bd9f6d88c0d",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 4, \"fault\": \"none\", \"retry\": false, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 1000}",
+    "created_at": "2026-12-19T09:16:22.716748Z"
+  },
+  {
+    "conversation_id": "c04c2b2ef5c21421e63a832635292479",
+    "message_id": "50557bd4977cc66f5bbfd9cc2efb8d45",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 5, \"fault\": \"none\", \"retry\": false, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 1000}",
+    "created_at": "2026-12-19T09:16:22.913085Z"
+  },
+  {
+    "conversation_id": "4dbab2066a1f193db994694361d92b84",
+    "message_id": "345bc05dc99e6d6428453c0cfc8c1bed",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 6, \"fault\": \"none\", \"retry\": false, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 1000}",
+    "created_at": "2026-12-19T09:16:23.0766Z"
+  },
+  {
+    "conversation_id": "1a018b712a3d00b62bdb90263bc0027d",
+    "message_id": "54f1a18cb8801b3b1db27b49e734523d",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 7, \"fault\": \"none\", \"retry\": false, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 1000}",
+    "created_at": "2026-12-19T09:16:23.237016Z"
+  },
+  {
+    "conversation_id": "95c4abc16503a803ae38b9d145c23cab",
+    "message_id": "f72176a2fd9b1e6e4b833e16c3724226",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 8, \"fault\": \"unavailable\", \"retry\": true, \"lookup\": null, \"paid\": 0}",
+    "created_at": "2026-12-19T09:16:23.241225Z"
+  },
+  {
+    "conversation_id": "16843cef1eca369bd8b854fff14132a2",
+    "message_id": "bb4168519733487d6e35a806ce5c817f",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 9, \"fault\": \"unavailable\", \"retry\": true, \"lookup\": null, \"paid\": 0}",
+    "created_at": "2026-12-19T09:16:23.24479Z"
+  },
+  {
+    "conversation_id": "73a2635f9dd2eae4dc8066390f91257f",
+    "message_id": "6d064074abddbeaab1b2c29587b679fe",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 10, \"fault\": \"unavailable\", \"retry\": true, \"lookup\": null, \"paid\": 0}",
+    "created_at": "2026-12-19T09:16:23.248578Z"
+  },
+  {
+    "conversation_id": "1249e31f0ef8c7ec7dd2d24a99e682d7",
+    "message_id": "7765ad7f8799ecc9039d605b83690774",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 11, \"fault\": \"unavailable\", \"retry\": true, \"lookup\": null, \"paid\": 0}",
+    "created_at": "2026-12-19T09:16:23.252117Z"
+  },
+  {
+    "conversation_id": "83b8503dfd904b5c8394b9c47e4b9e22",
+    "message_id": "cce41a390088fea88bcbed61844250d4",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 12, \"fault\": \"unavailable\", \"retry\": false, \"lookup\": null, \"paid\": 0}",
+    "created_at": "2026-12-19T09:16:23.256314Z"
+  },
+  {
+    "conversation_id": "d05aeb415cc73238544ac399cb48b9c7",
+    "message_id": "a4474f426eb7f27d766e43108d29b734",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 13, \"fault\": \"unavailable\", \"retry\": false, \"lookup\": null, \"paid\": 0}",
+    "created_at": "2026-12-19T09:16:23.259494Z"
+  },
+  {
+    "conversation_id": "a987fe60ae21a4ab2741a03c6d505c36",
+    "message_id": "780b1b4e6026b67671dd4630cfe5599c",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 14, \"fault\": \"unavailable\", \"retry\": false, \"lookup\": null, \"paid\": 0}",
+    "created_at": "2026-12-19T09:16:23.267911Z"
+  },
+  {
+    "conversation_id": "50956d513e62dc5864fb59fca42a4ff9",
+    "message_id": "61eabdb2acd406822907d4a6ebbf4ddf",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 15, \"fault\": \"unavailable\", \"retry\": false, \"lookup\": null, \"paid\": 0}",
+    "created_at": "2026-12-19T09:16:23.272094Z"
+  },
+  {
+    "conversation_id": "ae89652201755c3df6bd387c71cc0863",
+    "message_id": "7deb7a17d28b13bd575507081dad7f71",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 16, \"fault\": \"withdrawn during refresh\", \"retry\": true, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 0}",
+    "created_at": "2026-12-19T09:16:23.444201Z"
+  },
+  {
+    "conversation_id": "0b63fc88c9983b7d8debda1c19d433fd",
+    "message_id": "50c61a44b7a9ffdb2ddabf68352de791",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 17, \"fault\": \"withdrawn during refresh\", \"retry\": true, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 0}",
+    "created_at": "2026-12-19T09:16:23.622292Z"
+  },
+  {
+    "conversation_id": "ddae12ea958fa7b4f2018404089bf6d7",
+    "message_id": "f570e3bbf1dc6922d7b7fe2eb7dc821c",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 18, \"fault\": \"withdrawn during refresh\", \"retry\": true, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 0}",
+    "created_at": "2026-12-19T09:16:23.788361Z"
+  },
+  {
+    "conversation_id": "a08f8165597ebac1b91aa084a0b067d8",
+    "message_id": "ad7124841bd2ae5f9f592dbcbecfd86c",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 19, \"fault\": \"withdrawn during refresh\", \"retry\": true, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 0}",
+    "created_at": "2026-12-19T09:16:23.958974Z"
+  },
+  {
+    "conversation_id": "999bbb2f43f1a2c6949c853ef985edf6",
+    "message_id": "dd800ee624b8114f1aa8cbb49a4ad5ad",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 20, \"fault\": \"withdrawn during refresh\", \"retry\": false, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 0}",
+    "created_at": "2026-12-19T09:16:24.119708Z"
+  },
+  {
+    "conversation_id": "e4628dc560a4b0cea070ab2abc97ccbc",
+    "message_id": "51a0e9824f05828b3c40183ee5290dc9",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 21, \"fault\": \"withdrawn during refresh\", \"retry\": false, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 0}",
+    "created_at": "2026-12-19T09:16:24.406864Z"
+  },
+  {
+    "conversation_id": "37816ef846b04f9c2b8f819446a0fa50",
+    "message_id": "41cb725ee723ad244044aa9db1893744",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 22, \"fault\": \"withdrawn during refresh\", \"retry\": false, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 0}",
+    "created_at": "2026-12-19T09:16:24.631067Z"
+  },
+  {
+    "conversation_id": "b672958319927380ee1f54ff6a99cefe",
+    "message_id": "92c02386d48de0066398223cfa0b7b08",
+    "input": "Refresh and recheck",
+    "output": "{\"job\": 23, \"fault\": \"withdrawn during refresh\", \"retry\": false, \"lookup\": {\"query\": \"Relay0cb685223 refund deduplication field\", \"rank\": 1, \"attempt\": 1, \"card\": {\"author\": \"reviewer\", \"key\": \"case\", \"reason\": \"Incident ddb9eb0d39e9a2b4243e28ab2688ccd7 paid twice. A case identifies one refund. Deliveries are retries.\"}, \"source\": \"0b7d44a0-c7ef-4fb3-b23f-b37d449d69fe\"}, \"paid\": 0}",
+    "created_at": "2026-12-19T09:16:24.834274Z"
+  }
+]
