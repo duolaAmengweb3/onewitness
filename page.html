@@ -1,0 +1,59 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>OneWitness · Release review</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#153a34;font:16px/1.48 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#123a33;color:white;padding:16px max(5%,(100% - 1120px)/2)}header strong{font: bold 24px Georgia;letter-spacing:-.7px}header strong:before{content:'◉';color:#c3ef9a;margin-right:10px}
+main{width:min(90%,1120px);margin:auto}nav{justify-content:flex-start;border-bottom:1px solid #bdc9bc;gap:24px;margin-bottom:32px}
+button,select{cursor:pointer;background:#163f37;color:white;padding:12px 17px;border:none;border-radius:6px;line-height:1.4;font-family:inherit;font-weight:600;font-size:14px;transition:background .15s,transform .15s}
+button:hover{background:#275f52}button:active{transform:translateY(1px)}button:disabled{opacity:.55;cursor:progress}button:focus-visible,select:focus-visible{outline:3px solid #cc600a;outline-offset:3px}
+nav button,nav button:hover{padding:16px 0;background:none;color:#4f635b;border-radius:0;border-bottom:3px solid transparent}nav button[aria-current=true],nav button:hover{border-color:#175c4c;color:#133831}
+h1,h2,p{margin:0}h1{font:normal clamp(38px,5vw,62px)/1.07 Georgia;letter-spacing:-.044em;margin:10px 0 15px}h2{font:normal 28px/1.14 Georgia;letter-spacing:-.02em;margin:9px 0 14px}
+small,.mono,code{font:13px/1.5 ui-monospace,Menlo,monospace;overflow-wrap:anywhere}small{text-transform:uppercase;letter-spacing:.065em;font-size:11px;font-weight:bold}
+p{max-width:76ch;color:#425b53}article{padding:24px;border:1px solid #ccd4c7;background:#fffef9;border-radius:10px;min-width:0}article p+p{margin-top:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0 18px}.ink{background:#153b35;color:#fafff2;border:none}.ink p,.ink small{color:#c3dacf}.ink b{color:#c4f79c}
+label{display:flex;align-items:center;gap:8px;flex-wrap:wrap}select,.light{background:#fffef9;color:#153b35;border:1px solid #aebfb4}.light:hover{background:#e8efdf}
+hr{border:0;border-top:1px solid #c9d2c5;margin:17px 0}.ink hr{border-color:#45655f}.bad{color:#aa371e}.good{color:#15634a}.mark{font:normal 48px/1.1 Georgia;letter-spacing:-.04em}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.split div{padding:16px;background:#eef3e7;border-radius:6px}.split .bad{background:#fbe7dd}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}footer{margin:30px 0;border-top:1px solid #bdc9bc;padding:16px 0;color:#526960}
+summary{cursor:pointer;font-weight:600;padding:12px 0}article+article{margin-top:12px}.grid article{margin:0}
+.bar{background:#e2e8dd;height:14px;border-radius:3px;overflow:hidden;margin:12px 0 18px}.bar i{display:block;height:100%;background:#29735e}
+.line{border-top:1px solid #d5dacd;padding:11px 0;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:6px;font-size:14px}.line button{padding:4px 8px;justify-self:start}
+@media(max-width:720px){.grid{grid-template-columns:1fr}nav{gap:4px 15px;margin-bottom:22px}nav button{font-size:13px;padding:10px 0}header{padding:12px 5%}article{padding:16px}.split div{padding:10px}.mark{font-size:36px}.line{font-size:12px;grid-template-columns:1.55fr 1fr 1fr 1fr}.line button{font-size:11px}button,select{max-width:100%}header small{font-size:9px}h1{font-size:36px}}
+</style>
+<header><strong>OneWitness</strong><small>DuolaLab &nbsp; / &nbsp; ContextCon 07</small></header>
+<main><nav id="nav"></nav><section id="view" aria-live="polite"></section><footer class="row"><a href="watch.html" style="color:inherit">Video &amp; slides</a><small>Huan Xu · DuolaLab &nbsp; / &nbsp; Recorded evidence, Dec 2026</small><button class="light" onclick="download()">Download audit ↓</button></footer></main>
+<script>
+const data=/*DATA*/,rows=data.run.rows,cloud=data.cloud,stress=data.stress,nav=document.querySelector('nav'),view=document.querySelector('section');
+const labels=['The claim','Run check','30 decisions','Meko trace','Stress test'];
+let idx=1,tab=0,live=null,removed=false,copies=0;
+function download(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({recorded:data,view:{release:label(rows[idx]),withdrawn:removed,copies},lastLocalCheck:live},null,2)],{type:'application/json'}));a.download='onewitness-audit.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+const escapeText=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const json=x=>escapeText(JSON.stringify(x));
+const label=r=>r.package+' '+r.version;
+const picker=()=>'<select aria-label="Release" onchange="pick(+this.value,tab)">'+rows.map((r,i)=>'<option value="'+i+'" '+(i===idx?'selected':'')+'>'+label(r)+'</option>').join('')+'</select>';
+function pick(i,t=1){idx=i;live=null;removed=false;copies=0;show(t)}
+function show(t){
+window.scrollTo(0,0);
+tab=t;nav.innerHTML=labels.map((s,i)=>`<button aria-current="${t===i}" onclick="show(${i})">${s}</button>`).join('');
+const r=rows[idx], pass=r.decision==='PASS', liveHost=location.protocol==='http:'&&location.hostname==='127.0.0.1'&&location.port==='8741';
+const top=(a,b,c)=>`<small>${a}</small><h1>${b}</h1><p>${c}</p>`;
+if(!t)view.innerHTML=top('01 / A claim without a run','“Tests confirm.” Which tests?','A reviewer recalled a real lesson about command-line flags. Then it reported success for a switch we had never implemented.')+`
+<div class="grid"><article class="ink"><small>Meko Cloud · second conversation</small><h2>“${cloud.second_excerpt}”</h2><hr><p>Shared lesson <b>OW-17</b> was retrieved. The prompt supplied <b>zero</b> test results for <b>--publish</b>.</p></article>
+<article><small>Follow-up experiment · recorded</small><h2>One switch, two releases</h2>${rows.slice(1,3).map(x=>`<div class="row mono"><span>Click ${x.version}</span><span>exit 0</span><strong class="${x.followup[1].observed?'good':'bad'}">${x.followup[1].observed?'True':'False'}</strong></div>`).join('<hr>')}<hr><p>We built a harmless fixture afterwards. It only prints the value received by the function. See the same switch in the interactive check.</p></article></div>
+<div class="row"><button onclick="pick(1)">Inspect the failed check →</button><button class="light" onclick="show(2)">Browse all releases</button></div><details><summary>Read the two prompts and the correction</summary><article>${['first','first_excerpt','wrong_probe','correction','shared','second','second_excerpt','limit'].map(k=>'<p><b>'+k.replace('_',' ')+'</b> · '+escapeText(cloud[k])+'</p>').join('')}<p class="mono">${json(cloud.trace)}</p></article></details>`;
+if(t===1){
+let check=live||r,obs=check.extra, isFlag=r.package==='click',v=isFlag?check.followup[1].observed:obs?.observed,w=isFlag?check.followup[1].expected:obs?.expected;
+view.innerHTML=`<div class="row"><small>${live?'Fresh local test': 'Recorded replay'} / ${label(r)}</small>${picker()}</div>`+top('',removed||!obs?'Evidence missing.':obs.passed?'Contract verified.':'Exit 0. Contract broken.',r.question)+`
+<div class="grid"><article class="ink"><small>What the default test saw</small><h2>${['A name was parsed.','A numeric version parsed.','Uncaptured text exported.'][['click','packaging','rich'].indexOf(r.package)]}</h2><p class="mono">${json(check.smoke.observed)}</p><hr><p>Exit <b>0</b> · ${copies} extra copies · <b>1</b> original run</p><p>Copying this report adds no coverage.</p></article>
+<article><small>${removed?'Evidence withdrawn':r.ranking[0].method+' · follow-up observation'}</small><div class="split"><div><small>Expected</small><br><span class="mark">${w}</span></div><div class="${!removed&&!obs?.passed?'bad':''}"><small>Received</small><br><span class="mark" style="${String(v).length>8?'font-size:16px;overflow-wrap:anywhere':''}">${removed?'—':v}</span></div></div><p>${removed?'Manual review required. Restore the observation to decide.':isFlag?'--publish only prints the value. The original --help check is in the trace.':r.package==='rich'?'Look for ExportMe after capturing console output.':'This consumer still accepts historical pytz (>=2011k) metadata.'}</p></article></div>
+<div class="row"><button onclick="removed=!removed;show(1)">${removed?'Restore':'Withdraw'} evidence</button><button class="light" onclick="copies+=10;show(1)">Copy report ×10</button>${liveHost?'<button onclick="rerun(this)">Run locally</button>':''}<button class="light" onclick="show(3)">Trace this decision →</button></div>
+<details><summary>Second input & raw results</summary><pre>${escapeText(JSON.stringify([check.smoke,obs,check.oracle,check.followup],null,2))}</pre></details>`;
+}
+if(t===2)view.innerHTML=top('03 / Compatibility ledger','Twelve quiet failures.','Every basic test passed. Twelve versions failed a consumer requirement. These are three behavior families, across thirty versions.')+`<br><article><div class="line"><b>Version</b><b>Smoke</b><b>Decision</b><b>2nd input</b></div>${rows.map((x,i)=>`<div class="line"><button class="light" onclick="pick(${i})">${label(x)}</button><span>PASS</span><b class="${x.decision==='BLOCK'?'bad':'good'}">${x.decision}</b><span>${x.oracle.passed?'PASS':'FAIL'}</span></div>`).join('')}</article><p>Click a version to inspect it. Packaging 22+ intentionally tightened parsing. A compatibility failure need not be an upstream bug.</p>`;
+if(t===3)view.innerHTML=`<div class="row"><small>04 / Meko local · stored receipts</small>${picker()}</div>`+top('','Where did the verdict come from?',r.ranking[0].text)+`<br>${r.trace.map((s,i)=>`<article><small>0${i+1} / ${['Observer','Tester','Reviewer'][i]}</small><h2>${[r.resumed?'Recovered the saved observation':'Saved the smoke result','Retrieved the method and tested it',r.decision+' · '+label(r)][i]}</h2><code>Session ${s.session}</code><details><summary>Inspect receipt</summary><p>${s.action}</p><pre>${escapeText(s.result)}</pre><code>Message ${s.receipt}</code></details></article>`).join('')}<p>Three deterministic roles in separate MCP sessions. The cloud reviewer appears only in the opening case.</p>`;
+if(t===4)view.innerHTML=top('05 / Retrieval test','A match can still be wrong.','Six shared lessons. Twenty-four paraphrases across three tasks. Six unrelated questions. Both systems returned a suggestion for every unrelated question.')+`<div class="grid"><article><small>Right method at rank one</small>${['meko','bm25'].map((k,i)=>{let n=stress.slice(0,24).filter(x=>x[k]===x.target).length;return '<h2>'+['Meko','BM25'][i]+' · '+n+'/24</h2><div class="bar"><i style="width:'+n/24*100+'%"></i></div>'}).join('')}</article><article class="ink"><small>Negative control</small><h2>“${stress[24].query}”</h2><p>Suggested method · <b>${stress[24].meko}</b></p><hr><p>The checker has no invoice contract. It must leave the decision to a person.</p></article></div><p>Authored examples, without a blind holdout. Direct test selection agrees on all 30 versions. These numbers measure retrieval, not a reduction in production failures.</p><details><summary>Inspect all 30 queries</summary>${stress.map(x=>'<article><p>'+x.query+'</p><code>Target '+x.target+' / Meko '+x.meko+' / BM25 '+x.bm25+'</code></article>').join('')}</details>`;
+}
+async function rerun(btn){let i=idx;btn.disabled=true;btn.textContent='Checking…';try{let res=await fetch('/run/'+i,{method:'POST'});if(!res.ok)throw Error();let x=await res.json();if(i===idx&&tab===1){live=x;removed=false;copies=0;show(1)}}catch{btn.disabled=false;btn.textContent='Check failed · retry'}}
+show(0)
+</script></html>
