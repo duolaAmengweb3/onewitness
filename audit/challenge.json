@@ -1,0 +1,230 @@
+[
+  {
+    "id": "refund-10",
+    "stale_rejected": true,
+    "old": {
+      "expected": 1250,
+      "observed": 2500,
+      "ok": false
+    },
+    "local": {
+      "expected": 1250,
+      "observed": 1250,
+      "ok": true
+    },
+    "approved": {
+      "expected": 1250,
+      "observed": 1250,
+      "ok": true
+    }
+  },
+  {
+    "id": "refund-11",
+    "stale_rejected": true,
+    "old": {
+      "expected": 1275,
+      "observed": 1275,
+      "ok": true
+    },
+    "local": {
+      "expected": 1275,
+      "observed": 1275,
+      "ok": true
+    },
+    "approved": {
+      "expected": 1275,
+      "observed": 1275,
+      "ok": true
+    }
+  },
+  {
+    "id": "refund-12",
+    "stale_rejected": true,
+    "old": {
+      "expected": 1300,
+      "observed": 2600,
+      "ok": false
+    },
+    "local": {
+      "expected": 1300,
+      "observed": 1300,
+      "ok": true
+    },
+    "approved": {
+      "expected": 1300,
+      "observed": 1300,
+      "ok": true
+    }
+  },
+  {
+    "id": "refund-13",
+    "stale_rejected": true,
+    "old": {
+      "expected": 1325,
+      "observed": 1325,
+      "ok": true
+    },
+    "local": {
+      "expected": 1325,
+      "observed": 1325,
+      "ok": true
+    },
+    "approved": {
+      "expected": 1325,
+      "observed": 1325,
+      "ok": true
+    }
+  },
+  {
+    "id": "migration-10",
+    "stale_rejected": true,
+    "old": {
+      "expected": 2,
+      "observed": 1,
+      "ok": false
+    },
+    "local": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    },
+    "approved": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    }
+  },
+  {
+    "id": "migration-11",
+    "stale_rejected": true,
+    "old": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    },
+    "local": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    },
+    "approved": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    }
+  },
+  {
+    "id": "migration-12",
+    "stale_rejected": true,
+    "old": {
+      "expected": 2,
+      "observed": 1,
+      "ok": false
+    },
+    "local": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    },
+    "approved": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    }
+  },
+  {
+    "id": "migration-13",
+    "stale_rejected": true,
+    "old": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    },
+    "local": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    },
+    "approved": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    }
+  },
+  {
+    "id": "export-10",
+    "stale_rejected": true,
+    "old": {
+      "expected": 2,
+      "observed": 1,
+      "ok": false
+    },
+    "local": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    },
+    "approved": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    }
+  },
+  {
+    "id": "export-11",
+    "stale_rejected": true,
+    "old": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    },
+    "local": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    },
+    "approved": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    }
+  },
+  {
+    "id": "export-12",
+    "stale_rejected": true,
+    "old": {
+      "expected": 2,
+      "observed": 1,
+      "ok": false
+    },
+    "local": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    },
+    "approved": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    }
+  },
+  {
+    "id": "export-13",
+    "stale_rejected": true,
+    "old": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    },
+    "local": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    },
+    "approved": {
+      "expected": 2,
+      "observed": 2,
+      "ok": true
+    }
+  }
+]

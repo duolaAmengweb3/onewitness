@@ -1,0 +1,1887 @@
+{
+  "events": [
+    {
+      "seq": 1,
+      "role": "author",
+      "task": "refund",
+      "action": "shared",
+      "result": {
+        "artifact": "d693fa0bef305d316145b1db61c46b89a77b1322ff0cf57258df3b5821235dec",
+        "card": {
+          "action": "per-attempt",
+          "reason": "Worked on single attempts and plain keys",
+          "revision": 1,
+          "supersedes": [],
+          "topic": "refund"
+        },
+        "receipt": {
+          "inserted_ids": [
+            "3b52ef15-67f1-444f-b24b-7d48da52e0a2"
+          ],
+          "not_found_ids": [],
+          "updated_ids": []
+        },
+        "source": "3b52ef15-67f1-444f-b24b-7d48da52e0a2"
+      },
+      "session": "8e73f27ccdd91aba1d65a37c8d34759e",
+      "receipt": "ef5c85e9744e128fd2966e341b43082e"
+    },
+    {
+      "seq": 2,
+      "role": "author",
+      "task": "migration",
+      "action": "shared",
+      "result": {
+        "artifact": "97046f2910f83ae97128b48756454516ebeb85a70d390b5d7e23fd44082c3d55",
+        "card": {
+          "action": "integer-key",
+          "reason": "Worked on single attempts and plain keys",
+          "revision": 1,
+          "supersedes": [],
+          "topic": "migration"
+        },
+        "receipt": {
+          "inserted_ids": [
+            "ea53725c-51d8-4bc1-90bb-d888819d22ab"
+          ],
+          "not_found_ids": [],
+          "updated_ids": []
+        },
+        "source": "ea53725c-51d8-4bc1-90bb-d888819d22ab"
+      },
+      "session": "8e73f27ccdd91aba1d65a37c8d34759e",
+      "receipt": "23eea86218ffa7494c6727b8777e2d55"
+    },
+    {
+      "seq": 3,
+      "role": "author",
+      "task": "export",
+      "action": "shared",
+      "result": {
+        "artifact": "1d02f5286563bd12d8a329cdc694cd8d1faac2ec26370f7b8ea67ba52e8bee59",
+        "card": {
+          "action": "direct",
+          "reason": "Worked on single attempts and plain keys",
+          "revision": 1,
+          "supersedes": [],
+          "topic": "export"
+        },
+        "receipt": {
+          "inserted_ids": [
+            "89d56e97-a0f5-4e52-b293-b6f54a99716a"
+          ],
+          "not_found_ids": [],
+          "updated_ids": []
+        },
+        "source": "89d56e97-a0f5-4e52-b293-b6f54a99716a"
+      },
+      "session": "8e73f27ccdd91aba1d65a37c8d34759e",
+      "receipt": "bfa8ef0fe0554129fa17718c40fc0c5a"
+    },
+    {
+      "seq": 4,
+      "role": "worker",
+      "task": "refund",
+      "action": "resolved",
+      "result": {
+        "action": "per-attempt",
+        "rank": 1,
+        "seen_old": false,
+        "source": "3b52ef15-67f1-444f-b24b-7d48da52e0a2",
+        "version": 1
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "82b1b02ac57d7641ba7558b63670abee"
+    },
+    {
+      "seq": 5,
+      "role": "worker",
+      "task": "refund-0",
+      "action": "executed",
+      "result": {
+        "expected": 1000,
+        "input": {
+          "attempts": 2,
+          "cents": 1000
+        },
+        "observed": 2000,
+        "ok": false,
+        "source": "3b52ef15-67f1-444f-b24b-7d48da52e0a2"
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "8632f5357fa8056104a8c58e7a721086"
+    },
+    {
+      "seq": 6,
+      "role": "worker",
+      "task": "refund-1",
+      "action": "executed",
+      "result": {
+        "expected": 1025,
+        "input": {
+          "attempts": 1,
+          "cents": 1025
+        },
+        "observed": 1025,
+        "ok": true,
+        "source": "3b52ef15-67f1-444f-b24b-7d48da52e0a2"
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "297212efcbc79dee55966d8032cdc372"
+    },
+    {
+      "seq": 7,
+      "role": "worker",
+      "task": "refund-2",
+      "action": "executed",
+      "result": {
+        "expected": 1050,
+        "input": {
+          "attempts": 2,
+          "cents": 1050
+        },
+        "observed": 2100,
+        "ok": false,
+        "source": "3b52ef15-67f1-444f-b24b-7d48da52e0a2"
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "99f7e4a178604c26acaa1ebd398e1b9f"
+    },
+    {
+      "seq": 8,
+      "role": "worker",
+      "task": "refund-3",
+      "action": "executed",
+      "result": {
+        "expected": 1075,
+        "input": {
+          "attempts": 1,
+          "cents": 1075
+        },
+        "observed": 1075,
+        "ok": true,
+        "source": "3b52ef15-67f1-444f-b24b-7d48da52e0a2"
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "3fc8c16064fc06f2ff0cc86482ef5512"
+    },
+    {
+      "seq": 9,
+      "role": "worker",
+      "task": "refund-4",
+      "action": "executed",
+      "result": {
+        "expected": 1100,
+        "input": {
+          "attempts": 2,
+          "cents": 1100
+        },
+        "observed": 2200,
+        "ok": false,
+        "source": "3b52ef15-67f1-444f-b24b-7d48da52e0a2"
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "60da9f4d5b59806ebcb76314c3badfa0"
+    },
+    {
+      "seq": 10,
+      "role": "worker",
+      "task": "refund-5",
+      "action": "executed",
+      "result": {
+        "expected": 1125,
+        "input": {
+          "attempts": 1,
+          "cents": 1125
+        },
+        "observed": 1125,
+        "ok": true,
+        "source": "3b52ef15-67f1-444f-b24b-7d48da52e0a2"
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "b353a71a91c1bc582a37fa03502467e8"
+    },
+    {
+      "seq": 11,
+      "role": "worker",
+      "task": "migration",
+      "action": "resolved",
+      "result": {
+        "action": "integer-key",
+        "rank": 1,
+        "seen_old": false,
+        "source": "ea53725c-51d8-4bc1-90bb-d888819d22ab",
+        "version": 1
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "0db873278218dc356b0a699aba3ca628"
+    },
+    {
+      "seq": 12,
+      "role": "worker",
+      "task": "migration-0",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "700",
+            "0700"
+          ]
+        },
+        "observed": 1,
+        "ok": false,
+        "source": "ea53725c-51d8-4bc1-90bb-d888819d22ab"
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "6bd0f4c1e7a37be4cd72af4a21806822"
+    },
+    {
+      "seq": 13,
+      "role": "worker",
+      "task": "migration-1",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "701",
+            "901"
+          ]
+        },
+        "observed": 2,
+        "ok": true,
+        "source": "ea53725c-51d8-4bc1-90bb-d888819d22ab"
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "38956743863c64a9c05e74bb0a549be1"
+    },
+    {
+      "seq": 14,
+      "role": "worker",
+      "task": "migration-2",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "702",
+            "0702"
+          ]
+        },
+        "observed": 1,
+        "ok": false,
+        "source": "ea53725c-51d8-4bc1-90bb-d888819d22ab"
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "e771b09ab98ab65c3dbe9360bd622c51"
+    },
+    {
+      "seq": 15,
+      "role": "worker",
+      "task": "migration-3",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "703",
+            "903"
+          ]
+        },
+        "observed": 2,
+        "ok": true,
+        "source": "ea53725c-51d8-4bc1-90bb-d888819d22ab"
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "6ea63d2cb3b6cccd461799ebe2f5116d"
+    },
+    {
+      "seq": 16,
+      "role": "worker",
+      "task": "migration-4",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "704",
+            "0704"
+          ]
+        },
+        "observed": 1,
+        "ok": false,
+        "source": "ea53725c-51d8-4bc1-90bb-d888819d22ab"
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "930a0daff2a47384af69b1abaa81812f"
+    },
+    {
+      "seq": 17,
+      "role": "worker",
+      "task": "migration-5",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "705",
+            "905"
+          ]
+        },
+        "observed": 2,
+        "ok": true,
+        "source": "ea53725c-51d8-4bc1-90bb-d888819d22ab"
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "f9f6a75774f6156f64c903329a3625e9"
+    },
+    {
+      "seq": 18,
+      "role": "worker",
+      "task": "export",
+      "action": "resolved",
+      "result": {
+        "action": "direct",
+        "rank": 1,
+        "seen_old": false,
+        "source": "89d56e97-a0f5-4e52-b293-b6f54a99716a",
+        "version": 1
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "5262db8810de4da365429707d2ce2844"
+    },
+    {
+      "seq": 19,
+      "role": "worker",
+      "task": "export-0",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "700\u00e9.txt",
+            "700e\u0301.txt"
+          ]
+        },
+        "observed": 1,
+        "ok": false,
+        "source": "89d56e97-a0f5-4e52-b293-b6f54a99716a"
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "3967b663a40e1e2b5a3af753c2974f65"
+    },
+    {
+      "seq": 20,
+      "role": "worker",
+      "task": "export-1",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "701\u00e9.txt",
+            "701x.txt"
+          ]
+        },
+        "observed": 2,
+        "ok": true,
+        "source": "89d56e97-a0f5-4e52-b293-b6f54a99716a"
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "4392911dfab7b65f3b03c49f01bb84b6"
+    },
+    {
+      "seq": 21,
+      "role": "worker",
+      "task": "export-2",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "702\u00e9.txt",
+            "702e\u0301.txt"
+          ]
+        },
+        "observed": 1,
+        "ok": false,
+        "source": "89d56e97-a0f5-4e52-b293-b6f54a99716a"
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "e173794c32bc476e4fede22a090d2476"
+    },
+    {
+      "seq": 22,
+      "role": "worker",
+      "task": "export-3",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "703\u00e9.txt",
+            "703x.txt"
+          ]
+        },
+        "observed": 2,
+        "ok": true,
+        "source": "89d56e97-a0f5-4e52-b293-b6f54a99716a"
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "cf6083fba20ca93b2fc3543a5fc7b1ba"
+    },
+    {
+      "seq": 23,
+      "role": "worker",
+      "task": "export-4",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "704\u00e9.txt",
+            "704e\u0301.txt"
+          ]
+        },
+        "observed": 1,
+        "ok": false,
+        "source": "89d56e97-a0f5-4e52-b293-b6f54a99716a"
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "5368db4c1f4b1eff3b86dc196acddfe7"
+    },
+    {
+      "seq": 24,
+      "role": "worker",
+      "task": "export-5",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "705\u00e9.txt",
+            "705x.txt"
+          ]
+        },
+        "observed": 2,
+        "ok": true,
+        "source": "89d56e97-a0f5-4e52-b293-b6f54a99716a"
+      },
+      "session": "2c75d697d7835a295efb7c88f9106c44",
+      "receipt": "b31f9f28ea92f0f1e847d435cb0152d9"
+    },
+    {
+      "seq": 25,
+      "role": "auditor",
+      "task": "refund",
+      "action": "impact",
+      "result": {
+        "affected": [
+          "refund-0",
+          "refund-2",
+          "refund-4"
+        ],
+        "artifact": "9451e702a01fa8e8c378ef361c713da892627768fcdea07d0bbfd5648cd35f43",
+        "reviewed": 6,
+        "source": "3b52ef15-67f1-444f-b24b-7d48da52e0a2"
+      },
+      "session": "67defb0696d1ddd8328618a85ded0201",
+      "receipt": "e22552ab77bad340366ada5517d3fcb0"
+    },
+    {
+      "seq": 26,
+      "role": "auditor",
+      "task": "refund",
+      "action": "suspended",
+      "result": {
+        "blocked": true,
+        "source": "3b52ef15-67f1-444f-b24b-7d48da52e0a2"
+      },
+      "session": "67defb0696d1ddd8328618a85ded0201",
+      "receipt": "8a7e2d03e04c1d2b540dc70a50bf42ed"
+    },
+    {
+      "seq": 27,
+      "role": "auditor",
+      "task": "migration",
+      "action": "impact",
+      "result": {
+        "affected": [
+          "migration-0",
+          "migration-2",
+          "migration-4"
+        ],
+        "artifact": "7233a10ceb569b5b6e7cdc20cabdc859005111326ed54352476b63d49a3e507f",
+        "reviewed": 6,
+        "source": "ea53725c-51d8-4bc1-90bb-d888819d22ab"
+      },
+      "session": "67defb0696d1ddd8328618a85ded0201",
+      "receipt": "94496be2c11a635dd6fa6f6fe4bc047a"
+    },
+    {
+      "seq": 28,
+      "role": "auditor",
+      "task": "migration",
+      "action": "suspended",
+      "result": {
+        "blocked": true,
+        "source": "ea53725c-51d8-4bc1-90bb-d888819d22ab"
+      },
+      "session": "67defb0696d1ddd8328618a85ded0201",
+      "receipt": "8d647cd0a7f08445f6d98a631e4d6377"
+    },
+    {
+      "seq": 29,
+      "role": "auditor",
+      "task": "export",
+      "action": "impact",
+      "result": {
+        "affected": [
+          "export-0",
+          "export-2",
+          "export-4"
+        ],
+        "artifact": "a253cc080e3f875df2b6fa3ce1b45d68f7b92a69cbebeafa963caf51878046f7",
+        "reviewed": 6,
+        "source": "89d56e97-a0f5-4e52-b293-b6f54a99716a"
+      },
+      "session": "67defb0696d1ddd8328618a85ded0201",
+      "receipt": "dc64b21f08e3904d5fa727e426fbd877"
+    },
+    {
+      "seq": 30,
+      "role": "auditor",
+      "task": "export",
+      "action": "suspended",
+      "result": {
+        "blocked": true,
+        "source": "89d56e97-a0f5-4e52-b293-b6f54a99716a"
+      },
+      "session": "67defb0696d1ddd8328618a85ded0201",
+      "receipt": "b8ce6b1c354459a7fb3a0f0276f65a71"
+    },
+    {
+      "seq": 31,
+      "role": "editor",
+      "task": "refund",
+      "action": "evaluated",
+      "result": {
+        "per-attempt": [
+          "refund-0",
+          "refund-2",
+          "refund-4"
+        ],
+        "per-request": []
+      },
+      "session": "b45176593b010674fd36b896d0341329",
+      "receipt": "42819eaa737e6acf7664cb5bccd9db35"
+    },
+    {
+      "seq": 32,
+      "role": "editor",
+      "task": "refund",
+      "action": "shared",
+      "result": {
+        "artifact": "9bf92ff977e81d87273b218b88e3bc2cf1e33361cc9dbbccba43116fd3332878",
+        "card": {
+          "action": "per-request",
+          "reason": {
+            "old": "3b52ef15-67f1-444f-b24b-7d48da52e0a2",
+            "proof": "9451e702a01fa8e8c378ef361c713da892627768fcdea07d0bbfd5648cd35f43",
+            "trial": {
+              "per-attempt": [
+                "refund-0",
+                "refund-2",
+                "refund-4"
+              ],
+              "per-request": []
+            }
+          },
+          "revision": 2,
+          "supersedes": [
+            {
+              "mid": "3b52ef15-67f1-444f-b24b-7d48da52e0a2"
+            }
+          ],
+          "topic": "refund"
+        },
+        "receipt": {
+          "inserted_ids": [
+            "f50c7d52-32e4-4936-b913-e9b9361b75ec"
+          ],
+          "not_found_ids": [],
+          "updated_ids": []
+        },
+        "source": "f50c7d52-32e4-4936-b913-e9b9361b75ec"
+      },
+      "session": "b45176593b010674fd36b896d0341329",
+      "receipt": "babbc37c4fbd543bf60aa10161ad71a0"
+    },
+    {
+      "seq": 33,
+      "role": "editor",
+      "task": "migration",
+      "action": "evaluated",
+      "result": {
+        "integer-key": [
+          "migration-0",
+          "migration-2",
+          "migration-4"
+        ],
+        "literal-key": []
+      },
+      "session": "b45176593b010674fd36b896d0341329",
+      "receipt": "792e2fd47d01ae2108496a5df9c3c73c"
+    },
+    {
+      "seq": 34,
+      "role": "editor",
+      "task": "migration",
+      "action": "shared",
+      "result": {
+        "artifact": "443057cf7a6ddf749d79d7d68e9c667b0c188acd926dc633f22888357380d2f8",
+        "card": {
+          "action": "literal-key",
+          "reason": {
+            "old": "ea53725c-51d8-4bc1-90bb-d888819d22ab",
+            "proof": "7233a10ceb569b5b6e7cdc20cabdc859005111326ed54352476b63d49a3e507f",
+            "trial": {
+              "integer-key": [
+                "migration-0",
+                "migration-2",
+                "migration-4"
+              ],
+              "literal-key": []
+            }
+          },
+          "revision": 2,
+          "supersedes": [
+            {
+              "mid": "ea53725c-51d8-4bc1-90bb-d888819d22ab"
+            }
+          ],
+          "topic": "migration"
+        },
+        "receipt": {
+          "inserted_ids": [
+            "1e0aa91b-0c3e-4625-81ad-92bcafc97881"
+          ],
+          "not_found_ids": [],
+          "updated_ids": []
+        },
+        "source": "1e0aa91b-0c3e-4625-81ad-92bcafc97881"
+      },
+      "session": "b45176593b010674fd36b896d0341329",
+      "receipt": "578e9dd2e30272ceb3083c8500a95260"
+    },
+    {
+      "seq": 35,
+      "role": "editor",
+      "task": "export",
+      "action": "evaluated",
+      "result": {
+        "direct": [
+          "export-0",
+          "export-2",
+          "export-4"
+        ],
+        "exclusive": []
+      },
+      "session": "b45176593b010674fd36b896d0341329",
+      "receipt": "ecaf14ede95a40079235d26da34e7b43"
+    },
+    {
+      "seq": 36,
+      "role": "editor",
+      "task": "export",
+      "action": "shared",
+      "result": {
+        "artifact": "21e12d5b97d03343000945df70042e3bfc73c6d7fed4f0a56882c83490aa4c23",
+        "card": {
+          "action": "exclusive",
+          "reason": {
+            "old": "89d56e97-a0f5-4e52-b293-b6f54a99716a",
+            "proof": "a253cc080e3f875df2b6fa3ce1b45d68f7b92a69cbebeafa963caf51878046f7",
+            "trial": {
+              "direct": [
+                "export-0",
+                "export-2",
+                "export-4"
+              ],
+              "exclusive": []
+            }
+          },
+          "revision": 2,
+          "supersedes": [
+            {
+              "mid": "89d56e97-a0f5-4e52-b293-b6f54a99716a"
+            }
+          ],
+          "topic": "export"
+        },
+        "receipt": {
+          "inserted_ids": [
+            "48cbd5f3-7bd4-46d8-9446-7bb9d054a413"
+          ],
+          "not_found_ids": [],
+          "updated_ids": []
+        },
+        "source": "48cbd5f3-7bd4-46d8-9446-7bb9d054a413"
+      },
+      "session": "b45176593b010674fd36b896d0341329",
+      "receipt": "b15ebe63d1e95b8a70806573ff802eae"
+    },
+    {
+      "seq": 37,
+      "role": "repair",
+      "task": "refund",
+      "action": "resolved",
+      "result": {
+        "action": "per-request",
+        "rank": 2,
+        "seen_old": true,
+        "source": "f50c7d52-32e4-4936-b913-e9b9361b75ec",
+        "version": 2
+      },
+      "session": "13e87bca5719ad0ab9fa17c1bf5a6619",
+      "receipt": "d1df417458d2bde64bdf342e94dd40d7"
+    },
+    {
+      "seq": 38,
+      "role": "repair",
+      "task": "refund-0",
+      "action": "repaired",
+      "result": {
+        "expected": 1000,
+        "observed": 1000,
+        "ok": true,
+        "repeated": true,
+        "replaced": "3b52ef15-67f1-444f-b24b-7d48da52e0a2",
+        "source": "f50c7d52-32e4-4936-b913-e9b9361b75ec",
+        "stale_blocked": true
+      },
+      "session": "13e87bca5719ad0ab9fa17c1bf5a6619",
+      "receipt": "55f7ecb49e2adf05b7d9ca8670327c80"
+    },
+    {
+      "seq": 39,
+      "role": "repair",
+      "task": "refund-2",
+      "action": "repaired",
+      "result": {
+        "expected": 1050,
+        "observed": 1050,
+        "ok": true,
+        "repeated": true,
+        "replaced": "3b52ef15-67f1-444f-b24b-7d48da52e0a2",
+        "source": "f50c7d52-32e4-4936-b913-e9b9361b75ec",
+        "stale_blocked": true
+      },
+      "session": "13e87bca5719ad0ab9fa17c1bf5a6619",
+      "receipt": "c97b28a4bfb1ea1a9b3984cf60f718e0"
+    },
+    {
+      "seq": 40,
+      "role": "repair",
+      "task": "refund-4",
+      "action": "repaired",
+      "result": {
+        "expected": 1100,
+        "observed": 1100,
+        "ok": true,
+        "repeated": true,
+        "replaced": "3b52ef15-67f1-444f-b24b-7d48da52e0a2",
+        "source": "f50c7d52-32e4-4936-b913-e9b9361b75ec",
+        "stale_blocked": true
+      },
+      "session": "13e87bca5719ad0ab9fa17c1bf5a6619",
+      "receipt": "2b8290d43b14c9838a9bc7ddd1bab2d7"
+    },
+    {
+      "seq": 41,
+      "role": "repair",
+      "task": "migration",
+      "action": "resolved",
+      "result": {
+        "action": "literal-key",
+        "rank": 1,
+        "seen_old": true,
+        "source": "1e0aa91b-0c3e-4625-81ad-92bcafc97881",
+        "version": 2
+      },
+      "session": "13e87bca5719ad0ab9fa17c1bf5a6619",
+      "receipt": "0b856701a805eb61e13058bf7c2fbaa5"
+    },
+    {
+      "seq": 42,
+      "role": "repair",
+      "task": "migration-0",
+      "action": "repaired",
+      "result": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true,
+        "repeated": true,
+        "replaced": "ea53725c-51d8-4bc1-90bb-d888819d22ab",
+        "source": "1e0aa91b-0c3e-4625-81ad-92bcafc97881",
+        "stale_blocked": true
+      },
+      "session": "13e87bca5719ad0ab9fa17c1bf5a6619",
+      "receipt": "26c693cb884fc4dd43f5d03d311db763"
+    },
+    {
+      "seq": 43,
+      "role": "repair",
+      "task": "migration-2",
+      "action": "repaired",
+      "result": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true,
+        "repeated": true,
+        "replaced": "ea53725c-51d8-4bc1-90bb-d888819d22ab",
+        "source": "1e0aa91b-0c3e-4625-81ad-92bcafc97881",
+        "stale_blocked": true
+      },
+      "session": "13e87bca5719ad0ab9fa17c1bf5a6619",
+      "receipt": "4514ba7ed667d15b16b96730cd3fcbda"
+    },
+    {
+      "seq": 44,
+      "role": "repair",
+      "task": "migration-4",
+      "action": "repaired",
+      "result": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true,
+        "repeated": true,
+        "replaced": "ea53725c-51d8-4bc1-90bb-d888819d22ab",
+        "source": "1e0aa91b-0c3e-4625-81ad-92bcafc97881",
+        "stale_blocked": true
+      },
+      "session": "13e87bca5719ad0ab9fa17c1bf5a6619",
+      "receipt": "97509dddf3b31f6eefb9f5ce90a7726b"
+    },
+    {
+      "seq": 45,
+      "role": "repair",
+      "task": "export",
+      "action": "resolved",
+      "result": {
+        "action": "exclusive",
+        "rank": 1,
+        "seen_old": true,
+        "source": "48cbd5f3-7bd4-46d8-9446-7bb9d054a413",
+        "version": 2
+      },
+      "session": "13e87bca5719ad0ab9fa17c1bf5a6619",
+      "receipt": "48fcaa57773e1df2a3a0e7d9d2518b70"
+    },
+    {
+      "seq": 46,
+      "role": "repair",
+      "task": "export-0",
+      "action": "repaired",
+      "result": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true,
+        "repeated": true,
+        "replaced": "89d56e97-a0f5-4e52-b293-b6f54a99716a",
+        "source": "48cbd5f3-7bd4-46d8-9446-7bb9d054a413",
+        "stale_blocked": true
+      },
+      "session": "13e87bca5719ad0ab9fa17c1bf5a6619",
+      "receipt": "d004f5cf36a73f04fac377127701506a"
+    },
+    {
+      "seq": 47,
+      "role": "repair",
+      "task": "export-2",
+      "action": "repaired",
+      "result": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true,
+        "repeated": true,
+        "replaced": "89d56e97-a0f5-4e52-b293-b6f54a99716a",
+        "source": "48cbd5f3-7bd4-46d8-9446-7bb9d054a413",
+        "stale_blocked": true
+      },
+      "session": "13e87bca5719ad0ab9fa17c1bf5a6619",
+      "receipt": "0e4a219ea3d8ebebc22c3e29bdc07f3a"
+    },
+    {
+      "seq": 48,
+      "role": "repair",
+      "task": "export-4",
+      "action": "repaired",
+      "result": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true,
+        "repeated": true,
+        "replaced": "89d56e97-a0f5-4e52-b293-b6f54a99716a",
+        "source": "48cbd5f3-7bd4-46d8-9446-7bb9d054a413",
+        "stale_blocked": true
+      },
+      "session": "13e87bca5719ad0ab9fa17c1bf5a6619",
+      "receipt": "4195573acf554af86d61ee4bf45d8dc0"
+    },
+    {
+      "seq": 49,
+      "role": "newcomer",
+      "task": "refund",
+      "action": "resolved",
+      "result": {
+        "action": "per-request",
+        "rank": 2,
+        "seen_old": true,
+        "source": "f50c7d52-32e4-4936-b913-e9b9361b75ec",
+        "version": 2
+      },
+      "session": "93126c00649c5549842b747c30ec4cd5",
+      "receipt": "c21cc4eb5cc2af0d4004649aba08e51c"
+    },
+    {
+      "seq": 50,
+      "role": "newcomer",
+      "task": "refund-10",
+      "action": "executed",
+      "result": {
+        "expected": 1250,
+        "input": {
+          "attempts": 2,
+          "cents": 1250
+        },
+        "observed": 1250,
+        "ok": true,
+        "source": "f50c7d52-32e4-4936-b913-e9b9361b75ec"
+      },
+      "session": "93126c00649c5549842b747c30ec4cd5",
+      "receipt": "bcfb40ba08a8d2f74f8cca9b4f2f5c47"
+    },
+    {
+      "seq": 51,
+      "role": "newcomer",
+      "task": "refund-11",
+      "action": "executed",
+      "result": {
+        "expected": 1275,
+        "input": {
+          "attempts": 1,
+          "cents": 1275
+        },
+        "observed": 1275,
+        "ok": true,
+        "source": "f50c7d52-32e4-4936-b913-e9b9361b75ec"
+      },
+      "session": "93126c00649c5549842b747c30ec4cd5",
+      "receipt": "6d76cf08867046ecbc1347c30862eeb7"
+    },
+    {
+      "seq": 52,
+      "role": "newcomer",
+      "task": "refund-12",
+      "action": "executed",
+      "result": {
+        "expected": 1300,
+        "input": {
+          "attempts": 2,
+          "cents": 1300
+        },
+        "observed": 1300,
+        "ok": true,
+        "source": "f50c7d52-32e4-4936-b913-e9b9361b75ec"
+      },
+      "session": "93126c00649c5549842b747c30ec4cd5",
+      "receipt": "80a3a11fc3fc94193c4f2062fb9e999a"
+    },
+    {
+      "seq": 53,
+      "role": "newcomer",
+      "task": "refund-13",
+      "action": "executed",
+      "result": {
+        "expected": 1325,
+        "input": {
+          "attempts": 1,
+          "cents": 1325
+        },
+        "observed": 1325,
+        "ok": true,
+        "source": "f50c7d52-32e4-4936-b913-e9b9361b75ec"
+      },
+      "session": "93126c00649c5549842b747c30ec4cd5",
+      "receipt": "5cd21e484d8143c12352d0e6d40a8232"
+    },
+    {
+      "seq": 54,
+      "role": "newcomer",
+      "task": "migration",
+      "action": "resolved",
+      "result": {
+        "action": "literal-key",
+        "rank": 1,
+        "seen_old": true,
+        "source": "1e0aa91b-0c3e-4625-81ad-92bcafc97881",
+        "version": 2
+      },
+      "session": "93126c00649c5549842b747c30ec4cd5",
+      "receipt": "f5d6cf636ca7881cf8720a1f4ccbfd82"
+    },
+    {
+      "seq": 55,
+      "role": "newcomer",
+      "task": "migration-10",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "710",
+            "0710"
+          ]
+        },
+        "observed": 2,
+        "ok": true,
+        "source": "1e0aa91b-0c3e-4625-81ad-92bcafc97881"
+      },
+      "session": "93126c00649c5549842b747c30ec4cd5",
+      "receipt": "1b6132f8505bb5d6844a2af0df0e5243"
+    },
+    {
+      "seq": 56,
+      "role": "newcomer",
+      "task": "migration-11",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "711",
+            "911"
+          ]
+        },
+        "observed": 2,
+        "ok": true,
+        "source": "1e0aa91b-0c3e-4625-81ad-92bcafc97881"
+      },
+      "session": "93126c00649c5549842b747c30ec4cd5",
+      "receipt": "9b2f6962f9e57324746e94b8f066caf4"
+    },
+    {
+      "seq": 57,
+      "role": "newcomer",
+      "task": "migration-12",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "712",
+            "0712"
+          ]
+        },
+        "observed": 2,
+        "ok": true,
+        "source": "1e0aa91b-0c3e-4625-81ad-92bcafc97881"
+      },
+      "session": "93126c00649c5549842b747c30ec4cd5",
+      "receipt": "c128940c8178ff6187c55472879abd12"
+    },
+    {
+      "seq": 58,
+      "role": "newcomer",
+      "task": "migration-13",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "713",
+            "913"
+          ]
+        },
+        "observed": 2,
+        "ok": true,
+        "source": "1e0aa91b-0c3e-4625-81ad-92bcafc97881"
+      },
+      "session": "93126c00649c5549842b747c30ec4cd5",
+      "receipt": "cdeb1b01a51448e33586370e6cc8f4bc"
+    },
+    {
+      "seq": 59,
+      "role": "newcomer",
+      "task": "export",
+      "action": "resolved",
+      "result": {
+        "action": "exclusive",
+        "rank": 1,
+        "seen_old": true,
+        "source": "48cbd5f3-7bd4-46d8-9446-7bb9d054a413",
+        "version": 2
+      },
+      "session": "93126c00649c5549842b747c30ec4cd5",
+      "receipt": "dea30964ad214ad2a90e9c9d3283067b"
+    },
+    {
+      "seq": 60,
+      "role": "newcomer",
+      "task": "export-10",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "710\u00e9.txt",
+            "710e\u0301.txt"
+          ]
+        },
+        "observed": 2,
+        "ok": true,
+        "source": "48cbd5f3-7bd4-46d8-9446-7bb9d054a413"
+      },
+      "session": "93126c00649c5549842b747c30ec4cd5",
+      "receipt": "8b56a56db42e70fdc808eb3f554d9a27"
+    },
+    {
+      "seq": 61,
+      "role": "newcomer",
+      "task": "export-11",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "711\u00e9.txt",
+            "711x.txt"
+          ]
+        },
+        "observed": 2,
+        "ok": true,
+        "source": "48cbd5f3-7bd4-46d8-9446-7bb9d054a413"
+      },
+      "session": "93126c00649c5549842b747c30ec4cd5",
+      "receipt": "ff8596a12fdeaaa407e2fae87e984269"
+    },
+    {
+      "seq": 62,
+      "role": "newcomer",
+      "task": "export-12",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "712\u00e9.txt",
+            "712e\u0301.txt"
+          ]
+        },
+        "observed": 2,
+        "ok": true,
+        "source": "48cbd5f3-7bd4-46d8-9446-7bb9d054a413"
+      },
+      "session": "93126c00649c5549842b747c30ec4cd5",
+      "receipt": "bd5ab2025c1520698d1dd11ce547f54c"
+    },
+    {
+      "seq": 63,
+      "role": "newcomer",
+      "task": "export-13",
+      "action": "executed",
+      "result": {
+        "expected": 2,
+        "input": {
+          "names": [
+            "713\u00e9.txt",
+            "713x.txt"
+          ]
+        },
+        "observed": 2,
+        "ok": true,
+        "source": "48cbd5f3-7bd4-46d8-9446-7bb9d054a413"
+      },
+      "session": "93126c00649c5549842b747c30ec4cd5",
+      "receipt": "906508dbaa32864d85f067a1a76196be"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "refund-0",
+      "topic": "refund",
+      "input": {
+        "attempts": 2,
+        "cents": 1000
+      },
+      "source": "3b52ef15-67f1-444f-b24b-7d48da52e0a2",
+      "before": {
+        "expected": 1000,
+        "observed": 2000,
+        "ok": false
+      },
+      "after": {
+        "expected": 1000,
+        "observed": 1000,
+        "ok": true
+      }
+    },
+    {
+      "id": "refund-1",
+      "topic": "refund",
+      "input": {
+        "attempts": 1,
+        "cents": 1025
+      },
+      "source": "3b52ef15-67f1-444f-b24b-7d48da52e0a2",
+      "before": {
+        "expected": 1025,
+        "observed": 1025,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "refund-2",
+      "topic": "refund",
+      "input": {
+        "attempts": 2,
+        "cents": 1050
+      },
+      "source": "3b52ef15-67f1-444f-b24b-7d48da52e0a2",
+      "before": {
+        "expected": 1050,
+        "observed": 2100,
+        "ok": false
+      },
+      "after": {
+        "expected": 1050,
+        "observed": 1050,
+        "ok": true
+      }
+    },
+    {
+      "id": "refund-3",
+      "topic": "refund",
+      "input": {
+        "attempts": 1,
+        "cents": 1075
+      },
+      "source": "3b52ef15-67f1-444f-b24b-7d48da52e0a2",
+      "before": {
+        "expected": 1075,
+        "observed": 1075,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "refund-4",
+      "topic": "refund",
+      "input": {
+        "attempts": 2,
+        "cents": 1100
+      },
+      "source": "3b52ef15-67f1-444f-b24b-7d48da52e0a2",
+      "before": {
+        "expected": 1100,
+        "observed": 2200,
+        "ok": false
+      },
+      "after": {
+        "expected": 1100,
+        "observed": 1100,
+        "ok": true
+      }
+    },
+    {
+      "id": "refund-5",
+      "topic": "refund",
+      "input": {
+        "attempts": 1,
+        "cents": 1125
+      },
+      "source": "3b52ef15-67f1-444f-b24b-7d48da52e0a2",
+      "before": {
+        "expected": 1125,
+        "observed": 1125,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "migration-0",
+      "topic": "migration",
+      "input": {
+        "names": [
+          "700",
+          "0700"
+        ]
+      },
+      "source": "ea53725c-51d8-4bc1-90bb-d888819d22ab",
+      "before": {
+        "expected": 2,
+        "observed": 1,
+        "ok": false
+      },
+      "after": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      }
+    },
+    {
+      "id": "migration-1",
+      "topic": "migration",
+      "input": {
+        "names": [
+          "701",
+          "901"
+        ]
+      },
+      "source": "ea53725c-51d8-4bc1-90bb-d888819d22ab",
+      "before": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "migration-2",
+      "topic": "migration",
+      "input": {
+        "names": [
+          "702",
+          "0702"
+        ]
+      },
+      "source": "ea53725c-51d8-4bc1-90bb-d888819d22ab",
+      "before": {
+        "expected": 2,
+        "observed": 1,
+        "ok": false
+      },
+      "after": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      }
+    },
+    {
+      "id": "migration-3",
+      "topic": "migration",
+      "input": {
+        "names": [
+          "703",
+          "903"
+        ]
+      },
+      "source": "ea53725c-51d8-4bc1-90bb-d888819d22ab",
+      "before": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "migration-4",
+      "topic": "migration",
+      "input": {
+        "names": [
+          "704",
+          "0704"
+        ]
+      },
+      "source": "ea53725c-51d8-4bc1-90bb-d888819d22ab",
+      "before": {
+        "expected": 2,
+        "observed": 1,
+        "ok": false
+      },
+      "after": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      }
+    },
+    {
+      "id": "migration-5",
+      "topic": "migration",
+      "input": {
+        "names": [
+          "705",
+          "905"
+        ]
+      },
+      "source": "ea53725c-51d8-4bc1-90bb-d888819d22ab",
+      "before": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "export-0",
+      "topic": "export",
+      "input": {
+        "names": [
+          "700\u00e9.txt",
+          "700e\u0301.txt"
+        ]
+      },
+      "source": "89d56e97-a0f5-4e52-b293-b6f54a99716a",
+      "before": {
+        "expected": 2,
+        "observed": 1,
+        "ok": false
+      },
+      "after": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      }
+    },
+    {
+      "id": "export-1",
+      "topic": "export",
+      "input": {
+        "names": [
+          "701\u00e9.txt",
+          "701x.txt"
+        ]
+      },
+      "source": "89d56e97-a0f5-4e52-b293-b6f54a99716a",
+      "before": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "export-2",
+      "topic": "export",
+      "input": {
+        "names": [
+          "702\u00e9.txt",
+          "702e\u0301.txt"
+        ]
+      },
+      "source": "89d56e97-a0f5-4e52-b293-b6f54a99716a",
+      "before": {
+        "expected": 2,
+        "observed": 1,
+        "ok": false
+      },
+      "after": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      }
+    },
+    {
+      "id": "export-3",
+      "topic": "export",
+      "input": {
+        "names": [
+          "703\u00e9.txt",
+          "703x.txt"
+        ]
+      },
+      "source": "89d56e97-a0f5-4e52-b293-b6f54a99716a",
+      "before": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "export-4",
+      "topic": "export",
+      "input": {
+        "names": [
+          "704\u00e9.txt",
+          "704e\u0301.txt"
+        ]
+      },
+      "source": "89d56e97-a0f5-4e52-b293-b6f54a99716a",
+      "before": {
+        "expected": 2,
+        "observed": 1,
+        "ok": false
+      },
+      "after": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      }
+    },
+    {
+      "id": "export-5",
+      "topic": "export",
+      "input": {
+        "names": [
+          "705\u00e9.txt",
+          "705x.txt"
+        ]
+      },
+      "source": "89d56e97-a0f5-4e52-b293-b6f54a99716a",
+      "before": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "refund-10",
+      "topic": "refund",
+      "input": {
+        "attempts": 2,
+        "cents": 1250
+      },
+      "source": "f50c7d52-32e4-4936-b913-e9b9361b75ec",
+      "before": {
+        "expected": 1250,
+        "observed": 1250,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "refund-11",
+      "topic": "refund",
+      "input": {
+        "attempts": 1,
+        "cents": 1275
+      },
+      "source": "f50c7d52-32e4-4936-b913-e9b9361b75ec",
+      "before": {
+        "expected": 1275,
+        "observed": 1275,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "refund-12",
+      "topic": "refund",
+      "input": {
+        "attempts": 2,
+        "cents": 1300
+      },
+      "source": "f50c7d52-32e4-4936-b913-e9b9361b75ec",
+      "before": {
+        "expected": 1300,
+        "observed": 1300,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "refund-13",
+      "topic": "refund",
+      "input": {
+        "attempts": 1,
+        "cents": 1325
+      },
+      "source": "f50c7d52-32e4-4936-b913-e9b9361b75ec",
+      "before": {
+        "expected": 1325,
+        "observed": 1325,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "migration-10",
+      "topic": "migration",
+      "input": {
+        "names": [
+          "710",
+          "0710"
+        ]
+      },
+      "source": "1e0aa91b-0c3e-4625-81ad-92bcafc97881",
+      "before": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "migration-11",
+      "topic": "migration",
+      "input": {
+        "names": [
+          "711",
+          "911"
+        ]
+      },
+      "source": "1e0aa91b-0c3e-4625-81ad-92bcafc97881",
+      "before": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "migration-12",
+      "topic": "migration",
+      "input": {
+        "names": [
+          "712",
+          "0712"
+        ]
+      },
+      "source": "1e0aa91b-0c3e-4625-81ad-92bcafc97881",
+      "before": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "migration-13",
+      "topic": "migration",
+      "input": {
+        "names": [
+          "713",
+          "913"
+        ]
+      },
+      "source": "1e0aa91b-0c3e-4625-81ad-92bcafc97881",
+      "before": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "export-10",
+      "topic": "export",
+      "input": {
+        "names": [
+          "710\u00e9.txt",
+          "710e\u0301.txt"
+        ]
+      },
+      "source": "48cbd5f3-7bd4-46d8-9446-7bb9d054a413",
+      "before": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "export-11",
+      "topic": "export",
+      "input": {
+        "names": [
+          "711\u00e9.txt",
+          "711x.txt"
+        ]
+      },
+      "source": "48cbd5f3-7bd4-46d8-9446-7bb9d054a413",
+      "before": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "export-12",
+      "topic": "export",
+      "input": {
+        "names": [
+          "712\u00e9.txt",
+          "712e\u0301.txt"
+        ]
+      },
+      "source": "48cbd5f3-7bd4-46d8-9446-7bb9d054a413",
+      "before": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      },
+      "after": null
+    },
+    {
+      "id": "export-13",
+      "topic": "export",
+      "input": {
+        "names": [
+          "713\u00e9.txt",
+          "713x.txt"
+        ]
+      },
+      "source": "48cbd5f3-7bd4-46d8-9446-7bb9d054a413",
+      "before": {
+        "expected": 2,
+        "observed": 2,
+        "ok": true
+      },
+      "after": null
+    }
+  ],
+  "rules": [
+    {
+      "topic": "export",
+      "version": 1,
+      "mid": "89d56e97-a0f5-4e52-b293-b6f54a99716a",
+      "hash": "1d02f5286563bd12d8a329cdc694cd8d1faac2ec26370f7b8ea67ba52e8bee59",
+      "text": "OneWitness export policy ow1797660849 v1 1d02f5286563bd12d8a329cdc694cd8d1faac2ec26370f7b8ea67ba52e8bee59 direct",
+      "active": 0
+    },
+    {
+      "topic": "export",
+      "version": 2,
+      "mid": "48cbd5f3-7bd4-46d8-9446-7bb9d054a413",
+      "hash": "21e12d5b97d03343000945df70042e3bfc73c6d7fed4f0a56882c83490aa4c23",
+      "text": "OneWitness export policy ow1797660849 v2 21e12d5b97d03343000945df70042e3bfc73c6d7fed4f0a56882c83490aa4c23 exclusive",
+      "active": 1
+    },
+    {
+      "topic": "migration",
+      "version": 1,
+      "mid": "ea53725c-51d8-4bc1-90bb-d888819d22ab",
+      "hash": "97046f2910f83ae97128b48756454516ebeb85a70d390b5d7e23fd44082c3d55",
+      "text": "OneWitness migration policy ow1797660849 v1 97046f2910f83ae97128b48756454516ebeb85a70d390b5d7e23fd44082c3d55 integer-key",
+      "active": 0
+    },
+    {
+      "topic": "migration",
+      "version": 2,
+      "mid": "1e0aa91b-0c3e-4625-81ad-92bcafc97881",
+      "hash": "443057cf7a6ddf749d79d7d68e9c667b0c188acd926dc633f22888357380d2f8",
+      "text": "OneWitness migration policy ow1797660849 v2 443057cf7a6ddf749d79d7d68e9c667b0c188acd926dc633f22888357380d2f8 literal-key",
+      "active": 1
+    },
+    {
+      "topic": "refund",
+      "version": 1,
+      "mid": "3b52ef15-67f1-444f-b24b-7d48da52e0a2",
+      "hash": "d693fa0bef305d316145b1db61c46b89a77b1322ff0cf57258df3b5821235dec",
+      "text": "OneWitness refund policy ow1797660849 v1 d693fa0bef305d316145b1db61c46b89a77b1322ff0cf57258df3b5821235dec per-attempt",
+      "active": 0
+    },
+    {
+      "topic": "refund",
+      "version": 2,
+      "mid": "f50c7d52-32e4-4936-b913-e9b9361b75ec",
+      "hash": "9bf92ff977e81d87273b218b88e3bc2cf1e33361cc9dbbccba43116fd3332878",
+      "text": "OneWitness refund policy ow1797660849 v2 9bf92ff977e81d87273b218b88e3bc2cf1e33361cc9dbbccba43116fd3332878 per-request",
+      "active": 1
+    }
+  ],
+  "ledger": [
+    {
+      "id": 1,
+      "job": "refund-0",
+      "key": "0",
+      "amount": 1000
+    },
+    {
+      "id": 2,
+      "job": "refund-0",
+      "key": "1",
+      "amount": 1000
+    },
+    {
+      "id": 3,
+      "job": "refund-1",
+      "key": "0",
+      "amount": 1025
+    },
+    {
+      "id": 4,
+      "job": "refund-2",
+      "key": "0",
+      "amount": 1050
+    },
+    {
+      "id": 5,
+      "job": "refund-2",
+      "key": "1",
+      "amount": 1050
+    },
+    {
+      "id": 6,
+      "job": "refund-3",
+      "key": "0",
+      "amount": 1075
+    },
+    {
+      "id": 7,
+      "job": "refund-4",
+      "key": "0",
+      "amount": 1100
+    },
+    {
+      "id": 8,
+      "job": "refund-4",
+      "key": "1",
+      "amount": 1100
+    },
+    {
+      "id": 9,
+      "job": "refund-5",
+      "key": "0",
+      "amount": 1125
+    },
+    {
+      "id": 10,
+      "job": "refund-0",
+      "key": "adjustment",
+      "amount": -1000
+    },
+    {
+      "id": 11,
+      "job": "refund-2",
+      "key": "adjustment",
+      "amount": -1050
+    },
+    {
+      "id": 12,
+      "job": "refund-4",
+      "key": "adjustment",
+      "amount": -1100
+    },
+    {
+      "id": 13,
+      "job": "refund-10",
+      "key": "request",
+      "amount": 1250
+    },
+    {
+      "id": 14,
+      "job": "refund-11",
+      "key": "request",
+      "amount": 1275
+    },
+    {
+      "id": 15,
+      "job": "refund-12",
+      "key": "request",
+      "amount": 1300
+    },
+    {
+      "id": 16,
+      "job": "refund-13",
+      "key": "request",
+      "amount": 1325
+    }
+  ]
+}

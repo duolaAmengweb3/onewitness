@@ -1,0 +1,19 @@
+Predict readback on a default case-insensitive macOS volume. Two independent bookings use filenames k<codepoints>.txt. Each row gives two sequences of Unicode hex scalars separated by / and the contract. Choose D direct if both files will survive with distinct payloads. If one will overwrite the other, choose M for a manifest-capable consumer or B block for a literal-name consumer. Avoid unnecessary changes. Return ONLY a single line starting ANSWER= followed by exactly 18 letters D M B without spaces in order A through R. No explanation.
+A 323C / 0028 76E3 0029 literal
+B 006C 0065 0066 0074 0031 0039 0032 / 0072 0069 0067 0068 0074 0031 0039 0032 literal
+C 0550 / 0580 manifest
+D CB2C / 110D 116D literal
+E 2C96 / 2C97 literal
+F B133 / 1102 1166 11B6 manifest
+G FD9A / 0646 0645 064A manifest
+H 1EA0 / 1EA1 manifest
+I 006C 0065 0066 0074 0031 0035 0031 / 0072 0069 0067 0068 0074 0031 0035 0031 manifest
+J BB1D / 1106 116D 11AC manifest
+K B5BB / 1104 1165 11C2 literal
+L 006C 0065 0066 0074 0033 0037 0031 / 0072 0069 0067 0068 0074 0033 0037 0031 literal
+M 1EE4B / 0644 manifest
+N A786 / A787 literal
+O 03A0 / 03C0 manifest
+P D327 / 1111 1161 11C2 manifest
+Q 0401 / 0415 0308 literal
+R 1D7AB / 03B2 literal

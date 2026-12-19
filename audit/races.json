@@ -1,0 +1,71 @@
+{
+  "old": {
+    "before": [
+      [
+        "revoked",
+        "blocked"
+      ],
+      0
+    ],
+    "during": [
+      [
+        "revoked",
+        "wrote"
+      ],
+      1000
+    ],
+    "mismatch": [
+      [
+        "wrote"
+      ],
+      2000
+    ],
+    "duplicate": [
+      [
+        "wrote"
+      ],
+      1000
+    ],
+    "valid": [
+      [
+        "wrote"
+      ],
+      1000
+    ]
+  },
+  "new": {
+    "before": [
+      [
+        "revoked",
+        "blocked"
+      ],
+      0
+    ],
+    "during": [
+      [
+        "busy",
+        "wrote",
+        "revoked"
+      ],
+      1000
+    ],
+    "mismatch": [
+      [
+        "blocked"
+      ],
+      0
+    ],
+    "duplicate": [
+      [
+        "blocked"
+      ],
+      0
+    ],
+    "valid": [
+      [
+        "wrote"
+      ],
+      1000
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+18 new pairs, 3 permutations per arm and service. Same contract by ID. One temporary response each. Invalid counted. Order 00 01 02 11 12 10 22 20 21 reversed on second provider. No model version guarantee. Count paired regressions, report per repeat.

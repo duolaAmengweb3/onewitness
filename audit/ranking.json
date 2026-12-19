@@ -1,0 +1,20 @@
+[
+  {
+    "session": "a09612a4c1d870508c03500639e13275",
+    "receipt": "ec45644a9e3c1da35e4caa423c1aafae",
+    "action": "refund search order (null means other)",
+    "result": "[1, 2, null, null, null, null, null, null, null, null, null, null]"
+  },
+  {
+    "session": "a09612a4c1d870508c03500639e13275",
+    "receipt": "bc4bc54f8058a25effd1a5e113feb52e",
+    "action": "migration search order (null means other)",
+    "result": "[2, 1, null, null, null, null, null, null, null, null, null, null]"
+  },
+  {
+    "session": "a09612a4c1d870508c03500639e13275",
+    "receipt": "15162312f84c8913d47607cec8aa1623",
+    "action": "export search order (null means other)",
+    "result": "[2, 1, null, null, null, null, null, null, null, null, null, null]"
+  }
+]

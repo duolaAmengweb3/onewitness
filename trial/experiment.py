@@ -71,5 +71,5 @@ if __name__=='__main__':
     else:
         results=run()
         if '--record' in sys.argv:Path('results.json').write_text(json.dumps(results,indent=2))
-        else:assert json.load(open('results.json'))==results
+        else:assert json.load(open(SCRIPT.with_name('results.json')))==results
         print({k:sum(r['outcomes'][k]==1000 for r in results) for k in results[0]['outcomes']})

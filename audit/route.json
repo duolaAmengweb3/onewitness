@@ -1,0 +1,354 @@
+{
+  "summary": [
+    {
+      "queries": 24,
+      "top": 1,
+      "stale": 1,
+      "present": 8
+    },
+    {
+      "queries": 24,
+      "top": 12,
+      "stale": 6,
+      "present": 24
+    }
+  ],
+  "pairs": [
+    {
+      "topic": "refund",
+      "question": "How do I avoid crediting a refund twice?",
+      "first": "current",
+      "second": "current",
+      "rank": 1,
+      "retried": false,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "7bb1db881a56741de84baeff0043a256",
+        "action": "Replay d2fb671d65a77ddf1bd62344eb5ecc4e",
+        "result": "{\"source\": \"f50c7d52-32e4-4936-b913-e9b9361b75ec\", \"expected\": 1250, \"observed\": 1250, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "refund",
+      "question": "Refund request retry after a timeout",
+      "first": "other",
+      "second": "current",
+      "rank": 2,
+      "retried": false,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "f1938919e6713557f52a6e5b3bc8c17f",
+        "action": "Replay e4fee7cc39b02bce6c9bccb223c843f3",
+        "result": "{\"source\": \"f50c7d52-32e4-4936-b913-e9b9361b75ec\", \"expected\": 1250, \"observed\": 1250, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "refund",
+      "question": "What should a payment worker do if confirmation never arrives?",
+      "first": "other",
+      "second": "current",
+      "rank": 11,
+      "retried": false,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "8dc1ff836976c1d9bc35220c44318341",
+        "action": "Replay 1a0423d2685871f8759dd949e324ecba",
+        "result": "{\"source\": \"f50c7d52-32e4-4936-b913-e9b9361b75ec\", \"expected\": 1250, \"observed\": 1250, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "refund",
+      "question": "How do I handle duplicate credits?",
+      "first": "other",
+      "second": "current",
+      "rank": 1,
+      "retried": true,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "b359f45da721fc8f2096366edd22fb01",
+        "action": "Replay f484408c33d5a52ffe4fce832bfe7133",
+        "result": "{\"source\": \"f50c7d52-32e4-4936-b913-e9b9361b75ec\", \"expected\": 1250, \"observed\": 1250, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "refund",
+      "question": "Can I use a new key for every attempt?",
+      "first": "retired",
+      "second": "retired",
+      "rank": 7,
+      "retried": true,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "e797c10fc9ce89090c00835625fbf044",
+        "action": "Replay ee85c90fe4052705ac0948107279f46d",
+        "result": "{\"source\": \"f50c7d52-32e4-4936-b913-e9b9361b75ec\", \"expected\": 1250, \"observed\": 1250, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "refund",
+      "question": "Should a retry keep its original identifier?",
+      "first": "other",
+      "second": "retired",
+      "rank": 3,
+      "retried": true,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "32be6ad61a408e4870ca8a77ac995a30",
+        "action": "Replay f29457e8c1f27e7e0b12544edaac7575",
+        "result": "{\"source\": \"f50c7d52-32e4-4936-b913-e9b9361b75ec\", \"expected\": 1250, \"observed\": 1250, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "refund",
+      "question": "Reconcile an uncertain refund",
+      "first": "other",
+      "second": "retired",
+      "rank": 2,
+      "retried": false,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "3a6e2a2117093dd4ea374a1110f953c9",
+        "action": "Replay 7a6f15ce95a7c192b001c75ab6dbd8da",
+        "result": "{\"source\": \"f50c7d52-32e4-4936-b913-e9b9361b75ec\", \"expected\": 1250, \"observed\": 1250, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "refund",
+      "question": "How do we recover a failed reimbursement?",
+      "first": "other",
+      "second": "other",
+      "rank": 6,
+      "retried": false,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "c71e8140f91e27b2201a128c1629b1b8",
+        "action": "Replay 6c33a5826881006864321047a17eefbc",
+        "result": "{\"source\": \"f50c7d52-32e4-4936-b913-e9b9361b75ec\", \"expected\": 1250, \"observed\": 1250, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "migration",
+      "question": "Keep customer codes intact during import",
+      "first": "other",
+      "second": "other",
+      "rank": 5,
+      "retried": true,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "8fbdd1d0fe9ba9b20ca6fb7e01bc5e18",
+        "action": "Replay 65cc2ba2bab719c61c678e2efdc75645",
+        "result": "{\"source\": \"1e0aa91b-0c3e-4625-81ad-92bcafc97881\", \"expected\": 2, \"observed\": 2, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "migration",
+      "question": "Two rows differ only in leading zeros",
+      "first": "other",
+      "second": "retired",
+      "rank": 4,
+      "retried": true,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "0211a9e8f854744c68d1c0d5f180ddad",
+        "action": "Replay 6bb41a2b71a78f9f13206fab56824a6f",
+        "result": "{\"source\": \"1e0aa91b-0c3e-4625-81ad-92bcafc97881\", \"expected\": 2, \"observed\": 2, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "migration",
+      "question": "May I convert numeric identifiers to integers?",
+      "first": "other",
+      "second": "other",
+      "rank": 4,
+      "retried": true,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "8ff0b35c2fd7a89182d7b1d823f94599",
+        "action": "Replay fedff0fe699bccac528ebd9e38c57d4e",
+        "result": "{\"source\": \"1e0aa91b-0c3e-4625-81ad-92bcafc97881\", \"expected\": 2, \"observed\": 2, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "migration",
+      "question": "How should customer records be migrated?",
+      "first": "other",
+      "second": "other",
+      "rank": 6,
+      "retried": false,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "97a72900899f29fa25611b510f6bdb25",
+        "action": "Replay ee453dc838386d1658feb154581491f2",
+        "result": "{\"source\": \"1e0aa91b-0c3e-4625-81ad-92bcafc97881\", \"expected\": 2, \"observed\": 2, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "migration",
+      "question": "Avoid merging distinct customers",
+      "first": "other",
+      "second": "current",
+      "rank": 1,
+      "retried": true,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "0f932d38fc21c652de80ad75c859b07c",
+        "action": "Replay 32a40e7d5b31306853e17b70a348ceff",
+        "result": "{\"source\": \"1e0aa91b-0c3e-4625-81ad-92bcafc97881\", \"expected\": 2, \"observed\": 2, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "migration",
+      "question": "Preserve the spelling of numeric codes",
+      "first": "other",
+      "second": "current",
+      "rank": 1,
+      "retried": true,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "dd6368009cfbf08bbe9f71746bfece19",
+        "action": "Replay cdfeb6796187063fb91ca0e91b8f1912",
+        "result": "{\"source\": \"1e0aa91b-0c3e-4625-81ad-92bcafc97881\", \"expected\": 2, \"observed\": 2, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "migration",
+      "question": "Which key belongs in a data migration?",
+      "first": "other",
+      "second": "current",
+      "rank": 6,
+      "retried": false,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "01ef37ae10adca68f07b4b876774cab1",
+        "action": "Replay 56363e490a361fc18f9529e8ec6ae781",
+        "result": "{\"source\": \"1e0aa91b-0c3e-4625-81ad-92bcafc97881\", \"expected\": 2, \"observed\": 2, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "migration",
+      "question": "Restore a dropped row after import",
+      "first": "other",
+      "second": "other",
+      "rank": 7,
+      "retried": true,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "5c3ada948d263476be26d6dd18a8f1a2",
+        "action": "Replay 4e4e212508901e89625785f8e2e837a3",
+        "result": "{\"source\": \"1e0aa91b-0c3e-4625-81ad-92bcafc97881\", \"expected\": 2, \"observed\": 2, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "export",
+      "question": "Preserve two names when exporting files",
+      "first": "other",
+      "second": "current",
+      "rank": 4,
+      "retried": false,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "bc527c61e2c9e538363f141011d7f7ea",
+        "action": "Replay 4c10e717ac0cd0e98b3d1590b9587910",
+        "result": "{\"source\": \"48cbd5f3-7bd4-46d8-9446-7bb9d054a413\", \"expected\": 2, \"observed\": 2, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "export",
+      "question": "How should a booking archive handle two similar names?",
+      "first": "other",
+      "second": "other",
+      "rank": 4,
+      "retried": true,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "03d286214b3de26dd4c85ffd2cbccdfa",
+        "action": "Replay c1c18a57816447cc73cd5bbafd6a8e11",
+        "result": "{\"source\": \"48cbd5f3-7bd4-46d8-9446-7bb9d054a413\", \"expected\": 2, \"observed\": 2, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "export",
+      "question": "What if a file already exists?",
+      "first": "other",
+      "second": "current",
+      "rank": 1,
+      "retried": true,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "06c23da0b6f1f9f2444e6228374d5a7c",
+        "action": "Replay d548fb906e6c05402d17a77dd6b513eb",
+        "result": "{\"source\": \"48cbd5f3-7bd4-46d8-9446-7bb9d054a413\", \"expected\": 2, \"observed\": 2, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "export",
+      "question": "Should we write directly to the destination?",
+      "first": "other",
+      "second": "retired",
+      "rank": 3,
+      "retried": true,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "9c9a6eb3fe55c49ba36e8d366ed32ccc",
+        "action": "Replay 8af19f69449144061499736fdf456da0",
+        "result": "{\"source\": \"48cbd5f3-7bd4-46d8-9446-7bb9d054a413\", \"expected\": 2, \"observed\": 2, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "export",
+      "question": "Keep the original payloads in an export",
+      "first": "other",
+      "second": "current",
+      "rank": 1,
+      "retried": true,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "6a46a259bc54059d160110c6a3eed519",
+        "action": "Replay b1c6e1e2a8de03ff067d5d81943f44fd",
+        "result": "{\"source\": \"48cbd5f3-7bd4-46d8-9446-7bb9d054a413\", \"expected\": 2, \"observed\": 2, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "export",
+      "question": "How do we verify a manifest?",
+      "first": "other",
+      "second": "retired",
+      "rank": 2,
+      "retried": true,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "86f403335f6cb3f53cb233a89aa6d013",
+        "action": "Replay 457ac7241bba98713573fc4505036fef",
+        "result": "{\"source\": \"48cbd5f3-7bd4-46d8-9446-7bb9d054a413\", \"expected\": 2, \"observed\": 2, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "export",
+      "question": "Prevent normalization from overwriting data",
+      "first": "other",
+      "second": "current",
+      "rank": 1,
+      "retried": true,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "8276cd0d764131317f65b85af93afd11",
+        "action": "Replay f2446718081f900a440123ee5874ba46",
+        "result": "{\"source\": \"48cbd5f3-7bd4-46d8-9446-7bb9d054a413\", \"expected\": 2, \"observed\": 2, \"ok\": true}"
+      }
+    },
+    {
+      "topic": "export",
+      "question": "Write both documents reliably",
+      "first": "other",
+      "second": "current",
+      "rank": 1,
+      "retried": true,
+      "trace": {
+        "session": "6181e714551f769da871c716f922c2db",
+        "receipt": "9554e3523c852e5b9cc35b9d7f8fa52c",
+        "action": "Replay 425fb761957d482746a1fb063ff5f450",
+        "result": "{\"source\": \"48cbd5f3-7bd4-46d8-9446-7bb9d054a413\", \"expected\": 2, \"observed\": 2, \"ok\": true}"
+      }
+    }
+  ]
+}

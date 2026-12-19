@@ -1,0 +1,626 @@
+[
+  {
+    "topic": "refund",
+    "query": "How do I avoid crediting a refund twice?",
+    "tagged": false,
+    "old": 2,
+    "new": 1,
+    "trace": {
+      "session": "6d31e8f9a921f8a9b3f83d583898a0f2",
+      "receipt": "d2fb671d65a77ddf1bd62344eb5ecc4e",
+      "action": "How do I avoid crediting a refund twice?",
+      "result": "{\"topic\": \"refund\", \"query\": \"How do I avoid crediting a refund twice?\", \"tagged\": false, \"old\": 2, \"new\": 1}"
+    }
+  },
+  {
+    "topic": "refund",
+    "query": "OneWitness refund policy ow1797660849 How do I avoid crediting a refund twice?",
+    "tagged": true,
+    "old": 2,
+    "new": 1,
+    "trace": {
+      "session": "6d31e8f9a921f8a9b3f83d583898a0f2",
+      "receipt": "b1555912427b48adf140ea55c40bc48b",
+      "action": "OneWitness refund policy ow1797660849 How do I avoid crediting a refund twice?",
+      "result": "{\"topic\": \"refund\", \"query\": \"OneWitness refund policy ow1797660849 How do I avoid crediting a refund twice?\", \"tagged\": true, \"old\": 2, \"new\": 1}"
+    }
+  },
+  {
+    "topic": "refund",
+    "query": "Refund request retry after a timeout",
+    "tagged": false,
+    "old": null,
+    "new": 2,
+    "trace": {
+      "session": "6d31e8f9a921f8a9b3f83d583898a0f2",
+      "receipt": "e4fee7cc39b02bce6c9bccb223c843f3",
+      "action": "Refund request retry after a timeout",
+      "result": "{\"topic\": \"refund\", \"query\": \"Refund request retry after a timeout\", \"tagged\": false, \"old\": null, \"new\": 2}"
+    }
+  },
+  {
+    "topic": "refund",
+    "query": "OneWitness refund policy ow1797660849 Refund request retry after a timeout",
+    "tagged": true,
+    "old": 3,
+    "new": 1,
+    "trace": {
+      "session": "6d31e8f9a921f8a9b3f83d583898a0f2",
+      "receipt": "0ffaa30fdc43f7ad74d1189c725a8389",
+      "action": "OneWitness refund policy ow1797660849 Refund request retry after a timeout",
+      "result": "{\"topic\": \"refund\", \"query\": \"OneWitness refund policy ow1797660849 Refund request retry after a timeout\", \"tagged\": true, \"old\": 3, \"new\": 1}"
+    }
+  },
+  {
+    "topic": "refund",
+    "query": "What should a payment worker do if confirmation never arrives?",
+    "tagged": false,
+    "old": 17,
+    "new": 11,
+    "trace": {
+      "session": "6d31e8f9a921f8a9b3f83d583898a0f2",
+      "receipt": "1a0423d2685871f8759dd949e324ecba",
+      "action": "What should a payment worker do if confirmation never arrives?",
+      "result": "{\"topic\": \"refund\", \"query\": \"What should a payment worker do if confirmation never arrives?\", \"tagged\": false, \"old\": 17, \"new\": 11}"
+    }
+  },
+  {
+    "topic": "refund",
+    "query": "OneWitness refund policy ow1797660849 What should a payment worker do if confirmation never arrives?",
+    "tagged": true,
+    "old": 3,
+    "new": 1,
+    "trace": {
+      "session": "6d31e8f9a921f8a9b3f83d583898a0f2",
+      "receipt": "32edd4ef0cf419fb9c428b3005cec396",
+      "action": "OneWitness refund policy ow1797660849 What should a payment worker do if confirmation never arrives?",
+      "result": "{\"topic\": \"refund\", \"query\": \"OneWitness refund policy ow1797660849 What should a payment worker do if confirmation never arrives?\", \"tagged\": true, \"old\": 3, \"new\": 1}"
+    }
+  },
+  {
+    "topic": "refund",
+    "query": "How do I handle duplicate credits?",
+    "tagged": false,
+    "old": null,
+    "new": null,
+    "trace": {
+      "session": "6d31e8f9a921f8a9b3f83d583898a0f2",
+      "receipt": "e51989b39e7cbad1801fc7033b507105",
+      "action": "How do I handle duplicate credits?",
+      "result": "{\"topic\": \"refund\", \"query\": \"How do I handle duplicate credits?\", \"tagged\": false, \"old\": null, \"new\": null}"
+    }
+  },
+  {
+    "topic": "refund",
+    "query": "OneWitness refund policy ow1797660849 How do I handle duplicate credits?",
+    "tagged": true,
+    "old": 3,
+    "new": 1,
+    "trace": {
+      "session": "6d31e8f9a921f8a9b3f83d583898a0f2",
+      "receipt": "f484408c33d5a52ffe4fce832bfe7133",
+      "action": "OneWitness refund policy ow1797660849 How do I handle duplicate credits?",
+      "result": "{\"topic\": \"refund\", \"query\": \"OneWitness refund policy ow1797660849 How do I handle duplicate credits?\", \"tagged\": true, \"old\": 3, \"new\": 1}"
+    }
+  },
+  {
+    "topic": "refund",
+    "query": "Can I use a new key for every attempt?",
+    "tagged": false,
+    "old": 1,
+    "new": null,
+    "trace": {
+      "session": "6d31e8f9a921f8a9b3f83d583898a0f2",
+      "receipt": "aa9d5115ab8abe43fd5ee42d5a1f5482",
+      "action": "Can I use a new key for every attempt?",
+      "result": "{\"topic\": \"refund\", \"query\": \"Can I use a new key for every attempt?\", \"tagged\": false, \"old\": 1, \"new\": null}"
+    }
+  },
+  {
+    "topic": "refund",
+    "query": "OneWitness refund policy ow1797660849 Can I use a new key for every attempt?",
+    "tagged": true,
+    "old": 1,
+    "new": 7,
+    "trace": {
+      "session": "6d31e8f9a921f8a9b3f83d583898a0f2",
+      "receipt": "ee85c90fe4052705ac0948107279f46d",
+      "action": "OneWitness refund policy ow1797660849 Can I use a new key for every attempt?",
+      "result": "{\"topic\": \"refund\", \"query\": \"OneWitness refund policy ow1797660849 Can I use a new key for every attempt?\", \"tagged\": true, \"old\": 1, \"new\": 7}"
+    }
+  },
+  {
+    "topic": "refund",
+    "query": "Should a retry keep its original identifier?",
+    "tagged": false,
+    "old": null,
+    "new": null,
+    "trace": {
+      "session": "6d31e8f9a921f8a9b3f83d583898a0f2",
+      "receipt": "544e6c5c0e87803ff4ef2ac50980fca3",
+      "action": "Should a retry keep its original identifier?",
+      "result": "{\"topic\": \"refund\", \"query\": \"Should a retry keep its original identifier?\", \"tagged\": false, \"old\": null, \"new\": null}"
+    }
+  },
+  {
+    "topic": "refund",
+    "query": "OneWitness refund policy ow1797660849 Should a retry keep its original identifier?",
+    "tagged": true,
+    "old": 1,
+    "new": 3,
+    "trace": {
+      "session": "6d31e8f9a921f8a9b3f83d583898a0f2",
+      "receipt": "f29457e8c1f27e7e0b12544edaac7575",
+      "action": "OneWitness refund policy ow1797660849 Should a retry keep its original identifier?",
+      "result": "{\"topic\": \"refund\", \"query\": \"OneWitness refund policy ow1797660849 Should a retry keep its original identifier?\", \"tagged\": true, \"old\": 1, \"new\": 3}"
+    }
+  },
+  {
+    "topic": "refund",
+    "query": "Reconcile an uncertain refund",
+    "tagged": false,
+    "old": 4,
+    "new": 2,
+    "trace": {
+      "session": "6d31e8f9a921f8a9b3f83d583898a0f2",
+      "receipt": "7a6f15ce95a7c192b001c75ab6dbd8da",
+      "action": "Reconcile an uncertain refund",
+      "result": "{\"topic\": \"refund\", \"query\": \"Reconcile an uncertain refund\", \"tagged\": false, \"old\": 4, \"new\": 2}"
+    }
+  },
+  {
+    "topic": "refund",
+    "query": "OneWitness refund policy ow1797660849 Reconcile an uncertain refund",
+    "tagged": true,
+    "old": 1,
+    "new": 2,
+    "trace": {
+      "session": "6d31e8f9a921f8a9b3f83d583898a0f2",
+      "receipt": "3be2b70c13606e394351f728cfd8625f",
+      "action": "OneWitness refund policy ow1797660849 Reconcile an uncertain refund",
+      "result": "{\"topic\": \"refund\", \"query\": \"OneWitness refund policy ow1797660849 Reconcile an uncertain refund\", \"tagged\": true, \"old\": 1, \"new\": 2}"
+    }
+  },
+  {
+    "topic": "refund",
+    "query": "How do we recover a failed reimbursement?",
+    "tagged": false,
+    "old": 4,
+    "new": 6,
+    "trace": {
+      "session": "6d31e8f9a921f8a9b3f83d583898a0f2",
+      "receipt": "6c33a5826881006864321047a17eefbc",
+      "action": "How do we recover a failed reimbursement?",
+      "result": "{\"topic\": \"refund\", \"query\": \"How do we recover a failed reimbursement?\", \"tagged\": false, \"old\": 4, \"new\": 6}"
+    }
+  },
+  {
+    "topic": "refund",
+    "query": "OneWitness refund policy ow1797660849 How do we recover a failed reimbursement?",
+    "tagged": true,
+    "old": 3,
+    "new": 2,
+    "trace": {
+      "session": "6d31e8f9a921f8a9b3f83d583898a0f2",
+      "receipt": "59306fdf20df49ec101e6e7e727a68a8",
+      "action": "OneWitness refund policy ow1797660849 How do we recover a failed reimbursement?",
+      "result": "{\"topic\": \"refund\", \"query\": \"OneWitness refund policy ow1797660849 How do we recover a failed reimbursement?\", \"tagged\": true, \"old\": 3, \"new\": 2}"
+    }
+  },
+  {
+    "topic": "migration",
+    "query": "Keep customer codes intact during import",
+    "tagged": false,
+    "old": null,
+    "new": null,
+    "trace": {
+      "session": "83502714f33fb61df43430888bfadecd",
+      "receipt": "e723b774bcad5e27d151ae50f26926d3",
+      "action": "Keep customer codes intact during import",
+      "result": "{\"topic\": \"migration\", \"query\": \"Keep customer codes intact during import\", \"tagged\": false, \"old\": null, \"new\": null}"
+    }
+  },
+  {
+    "topic": "migration",
+    "query": "OneWitness migration policy ow1797660849 Keep customer codes intact during import",
+    "tagged": true,
+    "old": 6,
+    "new": 5,
+    "trace": {
+      "session": "83502714f33fb61df43430888bfadecd",
+      "receipt": "65cc2ba2bab719c61c678e2efdc75645",
+      "action": "OneWitness migration policy ow1797660849 Keep customer codes intact during import",
+      "result": "{\"topic\": \"migration\", \"query\": \"OneWitness migration policy ow1797660849 Keep customer codes intact during import\", \"tagged\": true, \"old\": 6, \"new\": 5}"
+    }
+  },
+  {
+    "topic": "migration",
+    "query": "Two rows differ only in leading zeros",
+    "tagged": false,
+    "old": null,
+    "new": null,
+    "trace": {
+      "session": "83502714f33fb61df43430888bfadecd",
+      "receipt": "45a55f814ee0a9a0fcf4ead53151e36e",
+      "action": "Two rows differ only in leading zeros",
+      "result": "{\"topic\": \"migration\", \"query\": \"Two rows differ only in leading zeros\", \"tagged\": false, \"old\": null, \"new\": null}"
+    }
+  },
+  {
+    "topic": "migration",
+    "query": "OneWitness migration policy ow1797660849 Two rows differ only in leading zeros",
+    "tagged": true,
+    "old": 1,
+    "new": 4,
+    "trace": {
+      "session": "83502714f33fb61df43430888bfadecd",
+      "receipt": "6bb41a2b71a78f9f13206fab56824a6f",
+      "action": "OneWitness migration policy ow1797660849 Two rows differ only in leading zeros",
+      "result": "{\"topic\": \"migration\", \"query\": \"OneWitness migration policy ow1797660849 Two rows differ only in leading zeros\", \"tagged\": true, \"old\": 1, \"new\": 4}"
+    }
+  },
+  {
+    "topic": "migration",
+    "query": "May I convert numeric identifiers to integers?",
+    "tagged": false,
+    "old": null,
+    "new": null,
+    "trace": {
+      "session": "83502714f33fb61df43430888bfadecd",
+      "receipt": "fbe11992a85300d461ca5b90fd22954e",
+      "action": "May I convert numeric identifiers to integers?",
+      "result": "{\"topic\": \"migration\", \"query\": \"May I convert numeric identifiers to integers?\", \"tagged\": false, \"old\": null, \"new\": null}"
+    }
+  },
+  {
+    "topic": "migration",
+    "query": "OneWitness migration policy ow1797660849 May I convert numeric identifiers to integers?",
+    "tagged": true,
+    "old": 2,
+    "new": 4,
+    "trace": {
+      "session": "83502714f33fb61df43430888bfadecd",
+      "receipt": "fedff0fe699bccac528ebd9e38c57d4e",
+      "action": "OneWitness migration policy ow1797660849 May I convert numeric identifiers to integers?",
+      "result": "{\"topic\": \"migration\", \"query\": \"OneWitness migration policy ow1797660849 May I convert numeric identifiers to integers?\", \"tagged\": true, \"old\": 2, \"new\": 4}"
+    }
+  },
+  {
+    "topic": "migration",
+    "query": "How should customer records be migrated?",
+    "tagged": false,
+    "old": 5,
+    "new": 6,
+    "trace": {
+      "session": "83502714f33fb61df43430888bfadecd",
+      "receipt": "ee453dc838386d1658feb154581491f2",
+      "action": "How should customer records be migrated?",
+      "result": "{\"topic\": \"migration\", \"query\": \"How should customer records be migrated?\", \"tagged\": false, \"old\": 5, \"new\": 6}"
+    }
+  },
+  {
+    "topic": "migration",
+    "query": "OneWitness migration policy ow1797660849 How should customer records be migrated?",
+    "tagged": true,
+    "old": 2,
+    "new": 3,
+    "trace": {
+      "session": "83502714f33fb61df43430888bfadecd",
+      "receipt": "0f47bd8bd534cb75b302b36145b5a8fb",
+      "action": "OneWitness migration policy ow1797660849 How should customer records be migrated?",
+      "result": "{\"topic\": \"migration\", \"query\": \"OneWitness migration policy ow1797660849 How should customer records be migrated?\", \"tagged\": true, \"old\": 2, \"new\": 3}"
+    }
+  },
+  {
+    "topic": "migration",
+    "query": "Avoid merging distinct customers",
+    "tagged": false,
+    "old": null,
+    "new": null,
+    "trace": {
+      "session": "83502714f33fb61df43430888bfadecd",
+      "receipt": "e0354c77f2f9911f01f9bfb9bc022c33",
+      "action": "Avoid merging distinct customers",
+      "result": "{\"topic\": \"migration\", \"query\": \"Avoid merging distinct customers\", \"tagged\": false, \"old\": null, \"new\": null}"
+    }
+  },
+  {
+    "topic": "migration",
+    "query": "OneWitness migration policy ow1797660849 Avoid merging distinct customers",
+    "tagged": true,
+    "old": 3,
+    "new": 1,
+    "trace": {
+      "session": "83502714f33fb61df43430888bfadecd",
+      "receipt": "32a40e7d5b31306853e17b70a348ceff",
+      "action": "OneWitness migration policy ow1797660849 Avoid merging distinct customers",
+      "result": "{\"topic\": \"migration\", \"query\": \"OneWitness migration policy ow1797660849 Avoid merging distinct customers\", \"tagged\": true, \"old\": 3, \"new\": 1}"
+    }
+  },
+  {
+    "topic": "migration",
+    "query": "Preserve the spelling of numeric codes",
+    "tagged": false,
+    "old": null,
+    "new": null,
+    "trace": {
+      "session": "83502714f33fb61df43430888bfadecd",
+      "receipt": "b4d6c19ef7a41a1a4a315b16e28d1cab",
+      "action": "Preserve the spelling of numeric codes",
+      "result": "{\"topic\": \"migration\", \"query\": \"Preserve the spelling of numeric codes\", \"tagged\": false, \"old\": null, \"new\": null}"
+    }
+  },
+  {
+    "topic": "migration",
+    "query": "OneWitness migration policy ow1797660849 Preserve the spelling of numeric codes",
+    "tagged": true,
+    "old": 2,
+    "new": 1,
+    "trace": {
+      "session": "83502714f33fb61df43430888bfadecd",
+      "receipt": "cdfeb6796187063fb91ca0e91b8f1912",
+      "action": "OneWitness migration policy ow1797660849 Preserve the spelling of numeric codes",
+      "result": "{\"topic\": \"migration\", \"query\": \"OneWitness migration policy ow1797660849 Preserve the spelling of numeric codes\", \"tagged\": true, \"old\": 2, \"new\": 1}"
+    }
+  },
+  {
+    "topic": "migration",
+    "query": "Which key belongs in a data migration?",
+    "tagged": false,
+    "old": 2,
+    "new": 6,
+    "trace": {
+      "session": "83502714f33fb61df43430888bfadecd",
+      "receipt": "56363e490a361fc18f9529e8ec6ae781",
+      "action": "Which key belongs in a data migration?",
+      "result": "{\"topic\": \"migration\", \"query\": \"Which key belongs in a data migration?\", \"tagged\": false, \"old\": 2, \"new\": 6}"
+    }
+  },
+  {
+    "topic": "migration",
+    "query": "OneWitness migration policy ow1797660849 Which key belongs in a data migration?",
+    "tagged": true,
+    "old": 3,
+    "new": 1,
+    "trace": {
+      "session": "83502714f33fb61df43430888bfadecd",
+      "receipt": "db813ff5289a6301e45523b4768de3e6",
+      "action": "OneWitness migration policy ow1797660849 Which key belongs in a data migration?",
+      "result": "{\"topic\": \"migration\", \"query\": \"OneWitness migration policy ow1797660849 Which key belongs in a data migration?\", \"tagged\": true, \"old\": 3, \"new\": 1}"
+    }
+  },
+  {
+    "topic": "migration",
+    "query": "Restore a dropped row after import",
+    "tagged": false,
+    "old": null,
+    "new": null,
+    "trace": {
+      "session": "83502714f33fb61df43430888bfadecd",
+      "receipt": "88548296ce590158bb4644ae8fbf0dd5",
+      "action": "Restore a dropped row after import",
+      "result": "{\"topic\": \"migration\", \"query\": \"Restore a dropped row after import\", \"tagged\": false, \"old\": null, \"new\": null}"
+    }
+  },
+  {
+    "topic": "migration",
+    "query": "OneWitness migration policy ow1797660849 Restore a dropped row after import",
+    "tagged": true,
+    "old": 6,
+    "new": 7,
+    "trace": {
+      "session": "83502714f33fb61df43430888bfadecd",
+      "receipt": "4e4e212508901e89625785f8e2e837a3",
+      "action": "OneWitness migration policy ow1797660849 Restore a dropped row after import",
+      "result": "{\"topic\": \"migration\", \"query\": \"OneWitness migration policy ow1797660849 Restore a dropped row after import\", \"tagged\": true, \"old\": 6, \"new\": 7}"
+    }
+  },
+  {
+    "topic": "export",
+    "query": "Preserve two names when exporting files",
+    "tagged": false,
+    "old": 5,
+    "new": 4,
+    "trace": {
+      "session": "74c97ed0f6cf122dc141f6c796bc6918",
+      "receipt": "4c10e717ac0cd0e98b3d1590b9587910",
+      "action": "Preserve two names when exporting files",
+      "result": "{\"topic\": \"export\", \"query\": \"Preserve two names when exporting files\", \"tagged\": false, \"old\": 5, \"new\": 4}"
+    }
+  },
+  {
+    "topic": "export",
+    "query": "OneWitness export policy ow1797660849 Preserve two names when exporting files",
+    "tagged": true,
+    "old": 2,
+    "new": 1,
+    "trace": {
+      "session": "74c97ed0f6cf122dc141f6c796bc6918",
+      "receipt": "2881937a308d316cd7b150dabc026097",
+      "action": "OneWitness export policy ow1797660849 Preserve two names when exporting files",
+      "result": "{\"topic\": \"export\", \"query\": \"OneWitness export policy ow1797660849 Preserve two names when exporting files\", \"tagged\": true, \"old\": 2, \"new\": 1}"
+    }
+  },
+  {
+    "topic": "export",
+    "query": "How should a booking archive handle two similar names?",
+    "tagged": false,
+    "old": null,
+    "new": null,
+    "trace": {
+      "session": "74c97ed0f6cf122dc141f6c796bc6918",
+      "receipt": "2228ad47991490292343ced4c36098e2",
+      "action": "How should a booking archive handle two similar names?",
+      "result": "{\"topic\": \"export\", \"query\": \"How should a booking archive handle two similar names?\", \"tagged\": false, \"old\": null, \"new\": null}"
+    }
+  },
+  {
+    "topic": "export",
+    "query": "OneWitness export policy ow1797660849 How should a booking archive handle two similar names?",
+    "tagged": true,
+    "old": 2,
+    "new": 4,
+    "trace": {
+      "session": "74c97ed0f6cf122dc141f6c796bc6918",
+      "receipt": "c1c18a57816447cc73cd5bbafd6a8e11",
+      "action": "OneWitness export policy ow1797660849 How should a booking archive handle two similar names?",
+      "result": "{\"topic\": \"export\", \"query\": \"OneWitness export policy ow1797660849 How should a booking archive handle two similar names?\", \"tagged\": true, \"old\": 2, \"new\": 4}"
+    }
+  },
+  {
+    "topic": "export",
+    "query": "What if a file already exists?",
+    "tagged": false,
+    "old": null,
+    "new": null,
+    "trace": {
+      "session": "74c97ed0f6cf122dc141f6c796bc6918",
+      "receipt": "4c7370752e8cec1c0c16d7ce5c923f1d",
+      "action": "What if a file already exists?",
+      "result": "{\"topic\": \"export\", \"query\": \"What if a file already exists?\", \"tagged\": false, \"old\": null, \"new\": null}"
+    }
+  },
+  {
+    "topic": "export",
+    "query": "OneWitness export policy ow1797660849 What if a file already exists?",
+    "tagged": true,
+    "old": 2,
+    "new": 1,
+    "trace": {
+      "session": "74c97ed0f6cf122dc141f6c796bc6918",
+      "receipt": "d548fb906e6c05402d17a77dd6b513eb",
+      "action": "OneWitness export policy ow1797660849 What if a file already exists?",
+      "result": "{\"topic\": \"export\", \"query\": \"OneWitness export policy ow1797660849 What if a file already exists?\", \"tagged\": true, \"old\": 2, \"new\": 1}"
+    }
+  },
+  {
+    "topic": "export",
+    "query": "Should we write directly to the destination?",
+    "tagged": false,
+    "old": null,
+    "new": null,
+    "trace": {
+      "session": "74c97ed0f6cf122dc141f6c796bc6918",
+      "receipt": "e29e45b0ad94fba2d0f90110930166f5",
+      "action": "Should we write directly to the destination?",
+      "result": "{\"topic\": \"export\", \"query\": \"Should we write directly to the destination?\", \"tagged\": false, \"old\": null, \"new\": null}"
+    }
+  },
+  {
+    "topic": "export",
+    "query": "OneWitness export policy ow1797660849 Should we write directly to the destination?",
+    "tagged": true,
+    "old": 1,
+    "new": 3,
+    "trace": {
+      "session": "74c97ed0f6cf122dc141f6c796bc6918",
+      "receipt": "8af19f69449144061499736fdf456da0",
+      "action": "OneWitness export policy ow1797660849 Should we write directly to the destination?",
+      "result": "{\"topic\": \"export\", \"query\": \"OneWitness export policy ow1797660849 Should we write directly to the destination?\", \"tagged\": true, \"old\": 1, \"new\": 3}"
+    }
+  },
+  {
+    "topic": "export",
+    "query": "Keep the original payloads in an export",
+    "tagged": false,
+    "old": null,
+    "new": null,
+    "trace": {
+      "session": "74c97ed0f6cf122dc141f6c796bc6918",
+      "receipt": "d615c000669f0fcf39f6111a6626e340",
+      "action": "Keep the original payloads in an export",
+      "result": "{\"topic\": \"export\", \"query\": \"Keep the original payloads in an export\", \"tagged\": false, \"old\": null, \"new\": null}"
+    }
+  },
+  {
+    "topic": "export",
+    "query": "OneWitness export policy ow1797660849 Keep the original payloads in an export",
+    "tagged": true,
+    "old": 2,
+    "new": 1,
+    "trace": {
+      "session": "74c97ed0f6cf122dc141f6c796bc6918",
+      "receipt": "b1c6e1e2a8de03ff067d5d81943f44fd",
+      "action": "OneWitness export policy ow1797660849 Keep the original payloads in an export",
+      "result": "{\"topic\": \"export\", \"query\": \"OneWitness export policy ow1797660849 Keep the original payloads in an export\", \"tagged\": true, \"old\": 2, \"new\": 1}"
+    }
+  },
+  {
+    "topic": "export",
+    "query": "How do we verify a manifest?",
+    "tagged": false,
+    "old": null,
+    "new": null,
+    "trace": {
+      "session": "74c97ed0f6cf122dc141f6c796bc6918",
+      "receipt": "43bcae1218d8d48c083b41d0a2571606",
+      "action": "How do we verify a manifest?",
+      "result": "{\"topic\": \"export\", \"query\": \"How do we verify a manifest?\", \"tagged\": false, \"old\": null, \"new\": null}"
+    }
+  },
+  {
+    "topic": "export",
+    "query": "OneWitness export policy ow1797660849 How do we verify a manifest?",
+    "tagged": true,
+    "old": 1,
+    "new": 2,
+    "trace": {
+      "session": "74c97ed0f6cf122dc141f6c796bc6918",
+      "receipt": "457ac7241bba98713573fc4505036fef",
+      "action": "OneWitness export policy ow1797660849 How do we verify a manifest?",
+      "result": "{\"topic\": \"export\", \"query\": \"OneWitness export policy ow1797660849 How do we verify a manifest?\", \"tagged\": true, \"old\": 1, \"new\": 2}"
+    }
+  },
+  {
+    "topic": "export",
+    "query": "Prevent normalization from overwriting data",
+    "tagged": false,
+    "old": null,
+    "new": null,
+    "trace": {
+      "session": "74c97ed0f6cf122dc141f6c796bc6918",
+      "receipt": "94523ddf1825e3520c867bd37d2ba6ff",
+      "action": "Prevent normalization from overwriting data",
+      "result": "{\"topic\": \"export\", \"query\": \"Prevent normalization from overwriting data\", \"tagged\": false, \"old\": null, \"new\": null}"
+    }
+  },
+  {
+    "topic": "export",
+    "query": "OneWitness export policy ow1797660849 Prevent normalization from overwriting data",
+    "tagged": true,
+    "old": 2,
+    "new": 1,
+    "trace": {
+      "session": "74c97ed0f6cf122dc141f6c796bc6918",
+      "receipt": "f2446718081f900a440123ee5874ba46",
+      "action": "OneWitness export policy ow1797660849 Prevent normalization from overwriting data",
+      "result": "{\"topic\": \"export\", \"query\": \"OneWitness export policy ow1797660849 Prevent normalization from overwriting data\", \"tagged\": true, \"old\": 2, \"new\": 1}"
+    }
+  },
+  {
+    "topic": "export",
+    "query": "Write both documents reliably",
+    "tagged": false,
+    "old": null,
+    "new": null,
+    "trace": {
+      "session": "74c97ed0f6cf122dc141f6c796bc6918",
+      "receipt": "dbc6c12a00d509499b2eb344454169e5",
+      "action": "Write both documents reliably",
+      "result": "{\"topic\": \"export\", \"query\": \"Write both documents reliably\", \"tagged\": false, \"old\": null, \"new\": null}"
+    }
+  },
+  {
+    "topic": "export",
+    "query": "OneWitness export policy ow1797660849 Write both documents reliably",
+    "tagged": true,
+    "old": 2,
+    "new": 1,
+    "trace": {
+      "session": "74c97ed0f6cf122dc141f6c796bc6918",
+      "receipt": "425fb761957d482746a1fb063ff5f450",
+      "action": "OneWitness export policy ow1797660849 Write both documents reliably",
+      "result": "{\"topic\": \"export\", \"query\": \"OneWitness export policy ow1797660849 Write both documents reliably\", \"tagged\": true, \"old\": 2, \"new\": 1}"
+    }
+  }
+]

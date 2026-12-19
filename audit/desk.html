@@ -1,0 +1,18 @@
+<section id="judge">
+<small>Live exercise · private browser memory</small>
+<h2>Would you let this refund run?</h2>
+<p>A customer requests two refunds. The first request arrives twice. Decide which fields count as the same refund. Try the rule before sharing it with a worker.</p>
+<div class="ticket"><div class="bar line"><label>Credit in cents <input id="amount" type="number" step="1" min="1" max="99999" value="1000" style="width:7em;font:inherit;padding:8px"></label>
+<div class="tabs"><label><input id="account" type="checkbox" checked> Customer</label><label><input id="request" type="checkbox"> Request</label><label><input id="attempt" type="checkbox" checked> Attempt</label></div></div>
+<div class="bar"><button id="submit" class="primary">Test &amp; share rule</button> <button id="hint">Use the verified rule</button></div>
+<div class="bar" id="decision" aria-live="polite"></div>
+<div class="bar tabs"><button id="cache">Queue a job</button><button id="revoke">Withdraw rule</button><button id="commit">Run queued job</button><button id="again">Start over</button></div>
+<div class="bar" id="runlog" aria-live="polite"></div></div>
+<p>This exercise uses a JavaScript ledger. It cannot change a real account or Meko. The server-side test below uses two connections to a copy of the SQLite ledger.</p>
+<details><summary>What happens if withdrawal arrives mid-write?</summary><div id="races"></div><p>The old worker could commit after withdrawal. The new worker reserves the local writer slot before checking authority. If already writing, it finishes first and withdrawal must retry. No instant cancellation or external transaction guarantee is implied.</p></details>
+</section>
+<section id="lookup"><h2>Why search twice?</h2>
+<p>On 24 questions, the authorized version appeared in the first 25 results only 8 times. Adding the project, workflow and run ID found it 24 times. Even then the retired version ranked first 6 times.</p>
+<p>We then tried 12 new requests with the workflow supplied. Select one to inspect the actual retrieval path. Unrelated hits are omitted.</p>
+<div class="ticket bar"><select id="question" aria-label="Recorded question"></select><div id="path"></div></div>
+</section>

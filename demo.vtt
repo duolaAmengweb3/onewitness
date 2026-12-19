@@ -1,100 +1,162 @@
 WEBVTT
 
-00:00.000 --> 00:04.831
-The reviewer wrote, “Tests confirm.” But I had never given it a working program.
+00:00:00.000 --> 00:00:01.932
+A customer is owed ten dollars.
 
-00:04.831 --> 00:07.575
-It had correctly recalled a lesson from Meko.
+00:00:01.932 --> 00:00:03.261
+The refund timed out.
 
-00:07.575 --> 00:10.616
-Then it reported a test result it had never seen.
+00:00:03.261 --> 00:00:06.220
+So the agent tried again, with a different I D.
 
-00:10.616 --> 00:13.024
-So I built the smallest possible check.
+00:00:06.708 --> 00:00:07.288
+No reply.
 
-00:13.024 --> 00:15.491
-This publish switch only prints a value.
+00:00:07.288 --> 00:00:09.432
+Would you send another ten dollars?
 
-00:15.491 --> 00:18.921
-Here is a fresh run on Click eight point two point zero.
+00:00:09.917 --> 00:00:10.998
+I clicked retry.
 
-00:18.921 --> 00:22.292
-The program exits successfully, but the switch is off.
+00:00:10.998 --> 00:00:12.396
+Look at that balance.
 
-00:22.292 --> 00:24.856
-I can copy the original report ten times.
+00:00:12.396 --> 00:00:13.477
+Thirty dollars.
 
-00:24.856 --> 00:30.291
-Take away the one test that actually checked the switch, and we have to ask for review.
+00:00:13.958 --> 00:00:20.201
+In this simulation, I stopped each process just
+before, or just after, the database saved the credit.
 
-00:30.291 --> 00:33.655
-Now I change just the library version and run it again.
+00:00:20.667 --> 00:00:22.101
+Here neither write made it.
 
-00:33.655 --> 00:35.397
-The exact same switch works.
+00:00:22.101 --> 00:00:23.484
+The customer got nothing.
 
-00:35.397 --> 00:38.580
-Reusing the old verdict would block a good upgrade.
+00:00:23.958 --> 00:00:25.945
+Now the second write goes through.
 
-00:38.580 --> 00:41.953
-One Witness separates the work across three Meko sessions.
+00:00:25.945 --> 00:00:26.740
+Ten dollars.
 
-00:41.953 --> 00:43.669
-The observer stores a result.
+00:00:27.208 --> 00:00:28.714
+Or just the first one.
 
-00:43.669 --> 00:46.641
-The tester retrieves a shared method, then runs it.
+00:00:28.714 --> 00:00:29.500
+Still ten.
 
-00:46.641 --> 00:50.243
-The reviewer checks that the evidence belongs to this version.
+00:00:29.958 --> 00:00:31.359
+Here both went through.
 
-00:50.243 --> 00:55.560
-Here I stopped the process after the first observation and resumed from its saved artifact.
+00:00:31.359 --> 00:00:32.293
+Twenty dollars.
 
-00:55.560 --> 00:57.502
-Here is a different failure.
+00:00:32.293 --> 00:00:35.678
+The caller saw exactly the same two timeouts every
+time.
 
-00:57.502 --> 01:03.461
-Rich can export ordinary text, but when I capture the output first, the text disappears.
+00:00:36.167 --> 00:00:37.388
+This is One Witness.
 
-01:03.461 --> 01:06.741
-A second check using HTML confirms the problem.
+00:00:37.388 --> 00:00:40.527
+Three software agents hand off the case through Meko.
 
-01:06.741 --> 01:10.038
-Across thirty versions, all the basic checks passed.
+00:00:40.527 --> 00:00:42.910
+The operator blocks the old retry rule.
 
-01:10.038 --> 01:13.522
-Twelve versions failed a specific consumer requirement.
+00:00:43.375 --> 00:00:44.626
+The next worker waits.
 
-01:13.522 --> 01:16.072
-These represent three kinds of behavior.
+00:00:44.626 --> 00:00:48.706
+An observer checks the final ledger and shares that
+evidence through Meko.
 
-01:16.072 --> 01:18.996
-A fixed list of tests also catches all twelve.
+00:00:48.706 --> 00:00:50.121
+Each step has a receipt.
 
-01:18.996 --> 01:21.173
-So where does shared memory help?
+00:00:50.583 --> 00:00:53.172
+Now the worker can offset the extra ten dollars.
 
-01:21.173 --> 01:24.770
-We asked for the right test in twenty four different ways.
+00:00:53.172 --> 00:00:55.919
+We read the balance again to check the correction.
 
-01:24.770 --> 01:26.477
-Meko found it twenty times.
+00:00:56.375 --> 00:01:01.526
+In a separate test, I wanted to know what a new agent
+would find after we withdrew the old rule.
 
-01:26.477 --> 01:28.915
-Keyword search found it thirteen times.
+00:01:02.000 --> 00:01:03.504
+Here is the double credit.
 
-01:28.915 --> 01:34.218
-Both suggested a test for every unrelated question, even one about a deleted invoice.
+00:01:03.504 --> 00:01:06.512
+The worker used a fresh identifier on every attempt.
 
-01:34.218 --> 01:37.210
-That is the distinction I want a reviewer to see.
+00:01:07.000 --> 00:01:09.012
+Follow the trace back to the author.
 
-01:37.210 --> 01:39.185
-Memory can suggest what to test.
+00:01:09.012 --> 00:01:11.785
+Keeping the old rule lets us explain the mistake.
 
-01:39.185 --> 01:42.836
-Before I approve a release, I want to see what actually ran.
+00:01:12.250 --> 00:01:14.458
+But search still ranked that rule first.
 
-01:42.836 --> 01:46.307
-You can inspect each decision and download the evidence.
+00:01:14.458 --> 00:01:18.605
+On twelve new jobs, following the first hit would have
+caused two failures.
+
+00:01:19.083 --> 00:01:21.877
+Checking permission at execution prevented both.
+
+00:01:21.877 --> 00:01:24.898
+A local copy of the same fixes worked just as well.
+
+00:01:25.375 --> 00:01:26.447
+Try it yourself.
+
+00:01:26.447 --> 00:01:30.797
+In this browser exercise, choose the fields that
+identify a refund.
+
+00:01:31.250 --> 00:01:33.998
+Including the attempt number lets a duplicate through.
+
+00:01:34.458 --> 00:01:36.982
+Use the customer and the refund request together.
+
+00:01:37.458 --> 00:01:39.860
+Queue a job so the worker has its own copy.
+
+00:01:40.333 --> 00:01:41.524
+Now withdraw the rule.
+
+00:01:42.000 --> 00:01:43.078
+Run the queued job.
+
+00:01:43.078 --> 00:01:46.744
+The worker still remembers the rule, but the ledger
+stays at zero.
+
+00:01:47.208 --> 00:01:51.108
+Back in the refund experiment, we interrupted the
+correction itself.
+
+00:01:51.108 --> 00:01:52.860
+Two workers resumed each case.
+
+00:01:52.860 --> 00:01:55.177
+All eight runs finished at ten dollars.
+
+00:01:55.667 --> 00:01:57.565
+These were simulated payments.
+
+00:01:57.565 --> 00:02:00.137
+Use one stable identifier from the start.
+
+00:02:00.137 --> 00:02:03.444
+When you inherit a case, check what actually posted.
+
+00:02:03.917 --> 00:02:05.440
+Take the two minute challenge.
+
+00:02:05.440 --> 00:02:07.701
+What would you do with two missing receipts?
