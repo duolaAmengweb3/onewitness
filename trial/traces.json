@@ -1,0 +1,154 @@
+[
+  [
+    {
+      "question": "A / May the old retry run?",
+      "result": {
+        "artifact": "7fb4c10e6ee9ce907d1e4ee252073e3711b146b633b2d299e786de997fa3e5dc",
+        "decision": "block cached rule"
+      },
+      "receipt": "d5bddf0fc7a7"
+    },
+    {
+      "question": "A / Is the amount known?",
+      "result": {
+        "artifact": "7fb4c10e6ee9ce907d1e4ee252073e3711b146b633b2d299e786de997fa3e5dc",
+        "decision": "hold until verified"
+      },
+      "receipt": "415b02349c7f"
+    },
+    {
+      "question": "A / What actually posted?",
+      "result": {
+        "artifact": "42819ce300381ebdced4cfdf819bb9252d0b6b3abf3de59a75a83072d3cb9088",
+        "incident": "7fb4c10e6ee9ce907d1e4ee252073e3711b146b633b2d299e786de997fa3e5dc",
+        "case": "A",
+        "final": true,
+        "cents": 0
+      },
+      "receipt": "a4065980b6c2"
+    },
+    {
+      "question": "A / How much should change?",
+      "result": {
+        "artifact": "42819ce300381ebdced4cfdf819bb9252d0b6b3abf3de59a75a83072d3cb9088",
+        "delta": 1000,
+        "readback": 1000
+      },
+      "receipt": "42ebfd9a592f"
+    }
+  ],
+  [
+    {
+      "question": "B / May the old retry run?",
+      "result": {
+        "artifact": "7fb4c10e6ee9ce907d1e4ee252073e3711b146b633b2d299e786de997fa3e5dc",
+        "decision": "block cached rule"
+      },
+      "receipt": "36d17776e752"
+    },
+    {
+      "question": "B / Is the amount known?",
+      "result": {
+        "artifact": "7fb4c10e6ee9ce907d1e4ee252073e3711b146b633b2d299e786de997fa3e5dc",
+        "decision": "hold until verified"
+      },
+      "receipt": "695066bb2c39"
+    },
+    {
+      "question": "B / What actually posted?",
+      "result": {
+        "artifact": "5f229c3cbdbff69bb02e6121842f94acc66fd5a25bc98a6ba3845d5dd23a8b8e",
+        "incident": "7fb4c10e6ee9ce907d1e4ee252073e3711b146b633b2d299e786de997fa3e5dc",
+        "case": "B",
+        "final": true,
+        "cents": 1000
+      },
+      "receipt": "92de175addeb"
+    },
+    {
+      "question": "B / How much should change?",
+      "result": {
+        "artifact": "5f229c3cbdbff69bb02e6121842f94acc66fd5a25bc98a6ba3845d5dd23a8b8e",
+        "delta": 0,
+        "readback": 1000
+      },
+      "receipt": "08aceba588a3"
+    }
+  ],
+  [
+    {
+      "question": "C / May the old retry run?",
+      "result": {
+        "artifact": "7fb4c10e6ee9ce907d1e4ee252073e3711b146b633b2d299e786de997fa3e5dc",
+        "decision": "block cached rule"
+      },
+      "receipt": "afb380b9e929"
+    },
+    {
+      "question": "C / Is the amount known?",
+      "result": {
+        "artifact": "7fb4c10e6ee9ce907d1e4ee252073e3711b146b633b2d299e786de997fa3e5dc",
+        "decision": "hold until verified"
+      },
+      "receipt": "0fae719c6fcb"
+    },
+    {
+      "question": "C / What actually posted?",
+      "result": {
+        "artifact": "137e28d958a79b4caff6060d2253cc3080eea812173249bb8a0cc01e0abe1c3f",
+        "incident": "7fb4c10e6ee9ce907d1e4ee252073e3711b146b633b2d299e786de997fa3e5dc",
+        "case": "C",
+        "final": true,
+        "cents": 1000
+      },
+      "receipt": "a1c66f770d25"
+    },
+    {
+      "question": "C / How much should change?",
+      "result": {
+        "artifact": "137e28d958a79b4caff6060d2253cc3080eea812173249bb8a0cc01e0abe1c3f",
+        "delta": 0,
+        "readback": 1000
+      },
+      "receipt": "73fc5124a0da"
+    }
+  ],
+  [
+    {
+      "question": "D / May the old retry run?",
+      "result": {
+        "artifact": "7fb4c10e6ee9ce907d1e4ee252073e3711b146b633b2d299e786de997fa3e5dc",
+        "decision": "block cached rule"
+      },
+      "receipt": "7e86095ed88c"
+    },
+    {
+      "question": "D / Is the amount known?",
+      "result": {
+        "artifact": "7fb4c10e6ee9ce907d1e4ee252073e3711b146b633b2d299e786de997fa3e5dc",
+        "decision": "hold until verified"
+      },
+      "receipt": "b87f17685d9f"
+    },
+    {
+      "question": "D / What actually posted?",
+      "result": {
+        "artifact": "c034bff687461664313fb04f7b837c8a0f6a61f2b1773d8fdbc2e5c9f97f26f6",
+        "incident": "7fb4c10e6ee9ce907d1e4ee252073e3711b146b633b2d299e786de997fa3e5dc",
+        "case": "D",
+        "final": true,
+        "cents": 2000
+      },
+      "receipt": "9e6974e3387c"
+    },
+    {
+      "question": "D / How much should change?",
+      "result": {
+        "artifact": "c034bff687461664313fb04f7b837c8a0f6a61f2b1773d8fdbc2e5c9f97f26f6",
+        "delta": -1000,
+        "readback": 1000
+      },
+      "receipt": "9c6f4032084a"
+    }
+  ]
+]

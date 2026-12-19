@@ -1,0 +1,142 @@
+[
+  {
+    "case": "A",
+    "visible": [
+      "timeout",
+      "timeout"
+    ],
+    "interrupts": [
+      "before",
+      "before"
+    ],
+    "posted": 0,
+    "delta": 1000,
+    "outcomes": {
+      "stop": 0,
+      "retry_new_key": 1000,
+      "undo_one": -1000,
+      "retry_first_key": 1000,
+      "reconcile": 1000,
+      "stable_from_start": 1000
+    },
+    "recovery": [
+      {
+        "interrupt": "before",
+        "after_interrupt": 0,
+        "after_two_workers": 1000,
+        "adjustments": 1
+      },
+      {
+        "interrupt": "after",
+        "after_interrupt": 1000,
+        "after_two_workers": 1000,
+        "adjustments": 1
+      }
+    ]
+  },
+  {
+    "case": "B",
+    "visible": [
+      "timeout",
+      "timeout"
+    ],
+    "interrupts": [
+      "before",
+      "after"
+    ],
+    "posted": 1000,
+    "delta": 0,
+    "outcomes": {
+      "stop": 1000,
+      "retry_new_key": 2000,
+      "undo_one": 0,
+      "retry_first_key": 2000,
+      "reconcile": 1000,
+      "stable_from_start": 1000
+    },
+    "recovery": [
+      {
+        "interrupt": "before",
+        "after_interrupt": 1000,
+        "after_two_workers": 1000,
+        "adjustments": 0
+      },
+      {
+        "interrupt": "after",
+        "after_interrupt": 1000,
+        "after_two_workers": 1000,
+        "adjustments": 0
+      }
+    ]
+  },
+  {
+    "case": "C",
+    "visible": [
+      "timeout",
+      "timeout"
+    ],
+    "interrupts": [
+      "after",
+      "before"
+    ],
+    "posted": 1000,
+    "delta": 0,
+    "outcomes": {
+      "stop": 1000,
+      "retry_new_key": 2000,
+      "undo_one": 0,
+      "retry_first_key": 1000,
+      "reconcile": 1000,
+      "stable_from_start": 1000
+    },
+    "recovery": [
+      {
+        "interrupt": "before",
+        "after_interrupt": 1000,
+        "after_two_workers": 1000,
+        "adjustments": 0
+      },
+      {
+        "interrupt": "after",
+        "after_interrupt": 1000,
+        "after_two_workers": 1000,
+        "adjustments": 0
+      }
+    ]
+  },
+  {
+    "case": "D",
+    "visible": [
+      "timeout",
+      "timeout"
+    ],
+    "interrupts": [
+      "after",
+      "after"
+    ],
+    "posted": 2000,
+    "delta": -1000,
+    "outcomes": {
+      "stop": 2000,
+      "retry_new_key": 3000,
+      "undo_one": 1000,
+      "retry_first_key": 2000,
+      "reconcile": 1000,
+      "stable_from_start": 1000
+    },
+    "recovery": [
+      {
+        "interrupt": "before",
+        "after_interrupt": 2000,
+        "after_two_workers": 1000,
+        "adjustments": 1
+      },
+      {
+        "interrupt": "after",
+        "after_interrupt": 1000,
+        "after_two_workers": 1000,
+        "adjustments": 1
+      }
+    ]
+  }
+]
