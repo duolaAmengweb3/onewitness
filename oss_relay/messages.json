@@ -1,0 +1,72 @@
+[
+  {
+    "message_id": "095e978d34ab8f4c1afe8c2de7c50f88",
+    "conversation_id": "2a625b52a4c68b8e5d232c25f6686769",
+    "input": "Publish 6 reusable regression-check methods (zero version verdicts)",
+    "output": "{\"tag\": \"OWOSSa1960f1c\", \"contract_hash\": \"485b74c52b6b2158ee5765acb36ecbc6ff8708eb8e258698c17eecdf4c5ab8cc\", \"memory_ids\": {\"d1185715-3990-44e6-aefc-70179c1243f7\": \"switch\", \"d35861c0-b834-4069-88b1-bf9aa4f85598\": \"capture\", \"1446cf43-49f1-4e91-929a-222d2d93b956\": \"legacy\", \"e81b9706-cac6-417c-9181-433e2ab58041\": \"color\", \"6eacf688-6520-4399-8a8c-a340db501e29\": \"default\", \"1cba5374-cab6-4056-8937-82ecc5ec2732\": \"version\"}}",
+    "reasoning": "",
+    "plan": [],
+    "metadata": {},
+    "created_at": "2026-12-21T08:41:39.988972Z"
+  },
+  {
+    "message_id": "c579a4b0579c6a7d5a08d54d6405b278",
+    "conversation_id": "f33a7846ec69032a6ad43db70864f9ed",
+    "input": "Audit click==8.2.0: Upgrading CLI flag parser package: does passing a boolean flag together with a string option still deliver the right parsed boolean to the callback?",
+    "output": "{\"proof_hash\": \"e284380bd812a3ebc327c7284ad960691625df81da9d1f73fcf96ccc4988e4f1\", \"cited_memory_id\": \"d1185715-3990-44e6-aefc-70179c1243f7\", \"chosen_probe\": \"switch\", \"probe_passed\": false, \"decision\": \"BLOCK\"}",
+    "reasoning": "",
+    "plan": [],
+    "metadata": {},
+    "created_at": "2026-12-21T08:42:20.080475Z"
+  },
+  {
+    "message_id": "e4939d9ba650cdf07a04f674ee5f0ea4",
+    "conversation_id": "9132d737b0aaf848dea739cdab6d9a20",
+    "input": "Audit click==8.2.1: Upgrading CLI flag parser package: does passing a boolean flag together with a string option still deliver the right parsed boolean to the callback?",
+    "output": "{\"proof_hash\": \"e54c8426deb5a0f497c0fc494cfe4db1c026f2114f6f3fa9038d787d724f7240\", \"cited_memory_id\": \"d1185715-3990-44e6-aefc-70179c1243f7\", \"chosen_probe\": \"switch\", \"probe_passed\": true, \"decision\": \"PASS\"}",
+    "reasoning": "",
+    "plan": [],
+    "metadata": {},
+    "created_at": "2026-12-21T08:43:00.29477Z"
+  },
+  {
+    "message_id": "ba419cc46ebf006443c45c8b99c4ef50",
+    "conversation_id": "61147339bcc2c5575ced0f407d2dcda1",
+    "input": "Audit rich==13.7.1: Upgrading terminal recorder library: does text printed inside console.capture() still survive in console.export_text() after exiting the capture block?",
+    "output": "{\"proof_hash\": \"2f55d5308cfb58db9f2edaf250b98a3eef9c598ae57a0df6c4bc8a2ef5fcf854\", \"cited_memory_id\": \"d35861c0-b834-4069-88b1-bf9aa4f85598\", \"chosen_probe\": \"capture\", \"probe_passed\": true, \"decision\": \"PASS\"}",
+    "reasoning": "",
+    "plan": [],
+    "metadata": {},
+    "created_at": "2026-12-21T08:43:45.341156Z"
+  },
+  {
+    "message_id": "5144bab1cb621a3bf1842e4de102fd5d",
+    "conversation_id": "8cd57bd3db02e92dd8dc5a833ed7d816",
+    "input": "Audit rich==13.8.0: Upgrading terminal recorder library: does text printed inside console.capture() still survive in console.export_text() after exiting the capture block?",
+    "output": "{\"proof_hash\": \"36720e6b1c863a6b28cc140c39f323a82632464e7534304381e4433b03e5cf58\", \"cited_memory_id\": \"d35861c0-b834-4069-88b1-bf9aa4f85598\", \"chosen_probe\": \"capture\", \"probe_passed\": false, \"decision\": \"BLOCK\"}",
+    "reasoning": "",
+    "plan": [],
+    "metadata": {},
+    "created_at": "2026-12-21T08:44:40.806376Z"
+  },
+  {
+    "message_id": "7bd446059080398bee3cc408c49a8796",
+    "conversation_id": "1f7b052a9c1878c8bdff5529c94b2446",
+    "input": "Audit packaging==21.3: Upgrading dependency requirement parser: does Requirement() still parse historical timezone version constraints with alphabetic suffixes?",
+    "output": "{\"proof_hash\": \"46d6983a585357177125b640f906b9d996d1dcad1bd7405517c18ffbab47ef12\", \"cited_memory_id\": \"1446cf43-49f1-4e91-929a-222d2d93b956\", \"chosen_probe\": \"legacy\", \"probe_passed\": true, \"decision\": \"PASS\"}",
+    "reasoning": "",
+    "plan": [],
+    "metadata": {},
+    "created_at": "2026-12-21T08:45:28.370517Z"
+  },
+  {
+    "message_id": "619fd7e68c91d62aa3f909e5e76fb004",
+    "conversation_id": "1819a19e0505adea4f94b164feb55e9c",
+    "input": "Audit packaging==22.0: Upgrading dependency requirement parser: does Requirement() still parse historical timezone version constraints with alphabetic suffixes?",
+    "output": "{\"proof_hash\": \"da1a4d639e9880350ba522c4c8d82fff5777c9aa1645579725aaddb876c749bb\", \"cited_memory_id\": \"1446cf43-49f1-4e91-929a-222d2d93b956\", \"chosen_probe\": \"legacy\", \"probe_passed\": false, \"decision\": \"BLOCK\"}",
+    "reasoning": "",
+    "plan": [],
+    "metadata": {},
+    "created_at": "2026-12-21T08:46:05.586747Z"
+  }
+]

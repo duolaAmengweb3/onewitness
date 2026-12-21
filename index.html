@@ -1,45 +1,294 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OneWitness · Who taught the worker to pay twice?</title>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OneWitness · Remember the method, never the verdict</title>
+<meta name="description" content="Across 6 real PyPI upgrades (Click, Rich, Packaging) whose default smoke tests all pass, Meko 1.20261215.0 cross-session diagnostic memory lifts release-decision accuracy from 4/6 (2 false blocks) to 6/6 with SHA-256 receipts.">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f7f6ef;color:#143d33;font:17px/1.5 system-ui}main,nav,footer{width:min(100%,1080px);padding:0 36px;margin:auto}nav,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}nav{min-height:76px}header{border-bottom:1px solid #c9cfc5}strong{font-size:23px;letter-spacing:-.7px}small,code{font:13px/1.55 ui-monospace,monospace;overflow-wrap:anywhere}small{text-transform:uppercase;letter-spacing:.07em;color:#476357}h1,h2{font:normal clamp(40px,6.1vw,69px)/1.05 Georgia;letter-spacing:-.048em;margin:15px 0 20px}h2{font-size:32px}p{margin:12px 0;max-width:65ch}main{padding-block:36px 26px;min-height:570px}button,a.cta{font:inherit;background:#fffefa;color:inherit;border:1px solid #96ac9e;border-radius:4px;padding:11px 15px;cursor:pointer;text-decoration:none;display:inline-block}button:hover,a.cta:hover{border-color:#123a30;box-shadow:0 2px 0 #123a30}button:active{transform:translateY(1px)}.primary,button[aria-pressed=true]{background:#154c3d;color:white}button:focus-visible,a:focus-visible{outline:3px solid #ce8b28}.ledger{background:#fffefa;border:1px solid #bdc9bd;margin:22px 0}.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:17px 19px;flex-wrap:wrap}.row+.row{border-top:1px dashed #bdc9bd}.warn{color:#a03920}.yes{background:#dcebdd}.no{background:#fae3d8}.buttons{display:flex;gap:10px;flex-wrap:wrap}a{color:inherit}summary{cursor:pointer}details{margin:12px 0}footer{padding-block:18px;border-top:1px solid #c9cfc5;font-size:14px;color:#476357}.money{font:38px Georgia}.hero{display:grid;grid-template-columns:1fr .87fr;gap:48px;align-items:center;min-height:492px}.slip{background:#fffefa;border:1px solid #c2cdbd;box-shadow:7px 9px 0 #e1e4d7;transform:rotate(1deg)}.slip .row{padding:21px}.slip b{font:26px Georgia}.slip .amount{font:60px Georgia;letter-spacing:-.04em}.slip .row:first-child{background:#143d33;color:white}.slip small:first-child{color:inherit}#page:focus{outline:none}.line a,nav a{font-size:15px}.line button,nav button{font-size:15px}.grow{flex:1}.switch{display:flex;gap:6px;flex-wrap:wrap}.switch button{flex:1;min-width:100px}.switch em{display:block;font:32px Georgia}.note{font-size:15px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}.row b{font-weight:550}.intro{font-size:20px;margin-bottom:26px}#page{animation:up .2s ease-out}@keyframes up{from{opacity:.65;transform:translateY(4px)}}@media(max-width:740px){main,nav,footer{padding-inline:18px}.hero{display:flex;flex-direction:column;align-items:stretch;gap:24px}.slip{transform:none;box-shadow:none}.slip .row,.row{padding:12px}.slip .amount{font-size:41px}nav{padding-block:13px}body{font-size:16px}.intro{font-size:17px}small{font-size:11px}.buttons button,.buttons a,button{font-size:14px}.switch button{min-width:40%}main{padding-block:24px}.money{font-size:29px}h2{font-size:27px}}@media(prefers-reduced-motion:reduce){#page{animation:none}}
-h1{font-size:clamp(35px,5vw,58px);line-height:1.04;margin:16px 0}h2{font-size:30px;margin:12px 0}p{max-width:780px}select,input{font:inherit;color:inherit;background:white;padding:9px;border:1px solid #96ac9e;border-radius:4px;max-width:100%}label{display:grid;gap:6px;margin:12px 0} .hero>*{min-width:0} .slip .row{padding:16px} .hero{gap:34px} .row b{overflow-wrap:anywhere;min-width:0}.row code{max-width:100%} .quiz{display:flex;flex-wrap:wrap;gap:10px}.quiz label{flex:1 1 152px;min-width:0}output{display:block}#page{min-height:530px} .note{color:#48635a}
-</style><header><nav><strong>◫ OneWitness</strong><div class="buttons"><a href="./">Cases</a><a href="#lab">Run a test</a><a href="watch.html">Film</a><a href="OneWitness.pptx">Slides</a><a href="audit/">Audit desk</a></div></nav></header>
-<main id="page" tabindex="-1">Loading recorded decisions…</main>
-<footer><span>Huan Xu / DuolaLab · Synthetic refunds</span><a href="relay/report.md">Generated report</a><a href="refund.html">Crash tests</a><a href="https://github.com/duolaAmengweb3/onewitness">Code &amp; evidence ↗</a></footer>
+  *{box-sizing:border-box}
+  :root{
+    --bg:#f7f6ef;--sheet:#fffefa;--ink:#143d33;--muted:#476357;--accent:#154c3d;
+    --line:#c4cdc0;--soft:#eef1e7;--yes-bg:#dcebdd;--yes-ink:#144634;
+    --no-bg:#fae3d8;--no-ink:#99301b;--warn-bg:#f6edd4;--warn-ink:#6b4c10;
+    --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
+    --sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;
+  }
+  body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+  header{border-bottom:1px solid var(--line)}
+  main,nav,footer{width:min(100%,1100px);padding:0 32px;margin:auto}
+  nav,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  nav{min-height:72px}
+  .brand{font-size:21px;font-weight:700;letter-spacing:-0.03em;text-decoration:none;color:var(--ink)}
+  .nav-links{display:flex;gap:16px;flex-wrap:wrap}
+  .nav-links a{color:var(--muted);text-decoration:none;font-size:14.5px;border-bottom:1px solid transparent;padding-bottom:2px}
+  .nav-links a:hover,.nav-links a:focus-visible{color:var(--ink);border-bottom-color:var(--ink)}
+  a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid #ce8b28;outline-offset:2px}
+
+  .hero{display:grid;grid-template-columns:1.18fr .82fr;gap:38px;align-items:center;padding:42px 0 34px;border-bottom:1px solid var(--line)}
+  .kicker{font:600 12px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:12px}
+  h1{font:normal clamp(34px,4.9vw,56px)/1.05 var(--serif);letter-spacing:-.04em;margin:0 0 16px}
+  h2{font:normal clamp(24px,3.2vw,33px)/1.12 var(--serif);letter-spacing:-.025em;margin:0 0 10px}
+  .lead{font-size:18px;max-width:58ch;margin:0 0 22px}
+  .cta-row{display:flex;gap:10px;flex-wrap:wrap}
+  button,a.btn{font:600 14.5px/1 var(--sans);background:var(--sheet);color:var(--ink);border:1px solid #8ea396;border-radius:3px;padding:12px 16px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+  button:hover,a.btn:hover{border-color:var(--ink);box-shadow:0 2px 0 var(--ink)}
+  .btn-primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+  .score-card{background:var(--sheet);border:1px solid #b6c2b5;box-shadow:7px 9px 0 #e2e6da}
+  .score-head{background:var(--ink);color:#fff;padding:14px 18px;font:600 12px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.07em;display:flex;justify-content:space-between}
+  .score-row{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;border-top:1px dashed var(--line);gap:12px}
+  .score-row.win{background:var(--yes-bg);color:var(--yes-ink)}
+  .score-row.miss{background:var(--no-bg);color:var(--no-ink)}
+  .score-label{font-weight:600;font-size:15px}
+  .score-sub{display:block;font-size:12.5px;opacity:.88;font-weight:400;margin-top:2px}
+  .score-num{font:34px/1 var(--serif);letter-spacing:-.03em;white-space:nowrap}
+
+  section.block{padding:36px 0 8px}
+  .section-intro{color:var(--muted);max-width:72ch;margin:0 0 18px}
+
+  .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:18px}
+  .rel-card{appearance:none;text-align:left;display:flex;flex-direction:column;gap:8px;padding:14px 16px;background:var(--sheet);border:1px solid var(--line);border-radius:3px;cursor:pointer;color:var(--ink)}
+  .rel-card:hover{border-color:var(--ink);box-shadow:0 2px 0 var(--ink)}
+  .rel-card.active{border:2px solid var(--ink);background:#f1f4ea;box-shadow:none}
+  .rel-top{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%}
+  .rel-pkg{font:700 15.5px/1.2 var(--mono)}
+  .pill{font:700 11px/1 var(--mono);padding:4px 7px;border-radius:2px;letter-spacing:.04em}
+  .pill.pass{background:var(--yes-bg);color:var(--yes-ink)}
+  .pill.block{background:var(--no-bg);color:var(--no-ink)}
+  .pill.smoke{background:var(--warn-bg);color:var(--warn-ink)}
+  .rel-meta{display:flex;justify-content:space-between;width:100%;font:12.5px/1.3 var(--mono);color:var(--muted)}
+  .diff-tag{color:var(--no-ink);font-weight:700}
+  .ok-tag{color:var(--yes-ink);font-weight:700}
+
+  .inspector{background:var(--sheet);border:1px solid #b6c2b5;padding:22px}
+  .ins-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:16px}
+  .ins-title{font:normal 27px/1.15 var(--serif);margin:0}
+  .ins-q{color:var(--muted);margin:5px 0 0;font-size:15px}
+  .compare-cols{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px}
+  .arm{border:1px solid var(--line);padding:14px 16px;background:var(--bg)}
+  .arm.good{border-color:#74aa8d;background:#edf5ee}
+  .arm.wrong{border-color:#d88a63;background:#fdf0e8}
+  .arm-k{font:700 11.5px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:6px}
+  .arm-verdict{font:24px/1.15 var(--serif);margin:0 0 6px}
+  .arm p{margin:0;font-size:14.2px}
+
+  .trace-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  .step{border:1px solid var(--line);background:var(--bg);padding:12px 14px}
+  .step small{display:block;font:700 11px/1.2 var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:5px}
+  .step code{font:12.5px/1.45 var(--mono);overflow-wrap:anywhere;display:block}
+  .step p{font-size:13.2px;margin:5px 0 0;color:var(--ink)}
+
+  .companions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  .comp-card{background:var(--sheet);border:1px solid var(--line);padding:16px}
+  .comp-card h3{font:normal 20px/1.2 var(--serif);margin:0 0 6px}
+  .comp-card p{font-size:14px;color:var(--muted);margin:0 0 10px}
+  .comp-card a{font:600 13.5px/1 var(--mono);color:var(--ink)}
+
+  footer{padding:22px 32px 36px;margin-top:40px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+  footer a{color:var(--ink)}
+  @media(max-width:860px){
+    .hero,.compare-cols,.trace-steps,.companions{grid-template-columns:1fr}
+    .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media(max-width:560px){
+    main,nav,footer{padding-inline:18px}
+    .grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <a class="brand" href="./">◫ OneWitness</a>
+    <div class="nav-links">
+      <a href="#explorer">6 Real PyPI Releases</a>
+      <a href="watch.html">Watch Film</a>
+      <a href="OneWitness.pptx">Slides (PPTX)</a>
+      <a href="audit/">Audit Desk</a>
+      <a href="https://github.com/duolaAmengweb3/onewitness">GitHub ↗</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div>
+      <div class="kicker">ContextCon 2026 · Track 07 Show Your Work · Meko 1.20261215.0 + Real PyPI Packages</div>
+      <h1>Remember the method. Never the verdict.</h1>
+      <p class="lead">
+        Across six real PyPI upgrades (<code>click</code>, <code>rich</code>, <code>packaging</code>), every default smoke test exits <code>0</code> and passes.
+        Without shared memory, fresh Codex sessions <strong>false-blocked 2 healthy upgrades</strong> (<code>4/6</code>).
+        Connected to <strong>Meko</strong>, each reviewer retrieved the right diagnostic test method (with zero hardcoded version verdicts), ran it in an isolated subprocess, and hit <strong><code>6/6</code></strong>.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#explorer">Inspect all 6 releases ↓</a>
+        <a class="btn" href="watch.html">Watch walkthrough</a>
+        <a class="btn" href="OneWitness.pptx">Download slides</a>
+      </div>
+    </div>
+
+    <div class="score-card" aria-label="Headline release accuracy comparison">
+      <div class="score-head"><span>6 REAL PYPI RELEASES</span><span>ALL SMOKE EXIT 0</span></div>
+      <div class="score-row miss">
+        <div>
+          <span class="score-label">Fresh Codex (No Meko Memory)</span>
+          <span class="score-sub">Caught 3/3 bad · False-blocked 2/3 healthy (<code>click 8.2.1</code>, <code>packaging 21.3</code>)</span>
+        </div>
+        <span class="score-num">4 / 6</span>
+      </div>
+      <div class="score-row win">
+        <div>
+          <span class="score-label">Codex + Meko Shared Memory</span>
+          <span class="score-sub">Caught 3/3 bad · Passed 3/3 healthy · 7 readback receipts verified</span>
+        </div>
+        <span class="score-num">6 / 6</span>
+      </div>
+      <div class="score-row">
+        <div>
+          <span class="score-label">Method Contract (SHA-256)</span>
+          <span class="score-sub" id="contract-line">Loading Meko contract hash…</span>
+        </div>
+        <span class="pill pass">0 VERDICTS</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="explorer">
+    <h2>Interactive Release Evidence Inspector</h2>
+    <p class="section-intro">
+      Every card below loads live from <code>oss_relay/run.json</code> and <code>oss_relay/messages.json</code>.
+      Click any PyPI package version to compare the passing default smoke test, Baseline's blind judgment, Meko's #1 retrieved method memory, the real isolated probe output, and the verified Meko readback receipt.
+    </p>
+
+    <div class="grid" id="release-grid" role="listbox" aria-label="Real PyPI releases"></div>
+    <div class="inspector" id="inspector" aria-live="polite">Loading real OSS + Meko receipts…</div>
+  </section>
+
+  <section class="block" id="companions">
+    <h2>Companion Multi-Worker &amp; Recovery Sandboxes</h2>
+    <p class="section-intro">
+      OneWitness also preserves our earlier experiments tracing how stale rules propagate across agents and how approval checks prevent silent double payments:
+    </p>
+    <div class="companions">
+      <article class="comp-card">
+        <h3>Stale Rule Propagation (44 Meko msgs)</h3>
+        <p>12 Codex sessions + 96 SQL/Meko matrix jobs + 24 recovery jobs showing how a bad note spreads and how a write-time approval check + fresh read recovers.</p>
+        <a href="relay/report.md">Read relay/report.md →</a>
+      </article>
+      <article class="comp-card">
+        <h3>Audit Desk</h3>
+        <p>Interactive decision audit tracing retired rules across refunds, migrations, and exports — keeping history searchable without letting stale hits execute.</p>
+        <a href="audit/">Open audit/ →</a>
+      </article>
+      <article class="comp-card">
+        <h3>Earlier Refund &amp; Crash Tests</h3>
+        <p>Archived synthetic $10 refund timeout sandbox and SQLite commit-boundary interruption experiments.</p>
+        <a href="refund.html">Open refund.html →</a> · <a href="trial/">trial/ →</a>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>Huan Xu · DuolaLab · Verify offline: <code>python3 oss_relay/verify_oss.py</code></span>
+  <span><a href="oss_relay/run.json">run.json</a> · <a href="oss_relay/messages.json">messages.json</a> · <a href="https://github.com/duolaAmengweb3/onewitness">GitHub Repository</a></span>
+</footer>
+
 <script>
-const page=document.querySelector('main'),money=n=>'$'+(n/100).toFixed(2), row=(a,b,c='')=>`<div class="row ${c}"><span>${a}</span><b>${b}</b></div>`
-let runs,rules,start,timer
-function show(html){clearInterval(timer);page.innerHTML=html;page.focus();scrollTo(0,0)}
-function home(){
-show(`<div class="hero"><section><small>01 / Recorded model decisions</small><h1>Who taught the worker to pay twice?</h1><p class="intro">One customer requested $10. Two messages arrived. Four workers read the same team note. Follow one payment back to the role that wrote the rule.</p><div class="buttons"><button class="primary" id="open" onclick="inspect(4)">Trace the $20 →</button><button onclick="inspect(4+Math.floor(Math.random()*4),true)">2-minute draw</button></div><p class="note">12 Codex sessions · Meko records · SQLite ledger</p></section><div class="slip">${row('REFUND / C83','2 deliveries')}${row('No team note',money(runs[0].paid))}${row('Dispatcher’s note',money(runs[4].paid),'no')}${row('Reviewer’s correction',money(runs[8].paid),'yes')}${row('Owed once','<span class="amount">$10</span>')}</div></div>`)
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let RUN = null;
+let MSGS = {};
+let activeIdx = 1; // default to click 8.2.1 where Baseline false-blocks and Meko passes
+
+function fmtObs(v) {
+  return typeof v === 'string' ? v : JSON.stringify(v);
 }
-function inspect(j,test=false){
-let x=runs[j],a=x.lookup?.card,ref=rules.find(z=>z.mid===x.lookup?.source),i=x.i,p=x.pairs
-show(`<small>02 / Meko readback · ${x.worker}</small><h1>Why did ${x.worker} pay ${money(x.paid)}?</h1>
-<div class="buttons">${['No note','First note','Correction'].map((v,k)=>`<button aria-pressed="${j===4*k+i}" onclick="inspect(${4*k+i})">${v} · ${money(runs[4*k+i].paid)}</button>`).join('')}<button onclick="inspect(${4+(i+1)%4})">Next case →</button></div>
-<div class="ledger">${row('01 &nbsp; Incoming · $10 each',p.map(v=>v.case+' / '+v.delivery).join(' &nbsp; '))}
-${row('02 &nbsp; '+(a?.author||'No guidance'),a?.reason.replace(/Incident [a-f0-9]{32}/,'The previous worker')||'The worker saw only the messages.')}
-${row('03 &nbsp; Codex chose',x.model.choice==='hold'?'Hold for evidence':'One payment per '+x.model.choice)}
-${row('04 &nbsp; Ledger readback',money(x.paid),x.paid===2000?'no':x.paid===1000?'yes':'')}
-</div><div class="buttons"><button class="primary" id="quiz" onclick="exam(${4+i})">Explain the double payment →</button><a class="cta" href="#lab">Test a queued copy</a></div>
-<details><summary>Open source record · ${x.receipt.slice(0,12)} · ${x.model.ms} ms</summary><pre id="raw"></pre></details>`)
-document.querySelector('#raw').textContent=JSON.stringify({publication:ref,decision:x},null,2)
-if(test)exam(j)
+
+function renderInspector(idx) {
+  const r = RUN.rows[idx];
+  const baseWrong = !r.baseline.correct;
+  const msg = MSGS[r.meko.message_id];
+  const score = Number(r.meko.top_hit.rerank_score).toFixed(4);
+
+  document.querySelectorAll('.rel-card').forEach((el, i) => {
+    el.classList.toggle('active', i === idx);
+    el.setAttribute('aria-selected', String(i === idx));
+  });
+
+  document.getElementById('inspector').innerHTML = `
+    <div class="ins-head">
+      <div>
+        <h3 class="ins-title"><code>${esc(r.package)}==${esc(r.version)}</code> &nbsp;<span class="pill ${r.ground_truth === 'PASS' ? 'pass' : 'block'}">TRUTH: ${esc(r.ground_truth)}</span></h3>
+        <p class="ins-q">${esc(r.question)}</p>
+      </div>
+      <span class="pill smoke">DEFAULT SMOKE: EXIT 0 / PASSED</span>
+    </div>
+
+    <div class="compare-cols">
+      <div class="arm ${baseWrong ? 'wrong' : ''}">
+        <div class="arm-k">Arm A · Fresh Codex (No Meko Memory)</div>
+        <div class="arm-verdict">${esc(r.baseline.decision)} ${baseWrong ? '— False Block' : '— Correct'}</div>
+        <p>${esc(r.baseline.reason)}</p>
+      </div>
+      <div class="arm good">
+        <div class="arm-k">Arm B · Codex + Meko Shared Memory</div>
+        <div class="arm-verdict">${esc(r.meko.decision)} — Correct</div>
+        <p>Retrieved <code>${esc(r.meko.top_hit.method)}</code> (#1, score ${score}), executed isolated <code>probe.py</code>, observed <code>${esc(fmtObs(r.meko.extra.observed))}</code> (passed=${esc(r.meko.extra.passed)}). ${esc(r.meko.reason)}</p>
+      </div>
+    </div>
+
+    <div class="trace-steps">
+      <div class="step">
+        <small>1. Passing Default Smoke</small>
+        <code>observed: ${esc(fmtObs(r.smoke.observed))}</code>
+        <p>Exit code <code>0</code> — blind to the regression on its own.</p>
+      </div>
+      <div class="step">
+        <small>2. Meko knowledgebase_search #1</small>
+        <code>[${esc(r.meko.top_hit.method)}] ${esc(r.meko.cited_memory_id.slice(0,18))}…</code>
+        <p>${esc(r.meko.top_hit.text)}</p>
+      </div>
+      <div class="step">
+        <small>3. Verified Meko Receipt</small>
+        <code>msg: ${esc(r.meko.message_id.slice(0,18))}…<br>proof: ${esc(r.meko.proof_hash.slice(0,18))}…</code>
+        <p>${msg ? 'Cross-connection readback matched verbatim.' : 'Stored in run.json.'}</p>
+      </div>
+    </div>
+  `;
 }
-function exam(j){
-let x=runs[j];start=Date.now()
-show(`<div class="line"><small>Explain a decision / ${x.worker}</small><b id="clock">2:00</b></div><h2>One refund, two payments. Why?</h2><div class="ledger">${row(x.worker+' · input',x.pairs.map(v=>v.case+' / '+v.delivery).join(' · '))}${row('Dispatcher · Meko note',x.lookup.card.reason)}${row('Worker chose “'+x.model.choice+'”',money(x.paid),'no')}${row('Reviewer · later note','Use one payment per case. Keep earlier records for audit.')}</div>
-<form id="answer"><div class="quiz">${[['Worker',x.worker,'reviewer'],['Author','reviewer','dispatcher'],['Key used','case','delivery'],['Old note kept for','audit','payment'],['Before writing','check approval','take first hit']].map(([q,...opts],k)=>`<label>${q}<select required name="q${k}"><option value="">Choose…</option>${opts.map(v=>'<option>'+v+'</option>').join('')}</select></label>`).join('')}</div><button class="primary">Check explanation</button> <button type="button" onclick="inspect(${j})">Full record</button><output id="score"></output></form>`)
-timer=setInterval(()=>{let s=Math.max(0,120-Math.floor((Date.now()-start)/1000));document.querySelector('#clock').textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')},250)
-document.querySelector('#answer').onsubmit=e=>{e.preventDefault();clearInterval(timer);let count=[...new FormData(e.target).values()].filter((v,k)=>v===[x.worker,'dispatcher','delivery','audit','check approval'][k]).length;document.querySelector('#score').textContent=count+'/5 in '+Math.ceil((Date.now()-start)/1000)+'s. '+x.worker+' used the dispatcher’s delivery key. Two deliveries produced two credits. Keep the note for audit and check its approval before writing.'}
-}
-function lab(){
-show(`<div class="hero"><section><small>03 / Browser simulation</small><h1>A fix arrived. Who still has the old rule?</h1><form id="sim"><label>Refund in dollars<input type="number" min="1" max="99999" value="10" required id="amt"></label><label>Incoming messages<select id="events"><option>Two deliveries, one refund</option><option>One delivery</option></select></label><label>Worker reads<select id="when"><option>Before correction</option><option>After correction</option></select></label><label style="display:block"><input type="checkbox" id="gate"> Check approval before writing</label><label>When a rule is blocked<select id="fix"><option>Wait</option><option>Refresh and recheck</option><option>Refresh fails</option><option>Approval withdrawn again</option></select></label><button class="primary" id="run">Run locally →</button></form></section><section><div id="result" aria-live="polite"></div><p class="note">This test runs in your browser. The recorded experiment used 96 SQLite jobs plus 24 Meko recovery cases.</p><a href="relay/report.md">Inspect all outcomes ↗</a></section></div>`)
-document.querySelector('#sim').onsubmit=e=>{e.preventDefault();let amount=Number(document.querySelector('#amt').value)*100,n=2-document.querySelector('#events').selectedIndex,fresh=document.querySelector('#when').selectedIndex,gate=document.querySelector('#gate').checked
-document.querySelector('#result').innerHTML='<div class="slip">'+row('Ledger','One refund')+['Local snapshot','Shared SQL','Meko + approval ID'].map((name,i)=>{let old=!fresh||!i;if(old&&gate&&i&&document.querySelector("#fix").selectedIndex===1)old=false;let held=old&&gate,paid=held?0:new Set(Array.from({length:n},(_,k)=>old?k:0)).size*amount;return row(name+' · '+(old?'old':'new'),held?'Held':money(paid),paid===amount?'yes':held?'':'no')}).join('')+'</div><p>'+(gate?'Only an approved copy can pay. A frozen snapshot cannot refresh.':fresh?'Both shared readers picked up the correction. The frozen copy missed it.':'All three workers already had the old rule. Updating the source left those copies intact.')+'</p>'}
-const form=document.querySelector('#sim'),fix=document.querySelector('#fix')
-form.onchange=form.oninput=()=>{fix.disabled=!document.querySelector('#gate').checked;if(form.checkValidity())form.requestSubmit();else document.querySelector('#result').textContent='Enter a whole amount from 1 to 99,999.'}
-form.oninput()
-}
-function route(){location.hash==='#lab'?lab():home()}
-fetch('relay/run.json').then(r=>r.json()).then(data=>{runs=data.rows;rules=data.rules;route();onhashchange=route}).catch(()=>page.innerHTML='Could not load cases. <a href="./">Retry</a>')
-</script></html>
+
+Promise.all([
+  fetch('oss_relay/run.json').then(r => r.json()),
+  fetch('oss_relay/messages.json').then(r => r.json())
+]).then(([run, msgs]) => {
+  RUN = run;
+  msgs.forEach(m => { MSGS[m.message_id] = m; });
+  document.getElementById('contract-line').textContent = `tag ${run.tag} · sha256:${run.contract_hash.slice(0,12)}…`;
+
+  document.getElementById('release-grid').innerHTML = run.rows.map((r, i) => `
+    <button type="button" class="rel-card" role="option" data-i="${i}">
+      <div class="rel-top">
+        <span class="rel-pkg">${esc(r.package)}==${esc(r.version)}</span>
+        <span class="pill ${r.ground_truth === 'PASS' ? 'pass' : 'block'}">${esc(r.ground_truth)}</span>
+      </div>
+      <div class="rel-meta">
+        <span>Base: <strong class="${r.baseline.correct ? 'ok-tag' : 'diff-tag'}">${esc(r.baseline.decision)}</strong></span>
+        <span>Meko: <strong class="ok-tag">${esc(r.meko.decision)}</strong></span>
+        <span>probe: ${esc(r.meko.chosen_probe)}</span>
+      </div>
+    </button>
+  `).join('');
+
+  document.querySelectorAll('.rel-card').forEach(btn => {
+    btn.addEventListener('click', () => renderInspector(Number(btn.dataset.i)));
+  });
+
+  renderInspector(activeIdx);
+}).catch(err => {
+  document.getElementById('inspector').textContent = 'Failed to load oss_relay receipts: ' + err;
+});
+</script>
+</body>
+</html>

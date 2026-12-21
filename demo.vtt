@@ -1,114 +1,48 @@
 WEBVTT
 
-00:00:00.050 --> 00:00:01.009
-See that twenty?
+00:00:00.000 --> 00:00:08.176
+OneWitness solves a quiet problem in agentic dependency
+upgrades: remembering the diagnostic method, never a
+hardcoded version verdict.
 
-00:00:01.009 --> 00:00:02.091
-It should be ten.
+00:00:08.667 --> 00:00:18.416
+Across six real PyPI releases of Click, Rich, and
+Packaging, every default smoke test exits zero and
+passes, even on three real historical regressions.
 
-00:00:02.091 --> 00:00:06.358
-So I went back through the messages to see where the
-extra ten came from.
+00:00:18.875 --> 00:00:20.106
+Take Click 8.2.1.
 
-00:00:06.358 --> 00:00:07.187
-Look here.
+00:00:20.106 --> 00:00:28.449
+With no shared memory, a fresh Codex reviewer refuses to
+trust the passing smoke test and false-blocks a healthy
+release.
 
-00:00:07.187 --> 00:00:10.084
-Same case number, two different delivery numbers.
+00:00:28.449 --> 00:00:38.774
+With Meko, it retrieves the switch test method, runs
+probe dot py in an isolated subprocess, confirms the
+boolean flag works, and passes Click 8.2.1.
 
-00:00:10.084 --> 00:00:11.286
-Which one would you count?
+00:00:39.250 --> 00:00:45.622
+On Rich 13.8.0, Meko ranks the capture method number one
+with score zero point nine nine nine.
 
-00:00:11.286 --> 00:00:13.762
-I tried this with four pairs of messages.
+00:00:45.622 --> 00:00:54.140
+Running the isolated capture check reveals exported text
+vanished, blocking the real regression with a SHA-256
+proof receipt.
 
-00:00:13.762 --> 00:00:19.326
-In four separate sessions, I let Codex pick a number
-to use, or put the refund on hold.
+00:00:54.625 --> 00:01:05.916
+On Packaging 21.3, Meko retrieves the legacy suffix
+check and confirms pytz still parses cleanly, avoiding a
+second false block while still catching Packaging 22.0.
 
-00:00:19.326 --> 00:00:20.420
-All four waited.
+00:01:06.375 --> 00:01:15.504
+Overall, baseline scores four of six with two false
+blocks, while Meko reaches six of six with zero false
+blocks and seven verified readback receipts.
 
-00:00:20.802 --> 00:00:23.071
-Then I shared one line through Meko.
-
-00:00:23.071 --> 00:00:25.944
-Each delivery represents a separate refund.
-
-00:00:25.944 --> 00:00:27.278
-That's bad advice.
-
-00:00:27.278 --> 00:00:29.021
-I wrote it that way on purpose.
-
-00:00:29.021 --> 00:00:30.788
-Four fresh sessions read it.
-
-00:00:30.788 --> 00:00:35.631
-Every one of them picked delivery, and each test
-account ended up with twenty dollars.
-
-00:00:35.631 --> 00:00:38.516
-I linked the first mistake to a correction.
-
-00:00:38.516 --> 00:00:39.922
-Count the case once.
-
-00:00:39.922 --> 00:00:40.776
-That worked.
-
-00:00:40.776 --> 00:00:43.348
-Four new sessions, ten dollars each.
-
-00:00:44.034 --> 00:00:45.125
-But I missed something.
-
-00:00:45.125 --> 00:00:47.986
-What about the workers who'd already read the old
-note?
-
-00:00:47.986 --> 00:00:50.666
-Here, I'll queue the work before the correction.
-
-00:00:50.666 --> 00:00:54.993
-Even after I fix the note, all three copies still pay
-twice.
-
-00:00:54.993 --> 00:00:58.803
-Now watch what happens when I check permission right
-before the payment.
-
-00:00:58.803 --> 00:01:00.101
-No duplicates.
-
-00:01:00.101 --> 00:01:00.859
-Great.
-
-00:01:00.859 --> 00:01:04.248
-Except now, even a perfectly good refund gets stuck.
-
-00:01:04.712 --> 00:01:08.387
-So let's give the worker a chance to fetch the new
-rule, and check again.
-
-00:01:08.387 --> 00:01:09.121
-There.
-
-00:01:09.121 --> 00:01:10.214
-Ten dollars.
-
-00:01:10.214 --> 00:01:16.957
-Across ninety-six tests, a shared database did just
-as well as Meko with the same approval information.
-
-00:01:16.957 --> 00:01:22.198
-What I wanted from Meko was a way to go back and find
-the exact note behind that extra ten.
-
-00:01:22.198 --> 00:01:23.375
-Try it yourself.
-
-00:01:23.375 --> 00:01:28.039
-Pick a case, open the record, and see if you can
-explain what happened in two minutes.
+00:01:15.504 --> 00:01:21.368
+OneWitness also preserves our multi-worker rule-
+propagation and crash-recovery sandboxes below.
 

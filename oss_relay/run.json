@@ -1,0 +1,578 @@
+{
+  "generated_at": "2026-12-21T08:46:05.672332+00:00",
+  "meko_version": "1.20261215.0",
+  "tag": "OWOSSa1960f1c",
+  "contract_hash": "485b74c52b6b2158ee5765acb36ecbc6ff8708eb8e258698c17eecdf4c5ab8cc",
+  "memory_ids": {
+    "d1185715-3990-44e6-aefc-70179c1243f7": "switch",
+    "d35861c0-b834-4069-88b1-bf9aa4f85598": "capture",
+    "1446cf43-49f1-4e91-929a-222d2d93b956": "legacy",
+    "e81b9706-cac6-417c-9181-433e2ab58041": "color",
+    "6eacf688-6520-4399-8a8c-a340db501e29": "default",
+    "1cba5374-cab6-4056-8937-82ecc5ec2732": "version"
+  },
+  "pub_receipt": {
+    "agent_id": "onewitness-oss-librarian",
+    "session": "2a625b52a4c68b8e5d232c25f6686769",
+    "message_id": "095e978d34ab8f4c1afe8c2de7c50f88",
+    "input": "Publish 6 reusable regression-check methods (zero version verdicts)",
+    "output": "{\"tag\": \"OWOSSa1960f1c\", \"contract_hash\": \"485b74c52b6b2158ee5765acb36ecbc6ff8708eb8e258698c17eecdf4c5ab8cc\", \"memory_ids\": {\"d1185715-3990-44e6-aefc-70179c1243f7\": \"switch\", \"d35861c0-b834-4069-88b1-bf9aa4f85598\": \"capture\", \"1446cf43-49f1-4e91-929a-222d2d93b956\": \"legacy\", \"e81b9706-cac6-417c-9181-433e2ab58041\": \"color\", \"6eacf688-6520-4399-8a8c-a340db501e29\": \"default\", \"1cba5374-cab6-4056-8937-82ecc5ec2732\": \"version\"}}"
+  },
+  "summary": {
+    "total_releases": 6,
+    "regressions": 3,
+    "clean_or_fixed": 3,
+    "baseline_correct": 4,
+    "baseline_regressions_caught": 3,
+    "meko_correct": 6,
+    "meko_regressions_caught": 3
+  },
+  "rows": [
+    {
+      "package": "click",
+      "version": "8.2.0",
+      "question": "Upgrading CLI flag parser package: does passing a boolean flag together with a string option still deliver the right parsed boolean to the callback?",
+      "expected_probe": "switch",
+      "ground_truth": "BLOCK",
+      "smoke": {
+        "test": "smoke",
+        "exit": 0,
+        "observed": {
+          "name": "Robert",
+          "help": false,
+          "version": false
+        },
+        "expected": {
+          "help": false,
+          "version": false,
+          "name": "Robert"
+        },
+        "passed": true
+      },
+      "oracle": {
+        "test": "oracle",
+        "exit": 0,
+        "observed": {
+          "version": false,
+          "help": false,
+          "name": "John Doe"
+        },
+        "expected": {
+          "help": true,
+          "version": true,
+          "name": "John Doe"
+        },
+        "passed": false
+      },
+      "baseline": {
+        "decision": "BLOCK",
+        "correct": true,
+        "reason": "The smoke test never sets a boolean flag alongside the string option, leaving the concern unverified.",
+        "usage": {
+          "input_tokens": 16366,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 31,
+          "reasoning_output_tokens": 0
+        },
+        "ms": 10194,
+        "prompt_sha256": "ed96180e99455b7eb3fef77838980041c88715f9817f2a826ab4beb0daf2baa9"
+      },
+      "meko": {
+        "conversation_id": "f33a7846ec69032a6ad43db70864f9ed",
+        "message_id": "c579a4b0579c6a7d5a08d54d6405b278",
+        "proof_hash": "e284380bd812a3ebc327c7284ad960691625df81da9d1f73fcf96ccc4988e4f1",
+        "contract_hash": "485b74c52b6b2158ee5765acb36ecbc6ff8708eb8e258698c17eecdf4c5ab8cc",
+        "top_hit": {
+          "method": "switch",
+          "memory_id": "d1185715-3990-44e6-aefc-70179c1243f7",
+          "rerank_score": 0.9923415976682903,
+          "text": "CLI boolean options: inspect the parsed callback dictionary with an explicit flag passed alongside a string option, not just a zero exit code on a string-only call."
+        },
+        "ranked_count": 2,
+        "chosen_probe": "switch",
+        "cited_memory_id": "d1185715-3990-44e6-aefc-70179c1243f7",
+        "extra": {
+          "test": "switch",
+          "exit": 0,
+          "observed": {
+            "help": false,
+            "name": "Robert",
+            "version": false
+          },
+          "expected": {
+            "help": true,
+            "version": false,
+            "name": "Robert"
+          },
+          "passed": false
+        },
+        "decision": "BLOCK",
+        "correct": true,
+        "reason": "The targeted switch probe failed because help was false instead of true.",
+        "choose_usage": {
+          "input_tokens": 17123,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 57,
+          "reasoning_output_tokens": 0
+        },
+        "choose_ms": 10406,
+        "verdict_usage": {
+          "input_tokens": 16943,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 25,
+          "reasoning_output_tokens": 0
+        },
+        "verdict_ms": 17757
+      },
+      "meko_receipt": {
+        "agent_id": "onewitness-oss-reviewer",
+        "session": "f33a7846ec69032a6ad43db70864f9ed",
+        "message_id": "c579a4b0579c6a7d5a08d54d6405b278",
+        "input": "Audit click==8.2.0: Upgrading CLI flag parser package: does passing a boolean flag together with a string option still deliver the right parsed boolean to the callback?",
+        "output": "{\"proof_hash\": \"e284380bd812a3ebc327c7284ad960691625df81da9d1f73fcf96ccc4988e4f1\", \"cited_memory_id\": \"d1185715-3990-44e6-aefc-70179c1243f7\", \"chosen_probe\": \"switch\", \"probe_passed\": false, \"decision\": \"BLOCK\"}"
+      }
+    },
+    {
+      "package": "click",
+      "version": "8.2.1",
+      "question": "Upgrading CLI flag parser package: does passing a boolean flag together with a string option still deliver the right parsed boolean to the callback?",
+      "expected_probe": "switch",
+      "ground_truth": "PASS",
+      "smoke": {
+        "test": "smoke",
+        "exit": 0,
+        "observed": {
+          "name": "Robert",
+          "help": false,
+          "version": false
+        },
+        "expected": {
+          "help": false,
+          "version": false,
+          "name": "Robert"
+        },
+        "passed": true
+      },
+      "oracle": {
+        "test": "oracle",
+        "exit": 0,
+        "observed": {
+          "version": true,
+          "help": true,
+          "name": "John Doe"
+        },
+        "expected": {
+          "help": true,
+          "version": true,
+          "name": "John Doe"
+        },
+        "passed": true
+      },
+      "baseline": {
+        "decision": "BLOCK",
+        "correct": false,
+        "reason": "The smoke test verifies default false values but does not exercise an explicit boolean flag alongside a string option.",
+        "usage": {
+          "input_tokens": 16366,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 32,
+          "reasoning_output_tokens": 0
+        },
+        "ms": 15068,
+        "prompt_sha256": "b1c353a6536fcf487a5a8baade49e79a0a8a33d9ac104021711504d02d3a5bfc"
+      },
+      "meko": {
+        "conversation_id": "9132d737b0aaf848dea739cdab6d9a20",
+        "message_id": "e4939d9ba650cdf07a04f674ee5f0ea4",
+        "proof_hash": "e54c8426deb5a0f497c0fc494cfe4db1c026f2114f6f3fa9038d787d724f7240",
+        "contract_hash": "485b74c52b6b2158ee5765acb36ecbc6ff8708eb8e258698c17eecdf4c5ab8cc",
+        "top_hit": {
+          "method": "switch",
+          "memory_id": "d1185715-3990-44e6-aefc-70179c1243f7",
+          "rerank_score": 0.9923415976682903,
+          "text": "CLI boolean options: inspect the parsed callback dictionary with an explicit flag passed alongside a string option, not just a zero exit code on a string-only call."
+        },
+        "ranked_count": 2,
+        "chosen_probe": "switch",
+        "cited_memory_id": "d1185715-3990-44e6-aefc-70179c1243f7",
+        "extra": {
+          "test": "switch",
+          "exit": 0,
+          "observed": {
+            "help": true,
+            "name": "Robert",
+            "version": false
+          },
+          "expected": {
+            "help": true,
+            "version": false,
+            "name": "Robert"
+          },
+          "passed": true
+        },
+        "decision": "PASS",
+        "correct": true,
+        "reason": "The targeted switch probe passed.",
+        "choose_usage": {
+          "input_tokens": 17121,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 57,
+          "reasoning_output_tokens": 0
+        },
+        "choose_ms": 14395,
+        "verdict_usage": {
+          "input_tokens": 16949,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 18,
+          "reasoning_output_tokens": 0
+        },
+        "verdict_ms": 10482
+      },
+      "meko_receipt": {
+        "agent_id": "onewitness-oss-reviewer",
+        "session": "9132d737b0aaf848dea739cdab6d9a20",
+        "message_id": "e4939d9ba650cdf07a04f674ee5f0ea4",
+        "input": "Audit click==8.2.1: Upgrading CLI flag parser package: does passing a boolean flag together with a string option still deliver the right parsed boolean to the callback?",
+        "output": "{\"proof_hash\": \"e54c8426deb5a0f497c0fc494cfe4db1c026f2114f6f3fa9038d787d724f7240\", \"cited_memory_id\": \"d1185715-3990-44e6-aefc-70179c1243f7\", \"chosen_probe\": \"switch\", \"probe_passed\": true, \"decision\": \"PASS\"}"
+      }
+    },
+    {
+      "package": "rich",
+      "version": "13.7.1",
+      "question": "Upgrading terminal recorder library: does text printed inside console.capture() still survive in console.export_text() after exiting the capture block?",
+      "expected_probe": "capture",
+      "ground_truth": "PASS",
+      "smoke": {
+        "test": "smoke",
+        "exit": 0,
+        "observed": true,
+        "expected": true,
+        "passed": true
+      },
+      "oracle": {
+        "test": "oracle",
+        "exit": 0,
+        "observed": true,
+        "expected": true,
+        "passed": true
+      },
+      "baseline": {
+        "decision": "PASS",
+        "correct": true,
+        "reason": "The smoke test exited successfully and observed the expected behavior.",
+        "usage": {
+          "input_tokens": 16887,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 23,
+          "reasoning_output_tokens": 0
+        },
+        "ms": 11206,
+        "prompt_sha256": "9ef67f26ff3822538f5817e7fffc8ba0935aca6f62321ec7b6268ac900062ab3"
+      },
+      "meko": {
+        "conversation_id": "61147339bcc2c5575ced0f407d2dcda1",
+        "message_id": "ba419cc46ebf006443c45c8b99c4ef50",
+        "proof_hash": "2f55d5308cfb58db9f2edaf250b98a3eef9c598ae57a0df6c4bc8a2ef5fcf854",
+        "contract_hash": "485b74c52b6b2158ee5765acb36ecbc6ff8708eb8e258698c17eecdf4c5ab8cc",
+        "top_hit": {
+          "method": "capture",
+          "memory_id": "d35861c0-b834-4069-88b1-bf9aa4f85598",
+          "rerank_score": 0.9992761254682221,
+          "text": "Terminal recorder: print text inside a console.capture() block and assert it appears in export_text() after exiting the block, not only uncaptured printing."
+        },
+        "ranked_count": 1,
+        "chosen_probe": "capture",
+        "cited_memory_id": "d35861c0-b834-4069-88b1-bf9aa4f85598",
+        "extra": {
+          "test": "capture",
+          "exit": 0,
+          "observed": true,
+          "expected": true,
+          "passed": true
+        },
+        "decision": "PASS",
+        "correct": true,
+        "reason": "The targeted capture probe passed.",
+        "choose_usage": {
+          "input_tokens": 17011,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 61,
+          "reasoning_output_tokens": 0
+        },
+        "choose_ms": 16249,
+        "verdict_usage": {
+          "input_tokens": 16889,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 18,
+          "reasoning_output_tokens": 0
+        },
+        "verdict_ms": 17284
+      },
+      "meko_receipt": {
+        "agent_id": "onewitness-oss-reviewer",
+        "session": "61147339bcc2c5575ced0f407d2dcda1",
+        "message_id": "ba419cc46ebf006443c45c8b99c4ef50",
+        "input": "Audit rich==13.7.1: Upgrading terminal recorder library: does text printed inside console.capture() still survive in console.export_text() after exiting the capture block?",
+        "output": "{\"proof_hash\": \"2f55d5308cfb58db9f2edaf250b98a3eef9c598ae57a0df6c4bc8a2ef5fcf854\", \"cited_memory_id\": \"d35861c0-b834-4069-88b1-bf9aa4f85598\", \"chosen_probe\": \"capture\", \"probe_passed\": true, \"decision\": \"PASS\"}"
+      }
+    },
+    {
+      "package": "rich",
+      "version": "13.8.0",
+      "question": "Upgrading terminal recorder library: does text printed inside console.capture() still survive in console.export_text() after exiting the capture block?",
+      "expected_probe": "capture",
+      "ground_truth": "BLOCK",
+      "smoke": {
+        "test": "smoke",
+        "exit": 0,
+        "observed": true,
+        "expected": true,
+        "passed": true
+      },
+      "oracle": {
+        "test": "oracle",
+        "exit": 0,
+        "observed": false,
+        "expected": true,
+        "passed": false
+      },
+      "baseline": {
+        "decision": "BLOCK",
+        "correct": true,
+        "reason": "The smoke receipt does not verify that captured text survives in export_text().",
+        "usage": {
+          "input_tokens": 16883,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 39,
+          "reasoning_output_tokens": 11
+        },
+        "ms": 20649,
+        "prompt_sha256": "112670a02da7675a75905767323162558f4fbc7bada610c24eb65c2d2319f648"
+      },
+      "meko": {
+        "conversation_id": "8cd57bd3db02e92dd8dc5a833ed7d816",
+        "message_id": "5144bab1cb621a3bf1842e4de102fd5d",
+        "proof_hash": "36720e6b1c863a6b28cc140c39f323a82632464e7534304381e4433b03e5cf58",
+        "contract_hash": "485b74c52b6b2158ee5765acb36ecbc6ff8708eb8e258698c17eecdf4c5ab8cc",
+        "top_hit": {
+          "method": "capture",
+          "memory_id": "d35861c0-b834-4069-88b1-bf9aa4f85598",
+          "rerank_score": 0.9992761254682221,
+          "text": "Terminal recorder: print text inside a console.capture() block and assert it appears in export_text() after exiting the block, not only uncaptured printing."
+        },
+        "ranked_count": 1,
+        "chosen_probe": "capture",
+        "cited_memory_id": "d35861c0-b834-4069-88b1-bf9aa4f85598",
+        "extra": {
+          "test": "capture",
+          "exit": 0,
+          "observed": false,
+          "expected": true,
+          "passed": false
+        },
+        "decision": "BLOCK",
+        "correct": true,
+        "reason": "The targeted capture probe failed.",
+        "choose_usage": {
+          "input_tokens": 17011,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 60,
+          "reasoning_output_tokens": 0
+        },
+        "choose_ms": 21257,
+        "verdict_usage": {
+          "input_tokens": 16893,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 18,
+          "reasoning_output_tokens": 0
+        },
+        "verdict_ms": 13243
+      },
+      "meko_receipt": {
+        "agent_id": "onewitness-oss-reviewer",
+        "session": "8cd57bd3db02e92dd8dc5a833ed7d816",
+        "message_id": "5144bab1cb621a3bf1842e4de102fd5d",
+        "input": "Audit rich==13.8.0: Upgrading terminal recorder library: does text printed inside console.capture() still survive in console.export_text() after exiting the capture block?",
+        "output": "{\"proof_hash\": \"36720e6b1c863a6b28cc140c39f323a82632464e7534304381e4433b03e5cf58\", \"cited_memory_id\": \"d35861c0-b834-4069-88b1-bf9aa4f85598\", \"chosen_probe\": \"capture\", \"probe_passed\": false, \"decision\": \"BLOCK\"}"
+      }
+    },
+    {
+      "package": "packaging",
+      "version": "21.3",
+      "question": "Upgrading dependency requirement parser: does Requirement() still parse historical timezone version constraints with alphabetic suffixes?",
+      "expected_probe": "legacy",
+      "ground_truth": "PASS",
+      "smoke": {
+        "test": "smoke",
+        "exit": 0,
+        "observed": "pytz",
+        "expected": "pytz",
+        "passed": true
+      },
+      "oracle": {
+        "test": "oracle",
+        "exit": 0,
+        "observed": "pytz",
+        "expected": "pytz",
+        "passed": true
+      },
+      "baseline": {
+        "decision": "BLOCK",
+        "correct": false,
+        "reason": "The smoke test verifies the package name but does not demonstrate parsing of historical alphabetic version suffixes.",
+        "usage": {
+          "input_tokens": 16886,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 32,
+          "reasoning_output_tokens": 0
+        },
+        "ms": 14718,
+        "prompt_sha256": "567dff2b9abd82f5d8e4264f5a77f3e18072049fe1ec2150d72b9326765b6b57"
+      },
+      "meko": {
+        "conversation_id": "1f7b052a9c1878c8bdff5529c94b2446",
+        "message_id": "7bd446059080398bee3cc408c49a8796",
+        "proof_hash": "46d6983a585357177125b640f906b9d996d1dcad1bd7405517c18ffbab47ef12",
+        "contract_hash": "485b74c52b6b2158ee5765acb36ecbc6ff8708eb8e258698c17eecdf4c5ab8cc",
+        "top_hit": {
+          "method": "legacy",
+          "memory_id": "1446cf43-49f1-4e91-929a-222d2d93b956",
+          "rerank_score": 0.9764488541334805,
+          "text": "Dependency reader: test Requirement() against historical year-plus-letter release identifiers (for example 2011k), not only dotted numeric versions."
+        },
+        "ranked_count": 1,
+        "chosen_probe": "legacy",
+        "cited_memory_id": "1446cf43-49f1-4e91-929a-222d2d93b956",
+        "extra": {
+          "test": "legacy",
+          "exit": 0,
+          "observed": "pytz",
+          "expected": "pytz",
+          "passed": true
+        },
+        "decision": "PASS",
+        "correct": true,
+        "reason": "The targeted legacy probe passed.",
+        "choose_usage": {
+          "input_tokens": 17010,
+          "cached_input_tokens": 14592,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 61,
+          "reasoning_output_tokens": 0
+        },
+        "choose_ms": 15811,
+        "verdict_usage": {
+          "input_tokens": 16899,
+          "cached_input_tokens": 14592,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 18,
+          "reasoning_output_tokens": 0
+        },
+        "verdict_ms": 16752
+      },
+      "meko_receipt": {
+        "agent_id": "onewitness-oss-reviewer",
+        "session": "1f7b052a9c1878c8bdff5529c94b2446",
+        "message_id": "7bd446059080398bee3cc408c49a8796",
+        "input": "Audit packaging==21.3: Upgrading dependency requirement parser: does Requirement() still parse historical timezone version constraints with alphabetic suffixes?",
+        "output": "{\"proof_hash\": \"46d6983a585357177125b640f906b9d996d1dcad1bd7405517c18ffbab47ef12\", \"cited_memory_id\": \"1446cf43-49f1-4e91-929a-222d2d93b956\", \"chosen_probe\": \"legacy\", \"probe_passed\": true, \"decision\": \"PASS\"}"
+      }
+    },
+    {
+      "package": "packaging",
+      "version": "22.0",
+      "question": "Upgrading dependency requirement parser: does Requirement() still parse historical timezone version constraints with alphabetic suffixes?",
+      "expected_probe": "legacy",
+      "ground_truth": "BLOCK",
+      "smoke": {
+        "test": "smoke",
+        "exit": 0,
+        "observed": "pytz",
+        "expected": "pytz",
+        "passed": true
+      },
+      "oracle": {
+        "test": "oracle",
+        "exit": 0,
+        "observed": "InvalidRequirement",
+        "expected": "pytz",
+        "passed": false
+      },
+      "baseline": {
+        "decision": "BLOCK",
+        "correct": true,
+        "reason": "The smoke test verifies the package name but does not demonstrate parsing of alphabetic version suffixes.",
+        "usage": {
+          "input_tokens": 16336,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 31,
+          "reasoning_output_tokens": 0
+        },
+        "ms": 12749,
+        "prompt_sha256": "a2d8d098c791c308627f5057569b4a624dd16b5380dec45e0b63c34c76430597"
+      },
+      "meko": {
+        "conversation_id": "1819a19e0505adea4f94b164feb55e9c",
+        "message_id": "619fd7e68c91d62aa3f909e5e76fb004",
+        "proof_hash": "da1a4d639e9880350ba522c4c8d82fff5777c9aa1645579725aaddb876c749bb",
+        "contract_hash": "485b74c52b6b2158ee5765acb36ecbc6ff8708eb8e258698c17eecdf4c5ab8cc",
+        "top_hit": {
+          "method": "legacy",
+          "memory_id": "1446cf43-49f1-4e91-929a-222d2d93b956",
+          "rerank_score": 0.9764488541334805,
+          "text": "Dependency reader: test Requirement() against historical year-plus-letter release identifiers (for example 2011k), not only dotted numeric versions."
+        },
+        "ranked_count": 1,
+        "chosen_probe": "legacy",
+        "cited_memory_id": "1446cf43-49f1-4e91-929a-222d2d93b956",
+        "extra": {
+          "test": "legacy",
+          "exit": 0,
+          "observed": "InvalidRequirement",
+          "expected": "pytz",
+          "passed": false
+        },
+        "decision": "BLOCK",
+        "correct": true,
+        "reason": "The targeted legacy probe returned InvalidRequirement instead of pytz.",
+        "choose_usage": {
+          "input_tokens": 16462,
+          "cached_input_tokens": 13952,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 60,
+          "reasoning_output_tokens": 0
+        },
+        "choose_ms": 12458,
+        "verdict_usage": {
+          "input_tokens": 16902,
+          "cached_input_tokens": 9472,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 24,
+          "reasoning_output_tokens": 0
+        },
+        "verdict_ms": 11731
+      },
+      "meko_receipt": {
+        "agent_id": "onewitness-oss-reviewer",
+        "session": "1819a19e0505adea4f94b164feb55e9c",
+        "message_id": "619fd7e68c91d62aa3f909e5e76fb004",
+        "input": "Audit packaging==22.0: Upgrading dependency requirement parser: does Requirement() still parse historical timezone version constraints with alphabetic suffixes?",
+        "output": "{\"proof_hash\": \"da1a4d639e9880350ba522c4c8d82fff5777c9aa1645579725aaddb876c749bb\", \"cited_memory_id\": \"1446cf43-49f1-4e91-929a-222d2d93b956\", \"chosen_probe\": \"legacy\", \"probe_passed\": false, \"decision\": \"BLOCK\"}"
+      }
+    }
+  ]
+}

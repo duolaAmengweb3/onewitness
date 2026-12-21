@@ -1,67 +1,46 @@
 # OneWitness
 
-**Who taught four workers to pay twice?**
+**Remember the diagnostic method, never a hardcoded version verdict.**
 
-Huan Xu · DuolaLab · ContextCon · Track 07 — Show Your Work
+Huan Xu · DuolaLab · ContextCon 2026 · Track 07 — Show Your Work
 
-[Trace a payment](https://duolaamengweb3.github.io/onewitness/) · [Watch the walkthrough](https://duolaamengweb3.github.io/onewitness/watch.html) · [Download the slides](https://duolaamengweb3.github.io/onewitness/OneWitness.pptx)
+[Interactive Explorer](https://duolaamengweb3.github.io/onewitness/) · [Watch the Walkthrough](https://duolaamengweb3.github.io/onewitness/watch.html) · [Download Slides (PPTX)](https://duolaamengweb3.github.io/onewitness/OneWitness.pptx)
 
-One customer requested $10. The case ID stayed the same across two messages. The delivery ID changed. Which field should a worker count?
+## Core Result: 6 Real PyPI Releases + Meko 1.20261215.0
 
-I gave four pairs of messages to Codex in twelve separate sessions. Without a team note, all four workers waited. A dispatcher shared a mistaken rule through Meko. All four new workers chose delivery and wrote $20 each to separate test ledgers. A reviewer linked a correction to the first failed payment. Four new workers chose case and paid $10 each.
+When upgrading open-source dependencies (`click`, `rich`, `packaging`), default smoke tests exit `0` and pass on every release below — including three real historical regressions. Instead of storing brittle version verdicts in memory, **OneWitness** promotes six reusable *diagnostic methods* into **Meko** (locked by SHA-256 contract `485b74c52b6b`, zero version verdicts).
 
-[Open the two-minute draw](https://duolaamengweb3.github.io/onewitness/) to explain a payment. [Change the timing](https://duolaamengweb3.github.io/onewitness/#lab) to test a queued copy in a browser simulation. The site uses recorded calls and runs the simulator locally. No account or payment required.
+Fresh Codex sessions evaluated every release twice — once with no shared memory, and once connected to Meko (`knowledgebase_search` → `artifact_get` → isolated `probe.py` subprocess → `conversation_add_message` readback):
 
-**What changed my mind.** Checking permission caught stale work, but it stalled legitimate single payments too. In 96 deterministic jobs, fresh SQL and Meko readers tied when given the same approved reference. Both failed on queued copies without a final check. In 24 follow-up jobs, a fresh Meko read and another check let eight pay once. A missing read or another withdrawal held the other sixteen.
+| Real PyPI Release | Ground Truth | Default Smoke | No Meko (Baseline) | With Meko + Probe | Meko #1 Method |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| `click==8.2.0` (#2897 regression) | `BLOCK` | exit `0` / pass | `BLOCK` | **`BLOCK`** | `switch` (`0.9923`) |
+| `click==8.2.1` (fixed) | `PASS` | exit `0` / pass | `BLOCK` *(false block)* | **`PASS`** | `switch` (`0.9923`) |
+| `rich==13.7.1` (clean) | `PASS` | exit `0` / pass | `PASS` | **`PASS`** | `capture` (`0.9993`) |
+| `rich==13.8.0` (capture regression) | `BLOCK` | exit `0` / pass | `BLOCK` | **`BLOCK`** | `capture` (`0.9993`) |
+| `packaging==21.3` (clean) | `PASS` | exit `0` / pass | `BLOCK` *(false block)* | **`PASS`** | `legacy` (`0.9764`) |
+| `packaging==22.0` (legacy suffix regression) | `BLOCK` | exit `0` / pass | `BLOCK` | **`BLOCK`** | `legacy` (`0.9764`) |
+| **Total Accuracy** | — | `3/6` | **`4/6` (2 false blocks)** | **`6/6` (0 false blocks)** | **7/7 Meko readbacks verified** |
 
-Meko stores the original memory, promoted knowledge, rule artifact and handoff conversations. The local registry selects the approved source. SQLite checks permission inside the write transaction. The dispatcher and reviewer are scripted. Codex chose among three actions. These four pairs vary identifiers and option order, with a fixed sequence of conditions. They demonstrate how a supplied rule can change a decision in this setup. They cannot estimate how often a model would invent or spread one in production.
+Artifacts: [`oss_relay/run.json`](oss_relay/run.json) · [`oss_relay/messages.json`](oss_relay/messages.json) · [`oss_relay/probe.py`](oss_relay/probe.py)
 
-[Generated report](relay/report.md) · [44 Meko message readbacks](relay/messages.json) · [Prompts, choices and receipts](relay/run.json) · [Reproduction](relay/README.md)
-
-```sh
-(cd relay && python3 verify.py)
-```
-
-## Earlier experiment / [What if the receipt never arrives?](https://duolaamengweb3.github.io/onewitness/refund.html)
-
-Two attempts used different keys. Neither returned a receipt. In four controlled runs, we stopped each process just before or after its database commit. The caller saw the same two timeouts every time.
-
-| First attempt committed | Second attempt committed | Customer received | Adjustment to reach $10 |
-|---|---|---:|---:|
-| No | No | $0 | +$10 |
-| Yes | No | $10 | $0 |
-| No | Yes | $10 | $0 |
-| Yes | Yes | $20 | −$10 |
-
-These four cases cover every combination in this model. They tell us nothing about how often each occurs.
-
-[Generated audit report](audit/report.md) · [Decision receipts](audit/audit.json) · [Crash test records](trial/results.json)
-
-## Follow the handoff
-
-In the [timed challenge](https://duolaamengweb3.github.io/onewitness/trial/), decide what to do before you see the ledger. Then check the balance and decide which rule the worker may use.
-
-Three scripted roles share the incident and evidence through Meko. An operator records a block, a worker waits, and an observer reports the final postings. The worker reconciles the difference in a SQLite transaction. If the postings are still uncertain, the worker should keep waiting.
-
-A stable request key from the start worked in all four cases. Once two keys had already been used, retrying the first key worked in only two. Checking final postings and reconciling worked in all four. We interrupted the correction on either side of commit, then started two recovery processes. All eight reruns ended at $10.
-
-## Can a retired rule still turn up first?
-
-[Explore the separate decision audit](https://duolaamengweb3.github.io/onewitness/audit/). Follow refund-0 from a double credit back to the shared rule and forward to the balancing entry. Meko keeps the history searchable. The local executor checks permission in SQLite.
-
-Across refunds, migrations and exports, the audit found nine failures in 18 synthetic jobs. The recovery worker repaired all nine and left the other nine alone. On 12 fresh jobs, replaying the first search hits from a separate recording produced two failures. The approved revisions and a local copy with the same fixes each produced zero.
-
-## Reproduce locally
-
-From the repository root, use Python 3.14 with default assertion settings.
+## Verify All Evidence Offline
 
 ```sh
-python3 trial/experiment.py
-(cd audit && python3 verify.py)
+python3 oss_relay/verify_oss.py   # replays real .deps/ packages if present + verifies 7 Meko readbacks
+(cd relay && python3 verify.py)   # verifies 12 Codex sessions, 96 matrix jobs, 24 recovery jobs, 44 Meko messages
+(cd audit && python3 verify.py)   # verifies retired-rule audit desk archives
 ```
 
-The first command reruns the process interruptions in temporary directories. The second checks the archived evidence offline. It cannot authenticate the service. See the [trial notes](trial/README.md) and [audit notes](audit/README.md) for fresh Meko runs.
+## Companion Multi-Worker & Recovery Experiments
 
-The site replays recorded evidence. The refund model assumes one isolated obligation, final local postings and one writer at a time. All data is synthetic. No payment provider is connected. The audit uses scripted processes and human-authored fixes. Local withdrawal applies only to this executor.
+- **Stale rule propagation (`relay/`):** Twelve isolated Codex sessions, 96 deterministic SQL/Meko comparison jobs, and 24 queued-copy recovery jobs showing how a bad note propagates and how write-time approval checks + fresh reads recover. ([`relay/report.md`](relay/report.md))
+- **Audit Desk ([`audit/`](https://duolaamengweb3.github.io/onewitness/audit/)):** Keeps withdrawn rules searchable for incident explanation without letting stale hits execute.
+- **Archived earlier sandboxes:** Synthetic `$10` refund timeout & SQLite crash tests ([`refund.html`](https://duolaamengweb3.github.io/onewitness/refund.html), [`trial/`](https://duolaamengweb3.github.io/onewitness/trial/)).
 
-[Earlier CLI work](https://github.com/duolaAmengweb3/onewitness/tree/8a484aa)
+## Scope & Limitations
+
+- Real PyPI wheels (`click`, `rich`, `packaging`) run locally in isolated subprocesses under `oss_relay/`; Meko `1.20261215.0` ran locally via its official MCP server on loopback during recording.
+- Reviewer reasoning calls executed via subscription-backed Codex CLI (`model_reasoning_effort="low"`). Baseline's `4/6` score reflects genuine conservative uncertainty without historical test methods; the 6-release set is a curated diagnostic benchmark rather than a statistical estimate of ecosystem-wide regression frequency.
+- Offline verifiers check internal hash/readback consistency and replay local wheels when `.deps/` is present; they do not re-authenticate remote hosted services.
+- Companion refund/crash sandboxes (`relay/`, `refund.html`, `trial/`) use synthetic ledgers with no real payment provider connected.
